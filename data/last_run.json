@@ -1,14 +1,14 @@
 {
-  "time": "2026-11-29 07:48",
+  "time": "2026-11-30 08:30",
   "sources": {
     "HPOI": {
       "status": "ok",
-      "new": 13,
+      "new": 16,
       "note": ""
     },
     "GoodSmile": {
       "status": "ok",
-      "new": 0,
+      "new": 1,
       "note": ""
     },
     "Native": {
@@ -38,7 +38,7 @@
     },
     "Sofmap": {
       "status": "ok",
-      "new": 0,
+      "new": 3,
       "note": ""
     },
     "HobbyGenki": {
@@ -48,7 +48,7 @@
     },
     "NinNinGame": {
       "status": "ok",
-      "new": 0,
+      "new": 3,
       "note": ""
     },
     "Solaris": {
@@ -58,7 +58,7 @@
     },
     "Figuya": {
       "status": "ok",
-      "new": 0,
+      "new": 1,
       "note": ""
     }
   }
