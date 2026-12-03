@@ -1,14 +1,14 @@
 {
-  "time": "2026-12-03 00:07",
+  "time": "2026-12-04 03:44",
   "sources": {
     "HPOI": {
       "status": "ok",
-      "new": 2,
-      "note": ""
+      "new": 40,
+      "note": "还有 50 件留到下次"
     },
     "GoodSmile": {
       "status": "ok",
-      "new": 0,
+      "new": 16,
       "note": ""
     },
     "Native": {
@@ -33,7 +33,7 @@
     },
     "HLJ": {
       "status": "ok",
-      "new": 0,
+      "new": 27,
       "note": ""
     },
     "Sofmap": {
@@ -43,22 +43,22 @@
     },
     "HobbyGenki": {
       "status": "ok",
-      "new": 0,
+      "new": 18,
       "note": ""
     },
     "NinNinGame": {
       "status": "ok",
-      "new": 0,
+      "new": 23,
       "note": ""
     },
     "Solaris": {
       "status": "ok",
-      "new": 0,
+      "new": 27,
       "note": ""
     },
     "Figuya": {
       "status": "ok",
-      "new": 0,
+      "new": 2,
       "note": ""
     }
   }
