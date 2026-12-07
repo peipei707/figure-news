@@ -1,9 +1,9 @@
 {
-  "time": "2026-12-06 08:18",
+  "time": "2026-12-07 08:25",
   "sources": {
     "HPOI": {
       "status": "ok",
-      "new": 27,
+      "new": 4,
       "note": ""
     },
     "GoodSmile": {
@@ -38,8 +38,8 @@
     },
     "Sofmap": {
       "status": "ok",
-      "new": 40,
-      "note": "还有 38 件留到下次"
+      "new": 38,
+      "note": ""
     },
     "HobbyGenki": {
       "status": "ok",
@@ -48,7 +48,7 @@
     },
     "NinNinGame": {
       "status": "ok",
-      "new": 0,
+      "new": 3,
       "note": ""
     },
     "Solaris": {
