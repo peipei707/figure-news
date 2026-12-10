@@ -1,14 +1,14 @@
 {
-  "time": "2026-12-09 11:50",
+  "time": "2026-12-10 15:44",
   "sources": {
     "HPOI": {
       "status": "ok",
-      "new": 21,
+      "new": 13,
       "note": ""
     },
     "GoodSmile": {
       "status": "ok",
-      "new": 1,
+      "new": 21,
       "note": ""
     },
     "Native": {
@@ -28,28 +28,28 @@
     },
     "TokyoFigure": {
       "status": "ok",
-      "new": 0,
+      "new": 3,
       "note": ""
     },
     "HLJ": {
       "status": "ok",
-      "new": 4,
+      "new": 10,
       "note": ""
     },
     "Sofmap": {
       "status": "ok",
-      "new": 0,
+      "new": 1,
       "note": ""
     },
     "HobbyGenki": {
       "status": "ok",
-      "new": 12,
+      "new": 18,
       "note": ""
     },
     "NinNinGame": {
-      "status": "blocked",
-      "new": 14,
-      "note": "robots.txt 不允许抓取 https://www.nin-nin-game.com/en/modeling-tools/273653-modeling-tools-sgot-digital-scale-doyusha-.html"
+      "status": "ok",
+      "new": 32,
+      "note": ""
     },
     "Solaris": {
       "status": "ok",
@@ -58,7 +58,7 @@
     },
     "Figuya": {
       "status": "ok",
-      "new": 0,
+      "new": 1,
       "note": ""
     }
   }
