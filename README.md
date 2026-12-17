@@ -2,7 +2,7 @@
 
 每天清晨（北京时间）自动抓一次 HPOI、Good Smile 官网、Native 官网、MegaHouse 官网、KDcolle 官网、Tokyo Figure、Sofmap、HLJ、Hobby-Genki、Nin-Nin-Game、Solaris Japan、Figuya 共 12 个网站的新品和商品图片，按天汇总成表。
 
-**最新一期：[2026-12-17](daily/2026-12-17.md)（40 件）**
+**最新一期：[2026-12-18](daily/2026-12-18.md)（63 件）**
 
 **公开网页：[https://peipei707.github.io/figure-news/](https://peipei707.github.io/figure-news/)**（GitHub Pages，每天抓取后自动更新，最近 30 天）
 
@@ -10,25 +10,26 @@
 
 ## 上次运行
 
-2026-12-17 08:23（北京时间）
+2026-12-18 06:17（北京时间）
 
 | 来源 | 结果 | 新增 | 备注 |
 |---|---|---|---|
-| HPOI | ✅ 正常 | 8 |  |
-| Good Smile 官网 | ✅ 正常 | 0 |  |
+| HPOI | ✅ 正常 | 13 |  |
+| Good Smile 官网 | ⚠️ 出错 | 0 | HTTPError: 503 Server Error: OK for url: https://www.goodsmile.com/ja |
 | Native 官网 | ✅ 正常 | 0 |  |
 | MegaHouse 官网 | ✅ 正常 | 0 |  |
 | KDcolle 官网 | ✅ 正常 | 0 |  |
 | Tokyo Figure | ✅ 正常 | 0 |  |
-| Sofmap | ✅ 正常 | 3 |  |
-| HLJ | ✅ 正常 | 6 |  |
-| Hobby-Genki | ✅ 正常 | 0 |  |
-| Nin-Nin-Game | ✅ 正常 | 17 |  |
-| Solaris Japan | ✅ 正常 | 6 |  |
-| Figuya | ✅ 正常 | 0 |  |
+| Sofmap | ✅ 正常 | 0 |  |
+| HLJ | ✅ 正常 | 7 |  |
+| Hobby-Genki | ✅ 正常 | 18 |  |
+| Nin-Nin-Game | ✅ 正常 | 22 |  |
+| Solaris Japan | ✅ 正常 | 2 |  |
+| Figuya | ✅ 正常 | 1 |  |
 
 ## 最近 30 天
 
+- [2026-12-18](daily/2026-12-18.md) · 63 件
 - [2026-12-17](daily/2026-12-17.md) · 40 件
 - [2026-12-16](daily/2026-12-16.md) · 26 件
 - [2026-12-15](daily/2026-12-15.md) · 121 件
@@ -58,7 +59,6 @@
 - [2026-11-21](daily/2026-11-21.md) · 108 件
 - [2026-11-20](daily/2026-11-20.md) · 53 件
 - [2026-11-19](daily/2026-11-19.md) · 30 件
-- [2026-11-18](daily/2026-11-18.md) · 68 件
 
 ## 文件
 

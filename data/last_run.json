@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-17 08:23",
+  "time": "2026-12-18 06:17",
   "sources": {
     "HPOI": {
       "status": "ok",
-      "new": 8,
+      "new": 13,
       "note": ""
     },
     "GoodSmile": {
-      "status": "ok",
+      "status": "error",
       "new": 0,
-      "note": ""
+      "note": "HTTPError: 503 Server Error: OK for url: https://www.goodsmile.com/ja"
     },
     "Native": {
       "status": "ok",
@@ -33,32 +33,32 @@
     },
     "HLJ": {
       "status": "ok",
-      "new": 6,
+      "new": 7,
       "note": ""
     },
     "Sofmap": {
       "status": "ok",
-      "new": 3,
+      "new": 0,
       "note": ""
     },
     "HobbyGenki": {
       "status": "ok",
-      "new": 0,
+      "new": 18,
       "note": ""
     },
     "NinNinGame": {
       "status": "ok",
-      "new": 17,
+      "new": 22,
       "note": ""
     },
     "Solaris": {
       "status": "ok",
-      "new": 6,
+      "new": 2,
       "note": ""
     },
     "Figuya": {
       "status": "ok",
-      "new": 0,
+      "new": 1,
       "note": ""
     }
   }
