@@ -10,22 +10,22 @@
 
 ## 上次运行
 
-2026-12-18 06:17（北京时间）
+2026-12-18 07:38（北京时间）
 
 | 来源 | 结果 | 新增 | 备注 |
 |---|---|---|---|
-| HPOI | ✅ 正常 | 13 |  |
+| HPOI | ✅ 正常 | 0 |  |
 | Good Smile 官网 | ⚠️ 出错 | 0 | HTTPError: 503 Server Error: OK for url: https://www.goodsmile.com/ja |
 | Native 官网 | ✅ 正常 | 0 |  |
 | MegaHouse 官网 | ✅ 正常 | 0 |  |
 | KDcolle 官网 | ✅ 正常 | 0 |  |
 | Tokyo Figure | ✅ 正常 | 0 |  |
 | Sofmap | ✅ 正常 | 0 |  |
-| HLJ | ✅ 正常 | 7 |  |
-| Hobby-Genki | ✅ 正常 | 18 |  |
-| Nin-Nin-Game | ✅ 正常 | 22 |  |
-| Solaris Japan | ✅ 正常 | 2 |  |
-| Figuya | ✅ 正常 | 1 |  |
+| HLJ | ✅ 正常 | 0 |  |
+| Hobby-Genki | ✅ 正常 | 0 |  |
+| Nin-Nin-Game | ✅ 正常 | 0 |  |
+| Solaris Japan | ✅ 正常 | 0 |  |
+| Figuya | ✅ 正常 | 0 |  |
 
 ## 最近 30 天
 
