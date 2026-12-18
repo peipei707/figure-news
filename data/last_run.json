@@ -1,19 +1,19 @@
 {
-  "time": "2026-12-18 09:28",
+  "time": "2026-12-19 06:13",
   "sources": {
     "HPOI": {
       "status": "ok",
-      "new": 0,
+      "new": 33,
       "note": ""
     },
     "GoodSmile": {
-      "status": "error",
-      "new": 0,
-      "note": "HTTPError: 503 Server Error: OK for url: https://www.goodsmile.com/ja"
+      "status": "ok",
+      "new": 19,
+      "note": ""
     },
     "Native": {
       "status": "ok",
-      "new": 0,
+      "new": 1,
       "note": ""
     },
     "MegaHobby": {
@@ -28,37 +28,37 @@
     },
     "TokyoFigure": {
       "status": "ok",
-      "new": 0,
+      "new": 1,
       "note": ""
     },
     "HLJ": {
       "status": "ok",
-      "new": 2,
+      "new": 24,
       "note": ""
     },
     "Sofmap": {
       "status": "ok",
-      "new": 0,
+      "new": 5,
       "note": ""
     },
     "HobbyGenki": {
       "status": "ok",
-      "new": 1,
+      "new": 18,
       "note": ""
     },
     "NinNinGame": {
       "status": "ok",
-      "new": 7,
+      "new": 24,
       "note": ""
     },
     "Solaris": {
       "status": "ok",
-      "new": 0,
+      "new": 31,
       "note": ""
     },
     "Figuya": {
       "status": "ok",
-      "new": 0,
+      "new": 1,
       "note": ""
     }
   }
