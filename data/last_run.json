@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-18 07:38",
+  "time": "2026-12-18 09:28",
   "sources": {
     "HPOI": {
       "status": "ok",
@@ -33,7 +33,7 @@
     },
     "HLJ": {
       "status": "ok",
-      "new": 0,
+      "new": 2,
       "note": ""
     },
     "Sofmap": {
@@ -43,12 +43,12 @@
     },
     "HobbyGenki": {
       "status": "ok",
-      "new": 0,
+      "new": 1,
       "note": ""
     },
     "NinNinGame": {
       "status": "ok",
-      "new": 0,
+      "new": 7,
       "note": ""
     },
     "Solaris": {
