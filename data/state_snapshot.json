@@ -1,6 +1,6 @@
 {
   "day": "2026-12-19",
-  "updated": "2026-12-19 18:50",
+  "updated": "2026-12-19 18:59",
   "rows": {
     "HPOI/139055": {
       "source": "HPOI",
@@ -15098,7 +15098,7 @@
       "price": "2900",
       "currency": "JPY",
       "status": "预订中",
-      "stock_note": "",
+      "stock_note": "预订已满",
       "preorder_end": "",
       "release": "2027-04",
       "follows": 0,
@@ -15136,7 +15136,7 @@
       "price": "2900",
       "currency": "JPY",
       "status": "预订中",
-      "stock_note": "",
+      "stock_note": "预订已满",
       "preorder_end": "",
       "release": "2027-04",
       "follows": 0,
@@ -15155,7 +15155,7 @@
       "price": "2900",
       "currency": "JPY",
       "status": "预订中",
-      "stock_note": "",
+      "stock_note": "预订已满",
       "preorder_end": "",
       "release": "2027-04",
       "follows": 0,
@@ -15174,7 +15174,7 @@
       "price": "2900",
       "currency": "JPY",
       "status": "预订中",
-      "stock_note": "",
+      "stock_note": "预订已满",
       "preorder_end": "",
       "release": "2027-04",
       "follows": 0,
@@ -15288,7 +15288,7 @@
       "price": "2900",
       "currency": "JPY",
       "status": "预订中",
-      "stock_note": "",
+      "stock_note": "预订已满",
       "preorder_end": "",
       "release": "2027-04",
       "follows": 0,
@@ -58611,7 +58611,7 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 246,
+      "follows": 251,
       "wants": 29,
       "preorders": 3,
       "owned": 0,
@@ -61865,6 +61865,44 @@
       "preorders": 1,
       "owned": 0,
       "stats_date": "2026-12-19"
+    },
+    "HPOI/141825": {
+      "source": "HPOI",
+      "id": "141825",
+      "first_seen": "2026-12-19",
+      "name": "《复仇者联盟5》史蒂夫·罗杰斯 (普通版 / 特别版)",
+      "maker": "Hot Toys",
+      "series": "漫威、复仇者联盟5:毁灭之日",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "未知",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-19"
+    },
+    "HPOI/141824": {
+      "source": "HPOI",
+      "id": "141824",
+      "first_seen": "2026-12-19",
+      "name": "《复仇者联盟5》史蒂夫·罗杰斯(豪华版)",
+      "maker": "Hot Toys",
+      "series": "漫威、复仇者联盟5:毁灭之日",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "未知",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-19"
     }
   },
   "products": {
@@ -62306,6 +62344,38 @@
       "heat": 0,
       "buzz": 0
     },
+    "HPOI/141825": {
+      "k": "HPOI/141825",
+      "keys": [
+        "HPOI/141825"
+      ],
+      "day": "2026-12-19",
+      "name": "《复仇者联盟5》史蒂夫·罗杰斯 (普通版 / 特别版)",
+      "cny": null,
+      "pe": "",
+      "rel": "",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/141824": {
+      "k": "HPOI/141824",
+      "keys": [
+        "HPOI/141824"
+      ],
+      "day": "2026-12-19",
+      "name": "《复仇者联盟5》史蒂夫·罗杰斯(豪华版)",
+      "cny": null,
+      "pe": "",
+      "rel": "",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
     "HPOI/141821": {
       "k": "HPOI/141821",
       "keys": [
@@ -62623,8 +62693,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 313,
-      "buzz": 313
+      "heat": 318,
+      "buzz": 318
     },
     "HPOI/141789": {
       "k": "HPOI/141789",
@@ -88472,10 +88542,10 @@
       "pe": "",
       "rel": "2027-04",
       "cov": 1,
-      "sold": 0,
+      "sold": 1,
       "low": 0,
       "heat": 0,
-      "buzz": 0
+      "buzz": 45
     },
     "HLJ/TAT452216800": {
       "k": "HLJ/TAT452216800",
@@ -88488,10 +88558,10 @@
       "pe": "",
       "rel": "2027-04",
       "cov": 1,
-      "sold": 0,
+      "sold": 1,
       "low": 0,
       "heat": 0,
-      "buzz": 0
+      "buzz": 45
     },
     "HLJ/TAT452216700": {
       "k": "HLJ/TAT452216700",
@@ -88504,10 +88574,10 @@
       "pe": "",
       "rel": "2027-04",
       "cov": 1,
-      "sold": 0,
+      "sold": 1,
       "low": 0,
       "heat": 0,
-      "buzz": 0
+      "buzz": 45
     },
     "HLJ/TAT452216600": {
       "k": "HLJ/TAT452216600",
@@ -88520,10 +88590,10 @@
       "pe": "",
       "rel": "2027-04",
       "cov": 1,
-      "sold": 0,
+      "sold": 1,
       "low": 0,
       "heat": 0,
-      "buzz": 0
+      "buzz": 45
     },
     "HLJ/TAT452215000": {
       "k": "HLJ/TAT452215000",
@@ -88536,10 +88606,10 @@
       "pe": "",
       "rel": "2027-04",
       "cov": 1,
-      "sold": 0,
+      "sold": 1,
       "low": 0,
       "heat": 0,
-      "buzz": 0
+      "buzz": 45
     },
     "HLJ/TAT452211900": {
       "k": "HLJ/TAT452211900",

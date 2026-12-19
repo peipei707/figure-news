@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 18:27",
+  "updated": "2026-12-19 18:59",
   "cats": {
     "event": "展会公告",
     "official": "厂商官博",
@@ -18,7 +18,7 @@
       "name": "Hobby Watch",
       "cat": "media",
       "status": "ok",
-      "count": 15,
+      "count": 16,
       "note": ""
     },
     "HJWeb": {
@@ -72,6 +72,22 @@
     }
   },
   "items": [
+    {
+      "id": "13bbc77292be",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "「ブルアカ」よりシロコの新たなフィギュアが12月22日に予約開始健康的な太ももが魅力。3Dライブキービジュアルのシロコが立体化！",
+      "summary": "Yostarは、Android/iOS/PC用RPG「ブルーアーカイブ（ブルアカ）」に関するフィギュア情報を公開した。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166317.html",
+      "day": "2026-12-19",
+      "at": "2026-12-19 18:21",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/317/1.jpg",
+      "thumb": "thumbs/news/13bbc77292be.webp"
+    },
     {
       "id": "bc18fb52d1d9",
       "src": "HJWeb",
