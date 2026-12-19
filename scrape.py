@@ -2297,122 +2297,53 @@ def _variant_flags(text: str) -> set[str]:
     return flags
 
 
-def _score_castoff_photo(raw: bytes) -> tuple[int, int, float, int] | None:
-    """Score a candidate adult figure photo to prefer full-res, upright/square, cast-off (higher skin ratio)
-    studio shots with zero interior pure-white censor dots/stickers or white-clothed patches.
-
-    Returns (aspect_ok, zero_white_blobs, skin_pct, min_dim), higher is better.
-    """
+def _has_white_sidebars(raw: bytes) -> bool:
+    """True when an image was padded into a square with solid pure-white bars on left & right."""
     if Image is None:
-        return None
+        return False
     try:
         with Image.open(io.BytesIO(raw)) as im:
-            ow, oh = im.size
-            if min(ow, oh) < 360:
-                return None
-            aspect_ok = 1 if (min(ow, oh) >= 480 and (ow / max(1, oh)) <= 1.35) else 0
-            sm = im.convert("RGB").resize((160, 200))
+            rgb = im.convert("RGB")
+            w, h = rgb.size
+            if w < 100 or h < 100 or abs(w - h) > max(w, h) * 0.15:
+                return False
+            px = rgb.load()
+            step = max(2, h // 40)
+            ys = range(0, h, step)
+            lw = sum(1 for y in ys if px[2, y][0] >= 248 and px[2, y][1] >= 248 and px[2, y][2] >= 248) / len(ys)
+            rw = sum(1 for y in ys if px[w - 3, y][0] >= 248 and px[w - 3, y][1] >= 248 and px[w - 3, y][2] >= 248) / len(ys)
+            return lw > 0.75 and rw > 0.75
     except Exception:
-        return None
-    w, h = sm.size
-    px = sm.load()
-    is_w = [[px[x, y][0] >= 245 and px[x, y][1] >= 245 and px[x, y][2] >= 245 for x in range(w)] for y in range(h)]
-    # Flood-fill pure-white pixels connected to image borders (white studio backdrop / bedsheet)
-    vis = [[False] * w for _ in range(h)]
-    q: list[tuple[int, int]] = []
-    for x in range(w):
-        if is_w[0][x]:
-            vis[0][x] = True
-            q.append((x, 0))
-        if is_w[h - 1][x]:
-            vis[h - 1][x] = True
-            q.append((x, h - 1))
-    for y in range(h):
-        if is_w[y][0]:
-            vis[y][0] = True
-            q.append((0, y))
-        if is_w[y][w - 1]:
-            vis[y][w - 1] = True
-            q.append((w - 1, y))
-    while q:
-        cx, cy = q.pop()
-        for nx, ny in ((cx + 1, cy), (cx - 1, cy), (cx, cy + 1), (cx, cy - 1)):
-            if 0 <= nx < w and 0 <= ny < h and not vis[ny][nx] and is_w[ny][nx]:
-                vis[ny][nx] = True
-                q.append((nx, ny))
-    # Count isolated interior pure-white islands (>= 90 px on 160x200 = censor blobs / stickers / white lingerie)
-    big_white_blobs = 0
-    for y in range(h):
-        for x in range(w):
-            if is_w[y][x] and not vis[y][x]:
-                cnt = 0
-                vis[y][x] = True
-                sq = [(x, y)]
-                while sq:
-                    cx, cy = sq.pop()
-                    cnt += 1
-                    for nx, ny in ((cx + 1, cy), (cx - 1, cy), (cx, cy + 1), (cx, cy - 1)):
-                        if 0 <= nx < w and 0 <= ny < h and not vis[ny][nx] and is_w[ny][nx]:
-                            vis[ny][nx] = True
-                            sq.append((nx, ny))
-                if cnt >= 90:
-                    big_white_blobs += 1
-    # Warm anime-figure skin-tone ratio in central 70% frame
-    pts = [px[x, y] for y in range(30, 170) for x in range(24, 136)]
-    skin_pct = (
-        sum(
-            1 for r0, g0, b0 in pts
-            if r0 >= 165 and 110 <= g0 <= 235 and 90 <= b0 <= 215
-            and (r0 - g0) >= 10 and (r0 - b0) >= 20 and r0 < 250
-        )
-        / len(pts)
-        * 100.0
-    )
-    return (aspect_ok, 1 if big_white_blobs == 0 else 0, round(skin_pct, 2), min(ow, oh))
+        return False
 
 
-def _pick_best_castoff_lead(fetcher: Fetcher, imgs: list[str], *, max_check: int = 8) -> list[str]:
-    """Reorder a topgkstore gallery so the cleanest full-res cast-off photo (zero white censor dots,
-    highest skin ratio) leads at index 0."""
+def _pick_fullbody_lead(fetcher: Fetcher, imgs: list[str]) -> list[str]:
+    """Keep topgkstore's full-body lead photo at index 0; only promote index 1 if index 0 is
+    a narrow cropped preview (<500px wide) or a white-sidebar padded square."""
     unique = list(dict.fromkeys(imgs))
     if len(unique) <= 1 or Image is None:
         return unique
-
-    def num_of(u: str) -> int:
-        m = re.search(r"-(\d+)(?:-scaled)?\.[a-z]+$", u, re.I)
-        return int(m.group(1)) if m else 999
-
-    # Inspect index 0 plus the lowest-numbered studio photos (often -1..-7 where cast-off shots sit)
-    probe = [unique[0]]
-    for u in sorted(unique[1:], key=num_of):
-        if u not in probe:
-            probe.append(u)
-        if len(probe) >= max_check:
-            break
-
-    scored: list[tuple[tuple[int, int, float, int], str]] = []
-    for u in probe:
-        try:
-            raw = fetcher.image(u)
-        except Exception:
-            continue
-        sc = _score_castoff_photo(raw)
-        if sc is not None:
-            scored.append((sc, u))
-    if not scored:
-        return unique
-    scored.sort(key=lambda x: x[0], reverse=True)
-    best_u = scored[0][1]
-    return [best_u] + [u for u in unique if u != best_u]
+    try:
+        b0 = fetcher.image(unique[0])
+        with Image.open(io.BytesIO(b0)) as im0:
+            w0, h0 = im0.size
+        bad0 = w0 < 500 or (w0 > h0 * 1.15) or _has_white_sidebars(b0)
+        if bad0:
+            for idx in range(1, min(len(unique), 4)):
+                bi = fetcher.image(unique[idx])
+                with Image.open(io.BytesIO(bi)) as imi:
+                    wi, hi = imi.size
+                if wi >= 550 and hi >= wi * 0.9 and not _has_white_sidebars(bi):
+                    return [unique[idx]] + [u for j, u in enumerate(unique) if j != idx]
+    except Exception:
+        pass
+    return unique
 
 
 def enrich_castoff_leads(fetcher: Fetcher, rows: list[dict[str, str]], today: date,
                          max_age_days: int = 2) -> set[str]:
-    """For recent adult rows already on topgkstore.com (single-variant) or TokyoFigure logo covers,
-    upgrade existing lead photos to the cleanest cast-off / non-logo studio photo."""
+    """Repair any TokyoFigure rows whose gallery[0] was a brand .png logo (like MAGI ARTS)."""
     redrawn: set[str] = set()
-
-    # A) Repair any TokyoFigure rows whose gallery[0] was a brand .png logo (like MAGI ARTS)
     for r in rows:
         if r["source"] != "TokyoFigure":
             continue
@@ -2428,40 +2359,6 @@ def enrich_castoff_leads(fetcher: Fetcher, rows: list[dict[str, str]], today: da
                     r["thumb"] = it.thumb
                     redrawn.add(r["first_seen"])
                     log(f"   fixed-logo {r['source']} {r['id']} {r['name'][:38]} -> {clean_gals[0].rsplit('/', 1)[-1]}")
-
-    # B) Re-rank already-enriched single-variant topgkstore galleries to prefer zero-white-dot cast-off covers
-    # Group by identical topgkstore gallery so multi-site siblings share 1 check
-    by_gal: dict[str, list[dict[str, str]]] = {}
-    for r in rows:
-        if age_days(r, today) < 0 or age_days(r, today) > max_age_days:
-            continue
-        if "topgkstore.com/" not in (r.get("image_url") or "").lower():
-            continue
-        if has_minor_risk_hint(f"{r.get('name', '')} {r.get('name_alt', '')}"):
-            continue
-        # Skip dual-variant color/costume splits whose lead image was explicitly chosen from WooCommerce variation
-        vflags = _variant_flags(f"{r.get('name', '')} {r.get('name_alt', '')}")
-        if vflags & {"cow", "white", "black"}:
-            continue
-        gals = [u for u in (r.get("gallery") or "").split("|") if u]
-        if len(gals) < 2:
-            continue
-        gkey = "|".join(sorted(gals))
-        by_gal.setdefault(gkey, []).append(r)
-
-    for grp in by_gal.values():
-        gals = [u for u in (grp[0].get("gallery") or "").split("|") if u]
-        reordered = _pick_best_castoff_lead(fetcher, gals, max_check=6)
-        if not reordered or reordered[0] == grp[0].get("image_url"):
-            continue
-        for r in grp:
-            r["image_url"] = reordered[0]
-            r["gallery"] = join_gallery(reordered, limit=6)
-            it = Item(**{k: r.get(k, "") for k in CSV_FIELDS})
-            if save_thumb(fetcher, it, force=True):
-                r["thumb"] = it.thumb
-                redrawn.add(r["first_seen"])
-                log(f"   castoff-lead {r['source']} {r['id']} {r['name'][:38]} -> {reordered[0].rsplit('/', 1)[-1]}")
     return redrawn
 
 
@@ -2690,24 +2587,14 @@ def enrich_adult_uncensored(fetcher: Fetcher, rows: list[dict[str, str]], today:
         if not best_imgs:
             continue
 
-        # Pick best lead photo: for variation-locked listings keep the exact variation photo first
-        # (only swapping out narrow <500px teasers); for single-variant adult figures, prefer the
-        # cleanest cast-off (unclothed, zero white censor dots) studio photo automatically.
-        lead_imgs = list(best_imgs)
-        if not best_var_id and len(lead_imgs) >= 2:
-            lead_imgs = _pick_best_castoff_lead(fetcher, lead_imgs, max_check=8)
-        elif len(lead_imgs) >= 2 and Image is not None:
-            try:
-                b0 = fetcher.image(lead_imgs[0])
-                with Image.open(io.BytesIO(b0)) as im0:
-                    w0, h0 = im0.size
-                if w0 < 500:
-                    b1 = fetcher.image(lead_imgs[1])
-                    with Image.open(io.BytesIO(b1)) as im1:
-                        if im1.size[0] >= 550:
-                            lead_imgs = [lead_imgs[1], lead_imgs[0], *lead_imgs[2:]]
-            except Exception:
-                pass
+        # Pick full-body lead photo (never swap to zoomed-in close-ups or white-sidebar squares)
+        lead_imgs = _pick_fullbody_lead(fetcher, list(best_imgs))
+        # If even the chosen topgkstore lead image is a white-sidebar padded square, skip replacing an official full-body shot
+        try:
+            if _has_white_sidebars(fetcher.image(lead_imgs[0])):
+                continue
+        except Exception:
+            pass
 
         for r in grp:
             r["image_url"] = lead_imgs[0]
