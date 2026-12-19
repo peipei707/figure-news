@@ -92,7 +92,7 @@ APE_INSIGHT_SKIP_WORDS = (
     "肉感美少年", "男の娘", "伪娘", "つるぺた", "貧乳", "贫乳", "ロリ", "萝莉",
     "ガレージキット", "garage kit", "今週の新商品情報", "出荷", "フォトギャラリー", "お知らせ",
 )
-UNCENSORED_IMG_HOSTS = ("ape-insight.jp", "topgkstore.com")
+UNCENSORED_IMG_HOSTS = ("ape-insight.jp", "topgkstore.com", "native-store.net")
 
 
 def is_uncensored_img_url(url: str) -> bool:
