@@ -744,26 +744,76 @@ def build_data(rows: list[dict[str, str]], today: date, last_run: dict) -> dict:
     }
 
 
+def load_optional_json(path: Path):
+    if not path.exists():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
 def main() -> None:
     rows = load_rows()
     last_run_path = ROOT / "data" / "last_run.json"
     last_run = json.loads(last_run_path.read_text(encoding="utf-8")) if last_run_path.exists() else {}
     data = build_data(rows, datetime.now(BEIJING).date(), last_run)
 
+    brief = load_optional_json(ROOT / "data" / "brief.json")
+    events = load_optional_json(ROOT / "data" / "events.json")
+    news = load_optional_json(ROOT / "data" / "news.json")
+
     OUT.mkdir(exist_ok=True)
     shutil.rmtree(OUT / "thumbs", ignore_errors=True)
     copied = 0
+    thumb_map: dict[str, str] = {}
+
+    def copy_thumb(src: str) -> str:
+        nonlocal copied
+        if not src:
+            return ""
+        if src in thumb_map:
+            return thumb_map[src]
+        full = ROOT / src
+        if not full.is_file():
+            return ""
+        dest = OUT / src
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(full, dest)
+        digest = hashlib.md5(dest.read_bytes()).hexdigest()[:8]
+        hashed = f"{src}?v={digest}"
+        thumb_map[src] = hashed
+        copied += dest.stat().st_size
+        return hashed
+
     for item in data["items"]:
         src = item.get("img")
         if not src:
             continue
-        dest = OUT / src
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(ROOT / src, dest)
-        item |= frame_of(dest)
-        digest = hashlib.md5(dest.read_bytes()).hexdigest()[:8]
-        item["img"] = f"{src}?v={digest}"
-        copied += dest.stat().st_size
+        hashed = copy_thumb(src)
+        if hashed:
+            item |= frame_of(OUT / src)
+            item["img"] = hashed
+
+    if brief:
+        for np in brief.get("news_picks") or []:
+            if np.get("thumb"):
+                np["thumb"] = copy_thumb(np["thumb"])
+        for np in (brief.get("week") or {}).get("news_picks") or []:
+            if np.get("thumb"):
+                np["thumb"] = copy_thumb(np["thumb"])
+        data["brief"] = brief
+    if events and isinstance(events.get("items"), list):
+        for ev in events["items"]:
+            ev_img = ev.get("img")
+            if ev_img:
+                ev["img"] = copy_thumb(ev_img)
+        data["events"] = events
+    if news and isinstance(news.get("items"), list):
+        for n in news["items"]:
+            if n.get("thumb"):
+                n["thumb"] = copy_thumb(n["thumb"])
+        data["news"] = news
     static = PAGE / "static"
     if static.is_dir():
         shutil.copytree(static, OUT, dirs_exist_ok=True)
@@ -787,10 +837,13 @@ def main() -> None:
     (OUT / "version.json").write_text(json.dumps({"updated": data["updated"]}) + "\n", encoding="utf-8")
 
     merged = sum(1 for item in data["items"] if len(item["keys"]) > 1)
+    ev_n = len((data.get("events") or {}).get("items", []))
+    news_n = len((data.get("news") or {}).get("items", []))
+    brief_mode = (data.get("brief") or {}).get("mode", "none")
     print(f"build/index.html  {(OUT / 'index.html').stat().st_size / 1024:.0f} KB, "
           f"{len(data['items'])} products from {len(rows)} rows ({merged} listed by more than one source), "
-          f"{len(data['days'])} days")
-    print(f"build/thumbs      {copied / 1024:.0f} KB, {sum(1 for i in data['items'] if i.get('img'))} thumbnails")
+          f"{len(data['days'])} days, {ev_n} events, {news_n} news, brief={brief_mode}")
+    print(f"build/thumbs      {copied / 1024:.0f} KB, {len(thumb_map)} thumbnails")
 
 
 if __name__ == "__main__":

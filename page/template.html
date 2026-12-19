@@ -56,6 +56,7 @@ __APP_CSS__
     <h1 id="headline">手办新品日报</h1>
     <p id="subline"></p>
   </div>
+  <section class="brief" id="brief" aria-label="今日情报晨报" hidden></section>
   <div class="picks scroll-x" id="picks" role="group" aria-label="今日看点"></div>
 </section>
 
@@ -113,6 +114,15 @@ __APP_CSS__
           <tbody></tbody>
         </table>
       </div>
+      <div id="news-runs-wrap" hidden>
+        <h3 class="runs-sub">行业雷达（公开 RSS）</h3>
+        <div class="tbl">
+          <table id="news-runs">
+            <thead><tr><th>情报源</th><th>状态</th><th>近14天</th><th>备注</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
       <p class="foot-links">
         <a href="https://github.com/peipei707/figure-news" rel="noopener">GitHub 仓库</a>
         <a href="https://github.com/peipei707/figure-news/blob/main/data/items.csv" rel="noopener">完整数据（CSV）</a>
@@ -126,6 +136,7 @@ __APP_CSS__
         <li id="rate-note">页面上的 ¥ 一律指人民币，日元价格写作「日元」。</li>
         <li>作品名和厂商统一成中文常用叫法；商品名保留来源原文（HPOI 中文，Good Smile、Native、MegaHouse、KDcolle、Tokyo Figure、Sofmap 日文，HLJ、Hobby-Genki、Nin-Nin-Game、Solaris Japan、Figuya 英文）。</li>
         <li>「全网热度」综合多站同步上架数、满订/紧俏预警、再贩记录与 HPOI 人气（关注、想买、预订、已入、评分，在收录当天、第 2 天和第 7 天各读一次）。</li>
+        <li>「今日情报晨报」「异动」与「行业」由雷达脚本在每日抓取后自动生成：自动比对满订、余量紧俏、调价、HPOI 人气飙升及 3 天内截订，并汇总 Figsoku、Hobby Watch、Hobby Japan、WF 官网、GSC/MaxFactory/Native/Insight 官博与 Toyark 的公开 RSS（配置密钥后同步推送至 Telegram）。</li>
       </ul>
     </section>
     <section>

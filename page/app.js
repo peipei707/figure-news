@@ -4,6 +4,20 @@
   const DATA = JSON.parse(document.getElementById("figure-data").textContent);
   const TYPES = DATA.types || {};
   const TYPE_ORDER = Object.keys(TYPES);
+  const BRIEF = DATA.brief || null;
+  const EVENTS_META = DATA.events || {};
+  const EVENTS = EVENTS_META.items || [];
+  const EVENT_TYPES = EVENTS_META.types || {
+    closing_soon: "临期截订", sold_out: "新满订", low_stock: "余量紧俏",
+    price_drop: "降价变动", price_up: "涨价变动", restock: "恢复可订",
+    heat_surge: "人气飙升", release_change: "发售变动", hot_new: "高热新品", price_gap: "渠道价差",
+  };
+  const EVENT_TYPE_ORDER = Object.keys(EVENT_TYPES);
+  const NEWS_META = DATA.news || {};
+  const NEWS = NEWS_META.items || [];
+  const NEWS_CATS = NEWS_META.cats || { event: "展会公告", official: "厂商官博", media: "行业媒体", west: "欧美可动" };
+  const NEWS_CAT_ORDER = Object.keys(NEWS_CATS);
+  const NEWS_QUICK_TAGS = ["展会", "原型", "开订", "再贩", "延期", "可动"];
   const SOURCES = {
     HPOI: { name: "HPOI", short: "HPOI" },
     GoodSmile: { name: "Good Smile 官网", short: "GSC" },
@@ -212,6 +226,10 @@
     view: store.get("fn-view", "grid") === "list" ? "list" : "grid",
     adult: store.get("fn-adult", true) !== false,
     old: store.get("fn-old", false) === true,
+    alertType: "all",
+    newsCat: "all",
+    newsTag: "",
+    briefOpen: store.get("fn-brief-open", true) !== false,
   };
   const SETS = ["src", "scale", "price", "maker", "ip"];
   // Days already opened in this browser; the others get a dot in the day strip.
@@ -513,11 +531,36 @@
     else { pager.unobserve(sentinel); pager.observe(sentinel); }
   }
 
-  // ---- header: tabs, days, headline, picks
-  const TABS = [["new", "新品"], ["due", "预订"], ["fav", "收藏"]];
+  // ---- header: tabs, days, headline, brief, picks
+  const TABS = [["new", "新品"], ["due", "预订"], ["alerts", "异动"], ["news", "行业"], ["fav", "收藏"]];
+  const visibleEvents = () => EVENTS.filter((ev) => state.adult || !ev.adult);
+  const recentNewsCount = () => NEWS.filter((n) => {
+    const gap = daysTo(n.day);
+    return gap != null && gap >= -2;
+  }).length;
+  function switchTab(key) {
+    if (state.tab === key) return;
+    state.tab = key;
+    state.sort = "auto";
+    render();
+    if (!$("sheet").open && !$("filters").open) {
+      const target = key === "new" ? location.pathname + location.search : `#tab=${key}`;
+      history.replaceState(null, "", target);
+    }
+  }
   function renderTabs() {
     const closing = items.filter((it) => it.left != null && it.left <= 7 && (state.adult || !it.adult));
-    const counts = { due: closing.length, fav: favItems().length };
+    const recentAlerts = visibleEvents().filter((ev) => {
+      const gap = daysTo(ev.day);
+      return gap != null && gap >= -2 && ev.severity !== "low";
+    });
+    const urgentAlert = recentAlerts.some((ev) => ev.severity === "high");
+    const counts = {
+      due: closing.length,
+      alerts: recentAlerts.length,
+      news: recentNewsCount(),
+      fav: favItems().length,
+    };
     const box = $("tabs");
     const focused = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.tab : null;
     box.replaceChildren();
@@ -532,15 +575,15 @@
         if (key === "due") {
           n.title = "7 天内截订的件数";
           if (closing.some((it) => it.left <= 3)) n.classList.add("urgent");
+        } else if (key === "alerts") {
+          n.title = "近 3 天中高优先级异动";
+          if (urgentAlert) n.classList.add("urgent");
+        } else if (key === "news") {
+          n.title = "近 48 小时行业与展会动态";
         }
         b.append(n);
       }
-      b.addEventListener("click", () => {
-        if (state.tab === key) return;
-        state.tab = key;
-        state.sort = "auto";
-        render();
-      });
+      b.addEventListener("click", () => switchTab(key));
       box.append(b);
       if (focused === key) b.focus();
     }
@@ -602,14 +645,223 @@
       p.append(span);
     }
   }
+  function renderBrief() {
+    const box = $("brief");
+    if (!BRIEF || state.tab !== "new") {
+      box.hidden = true;
+      return;
+    }
+    box.hidden = false;
+    box.classList.toggle("collapsed", !state.briefOpen);
+    box.replaceChildren();
+
+    const wk = BRIEF.week || BRIEF;
+    const st = wk.stats || BRIEF.stats || {};
+    const liveAlertsN = visibleEvents().filter((ev) => {
+      const gap = daysTo(ev.day);
+      return gap != null && gap >= -6 && ev.severity !== "low";
+    }).length;
+    const weekNewsN = NEWS.filter((n) => {
+      const gap = daysTo(n.day);
+      return gap != null && gap >= -6;
+    }).length;
+    const head = el("div", "brief-head");
+    const isAi = BRIEF.mode === "ai";
+    head.append(
+      el("span", `brief-badge${isAi ? " ai" : ""}`, isAi ? "AI 本周周报" : "本周雷达周报"),
+      el("h2", "brief-title", wk.headline || BRIEF.headline || "本周手办情报雷达")
+    );
+    const acts = el("div", "brief-acts");
+    const tog = el("button", "brief-btn", state.briefOpen ? "收起" : "展开");
+    tog.type = "button";
+    tog.setAttribute("aria-expanded", String(state.briefOpen));
+    tog.addEventListener("click", () => {
+      state.briefOpen = !state.briefOpen;
+      store.set("fn-brief-open", state.briefOpen);
+      renderBrief();
+    });
+    acts.append(tog);
+    head.append(acts);
+    box.append(head);
+
+    if (!state.briefOpen) return;
+
+    const body = el("div", "brief-body");
+
+    // 1. Visual 7-day KPI strip (weekly overview, completely distinct from daily picks below)
+    const kpis = el("div", "brief-kpis");
+    const addKpi = (label, num, cls, act) => {
+      const b = el("button", `brief-kpi ${cls || ""}`);
+      b.type = "button";
+      b.append(el("small", null, label), el("b", null, fmt(num || 0)));
+      b.addEventListener("click", act);
+      kpis.append(b);
+    };
+    addKpi("本周新品", st.new_items, "", () => { state.day = "all"; render(); scrollToList(); });
+    addKpi("本周可订", st.preorder, "ok", () => { state.day = "all"; state.flags.clear(); state.flags.add("pre"); render(); scrollToList(); });
+    addKpi("7日内截订", st.closing_7d != null ? st.closing_7d : (BRIEF.stats || {}).closing_7d, st.closing_7d ? "due" : "", () => switchTab("due"));
+    addKpi("本周异动", st.alerts_7d != null ? st.alerts_7d : liveAlertsN, liveAlertsN ? "soon" : "", () => switchTab("alerts"));
+    addKpi("本周行业", st.news_7d != null ? st.news_7d : weekNewsN, "", () => switchTab("news"));
+    body.append(kpis);
+
+    if (wk.overview) body.append(el("p", "brief-overview", wk.overview));
+
+    const openItemOrAlerts = (k, from) => {
+      const target = k && byKey.get(k);
+      if (target) openSheet(target, { push: true, from });
+      else switchTab("alerts");
+    };
+
+    // 2. Hero visual photo cards: This week's top 5 figures
+    const hls = wk.highlights || BRIEF.highlights || [];
+    if (hls.length) {
+      const sec = el("div", "brief-sec");
+      const h = el("h3", "brief-col-h");
+      h.append(el("span", null, `本周重点新品（${wk.range ? `${wk.range} ` : "近 7 天"}全网热度精选 · 点图看详情）`));
+      sec.append(h);
+      const strip = el("div", "brief-hl-grid");
+      for (const item of hls.slice(0, 5)) {
+        const target = item.k && byKey.get(item.k);
+        const btn = el("button", "brief-hl");
+        btn.type = "button";
+        const pic = shot(target || {}, false, false);
+        if (item.badge) pic.append(el("span", `brief-hl-tag ${item.tone || ""}`, item.badge));
+        const info = el("div", "brief-hl-info");
+        const priceTxt = item.price || (target ? priceText(target) : "");
+        const dayTag = item.day ? md(item.day) : (target && target.day ? md(target.day) : "");
+        const subTxt = [item.maker || (target && target.maker), item.scale || (target && target.scale), dayTag].filter(Boolean).join(" · ") || item.reason;
+        info.append(
+          say("span", "brief-hl-name", item.title),
+          say("span", "brief-hl-meta", subTxt),
+          el("span", "brief-hl-price", priceTxt || item.reason || "")
+        );
+        btn.append(pic, info);
+        btn.addEventListener("click", () => openItemOrAlerts(item.k, btn));
+        strip.append(btn);
+      }
+      sec.append(strip);
+      body.append(sec);
+    }
+
+    // 3. Bottom two-column visual mini-cards: Alerts + Industry news
+    const grid = el("div", "brief-grid");
+    const col1 = el("div", "brief-col");
+    const wkAlerts = wk.alerts || BRIEF.alerts || [];
+    if (wkAlerts.length) {
+      const h = el("h3", "brief-col-h");
+      h.append(el("span", null, "近期异动与截订提醒"));
+      const moreBtn = el("button", null, "全部异动 →");
+      moreBtn.type = "button";
+      moreBtn.addEventListener("click", () => switchTab("alerts"));
+      h.append(moreBtn);
+      col1.append(h);
+      const ul = el("ul", "brief-list");
+      for (const a of wkAlerts.slice(0, 3)) {
+        const li = el("li");
+        const target = a.k && byKey.get(a.k);
+        const b = el("button", "brief-card");
+        b.type = "button";
+        const pic = shot(target || {}, false, true);
+        const bd = el("div", "brief-card-body");
+        const top = el("div", "brief-card-top");
+        const badgeLabel = a.badge || EVENT_TYPES[a.type] || "异动";
+        top.append(el("span", `alert-badge ${alertTone(a)}`, badgeLabel));
+        if (target && target.maker) top.append(say("span", null, target.maker));
+        const titleStr = a.name || (target && target.name) || a.text;
+        const subStr = a.title || a.detail || "";
+        bd.append(top, say("span", "brief-card-title", titleStr));
+        if (subStr && subStr !== titleStr) bd.append(say("span", "brief-card-sub", subStr));
+        b.append(pic, bd);
+        b.addEventListener("click", () => openItemOrAlerts(a.k, b));
+        li.append(b);
+        ul.append(li);
+      }
+      col1.append(ul);
+    }
+    if (col1.childElementCount) grid.append(col1);
+
+    const col2 = el("div", "brief-col");
+    const wkNews = wk.news_picks || BRIEF.news_picks || [];
+    if (wkNews.length) {
+      const h = el("h3", "brief-col-h");
+      h.append(el("span", null, "本周行业与展会速览"));
+      const moreBtn = el("button", null, "全部行业动态 →");
+      moreBtn.type = "button";
+      moreBtn.addEventListener("click", () => switchTab("news"));
+      h.append(moreBtn);
+      col2.append(h);
+      const ul = el("ul", "brief-list");
+      for (const n of wkNews.slice(0, 3)) {
+        const li = el("li");
+        const href = safeUrl(n.url);
+        const a = el("a", "brief-card news");
+        if (href) {
+          a.href = href;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+        }
+        const pic = el("div", "brief-news-pic");
+        const thumbSrc = (n.thumb && /^thumbs\//.test(n.thumb)) ? n.thumb : safeUrl(n.img);
+        if (thumbSrc) {
+          const im = el("img");
+          im.alt = "";
+          im.loading = "lazy";
+          im.decoding = "async";
+          if (!/^thumbs\//.test(thumbSrc)) im.referrerPolicy = "no-referrer";
+          im.src = thumbSrc;
+          im.addEventListener("error", () => pic.replaceChildren(el("span", null, n.src || "资讯")), { once: true });
+          pic.append(im);
+        } else {
+          pic.append(el("span", null, n.src || "资讯"));
+        }
+        const bd = el("div", "brief-card-body");
+        const top = el("div", "brief-card-top");
+        if (n.src) top.append(el("span", `news-cat ${n.cat || ""}`, n.src));
+        for (const t of (n.tags || []).slice(0, 2)) top.append(el("span", "news-tag", t));
+        bd.append(top, say("span", "brief-card-title", n.title));
+        const isTagEcho = n.note && n.note.split(" · ").every((part) => (n.tags || []).includes(part) || NEWS_QUICK_TAGS.includes(part));
+        if (n.note && !isTagEcho) bd.append(say("span", "brief-card-sub", n.note));
+        a.append(pic, bd);
+        li.append(a);
+        ul.append(li);
+      }
+      col2.append(ul);
+    }
+    if (col2.childElementCount) grid.append(col2);
+    if (grid.childElementCount) body.append(grid);
+
+    if (BRIEF.tips && BRIEF.tips.length) {
+      const tips = el("div", "brief-tips");
+      for (const t of BRIEF.tips) tips.append(el("span", null, `💡 ${t}`));
+      if (BRIEF.generated_at) tips.append(el("span", null, `更新于 ${BRIEF.generated_at}${BRIEF.model ? ` · ${BRIEF.model}` : ""}`));
+      body.append(tips);
+    }
+    box.append(body);
+  }
   function renderLede(pool) {
     const picks = $("picks");
     picks.replaceChildren();
+    renderBrief();
     if (state.tab === "due") {
       $("headline").textContent = "预订日程";
       const week = pool.filter((it) => it.left != null && it.left <= 7).length;
       facts([["", fmt(week), "件 7 天内截订"], ["", fmt(pool.filter((it) => it.left != null).length), "件在预订期内"],
         pool.some((it) => it.opens != null) && ["", fmt(pool.filter((it) => it.opens != null).length), "件即将开订"]]);
+    } else if (state.tab === "alerts") {
+      const evs = visibleEvents();
+      const highN = evs.filter((e) => e.severity === "high").length;
+      const closingN = evs.filter((e) => e.type === "closing_soon").length;
+      $("headline").textContent = "异动监控";
+      facts([["近 30 天记录", fmt(evs.length), "条"],
+        highN && ["", fmt(highN), "条高优先级"],
+        closingN && ["", fmt(closingN), "件 3 天内截订"],
+        "点击任意卡片查看完整比价与规格"]);
+    } else if (state.tab === "news") {
+      const okFeeds = Object.values(NEWS_META.runs || {}).filter((r) => r.status === "ok").length;
+      $("headline").textContent = "行业与展会动态";
+      facts([["近 14 天收录", fmt(NEWS.length), "条"],
+        ["近 48 小时", fmt(recentNewsCount()), "条"],
+        okFeeds && ["来自", fmt(okFeeds), "个公开 RSS 源"]]);
     } else if (state.tab === "fav") {
       $("headline").textContent = "我的收藏";
       facts([["", fmt(pool.length), "件"], "只保存在这台设备的浏览器里"]);
@@ -824,13 +1076,223 @@
     state.type = "all";
     state.flags.clear();
     for (const group of SETS) state[group].clear();
+    state.alertType = "all";
+    state.newsCat = "all";
+    state.newsTag = "";
     state.q = "";
     state.words = [];
     $("q").value = "";
   }
 
+  // ---- alerts & industry news feed views
+  const alertTone = (ev) => {
+    if (ev.type === "price_drop" || ev.type === "restock") return "ok";
+    if (ev.severity === "high" || ev.type === "sold_out") return "due";
+    if (ev.severity === "med" || ev.type === "closing_soon" || ev.type === "low_stock" || ev.type === "heat_surge") return "soon";
+    return "";
+  };
+  function renderAlertsView() {
+    const allEvs = visibleEvents();
+    const byWords = (ev) => {
+      if (!state.words.length) return true;
+      const hay = [ev.name, ev.maker, ev.ip, ev.title, ev.detail, EVENT_TYPES[ev.type]].filter(Boolean).join(" ").toLowerCase();
+      return state.words.every((w) => hay.includes(w));
+    };
+    const matched = allEvs.filter(byWords);
+    const chips = $("chips");
+    chips.replaceChildren();
+    chips.append(chip("全部", matched.length, state.alertType === "all", () => { state.alertType = "all"; render(); }));
+    for (const t of EVENT_TYPE_ORDER) {
+      const n = matched.filter((e) => e.type === t).length;
+      if (!n && state.alertType !== t) continue;
+      chips.append(chip(EVENT_TYPES[t], n, state.alertType === t, () => { state.alertType = state.alertType === t ? "all" : t; render(); }));
+    }
+    const list = state.alertType === "all" ? matched : matched.filter((e) => e.type === state.alertType);
+    const hostList = $("list");
+    hostList.replaceChildren();
+    queue = [];
+    cursor = 0;
+    if (pager) pager.unobserve(sentinel);
+
+    const groups = new Map();
+    for (const ev of list) {
+      const d = ev.day || "未知";
+      if (!groups.has(d)) groups.set(d, []);
+      groups.get(d).push(ev);
+    }
+    for (const [day, evs] of groups.entries()) {
+      const sec = el("section", "sec");
+      const h = el("h2", "sec-h");
+      const label = /^\d{4}-\d{2}-\d{2}$/.test(day) ? `${dayInfo(day).long}（${dayInfo(day).near}）` : day;
+      h.append(el("span", null, label), el("i", null, `${evs.length} 条`));
+      sec.append(h);
+      const ul = el("ul", "feed-list");
+      for (const ev of evs) {
+        const li = el("li", "feed-row");
+        const target = byKey.get(ev.k);
+        const a = el("a", "alert-hit");
+        a.href = target ? `#item=${encodeURIComponent(target.k)}` : "#tab=alerts";
+        a.addEventListener("click", (e) => {
+          if (!plainClick(e)) return;
+          e.preventDefault();
+          if (target) openSheet(target, { push: true, from: a });
+          else toast("该商品已超过最近 30 天展示窗口");
+        });
+        const pic = shot(target || { img: ev.img }, false, true);
+        const main = el("div", "alert-main");
+        const meta = el("div", "alert-meta");
+        meta.append(el("span", `alert-badge ${alertTone(ev)}`, EVENT_TYPES[ev.type] || ev.type));
+        if (ev.severity === "high") meta.append(el("span", "alert-badge due", "高优"));
+        const sub = [ev.maker, ev.ip].filter(Boolean).join(" · ");
+        if (sub) meta.append(say("span", null, sub));
+        const msg = el("p", "alert-msg");
+        msg.append(el("b", null, ev.title));
+        if (ev.detail) msg.append(` — ${ev.detail}`);
+        main.append(meta, say("h3", "alert-name", ev.name), msg);
+        a.append(pic, main);
+        li.append(a);
+        ul.append(li);
+      }
+      sec.append(ul);
+      hostList.append(sec);
+    }
+
+    const empty = $("empty");
+    empty.hidden = list.length > 0;
+    if (!list.length) {
+      const filtered = allEvs.length > 0;
+      $("empty-title").textContent = filtered ? "没有符合条件的异动记录" : "暂无异动记录";
+      $("empty-text").textContent = filtered ? "换个关键词，或者切换异动类型。" : "每日抓取完成后会自动记录满订、紧俏、调价、人气飙升与 3 天内截订。";
+      $("reset").hidden = !filtered;
+    }
+    $("hidden-note").hidden = true;
+  }
+
+  function renderNewsView() {
+    const byWords = (n) => {
+      if (!state.words.length) return true;
+      const hay = [n.title, n.zh, n.note, n.summary, n.src_name, NEWS_CATS[n.cat], ...(n.tags || [])]
+        .filter(Boolean).join(" ").toLowerCase();
+      return state.words.every((w) => hay.includes(w));
+    };
+    const matched = NEWS.filter(byWords);
+    const chips = $("chips");
+    chips.replaceChildren();
+    chips.append(chip("全部", matched.length, state.newsCat === "all" && !state.newsTag, () => {
+      state.newsCat = "all"; state.newsTag = ""; render();
+    }));
+    for (const c of NEWS_CAT_ORDER) {
+      const n = matched.filter((x) => x.cat === c && (!state.newsTag || (x.tags || []).includes(state.newsTag))).length;
+      if (!n && state.newsCat !== c) continue;
+      chips.append(chip(NEWS_CATS[c], n, state.newsCat === c, () => {
+        state.newsCat = state.newsCat === c ? "all" : c; render();
+      }));
+    }
+    chips.append(el("span", "rule"));
+    for (const tag of NEWS_QUICK_TAGS) {
+      const n = matched.filter((x) => (state.newsCat === "all" || x.cat === state.newsCat) && (x.tags || []).includes(tag)).length;
+      if (!n && state.newsTag !== tag) continue;
+      chips.append(chip(tag, n, state.newsTag === tag, () => {
+        state.newsTag = state.newsTag === tag ? "" : tag; render();
+      }));
+    }
+
+    const list = matched.filter((x) => (state.newsCat === "all" || x.cat === state.newsCat)
+      && (!state.newsTag || (x.tags || []).includes(state.newsTag)));
+    const hostList = $("list");
+    hostList.replaceChildren();
+    queue = [];
+    cursor = 0;
+    if (pager) pager.unobserve(sentinel);
+
+    const groups = new Map();
+    for (const n of list) {
+      const d = n.day || "未知";
+      if (!groups.has(d)) groups.set(d, []);
+      groups.get(d).push(n);
+    }
+    for (const [day, arr] of groups.entries()) {
+      const sec = el("section", "sec");
+      const h = el("h2", "sec-h");
+      const label = /^\d{4}-\d{2}-\d{2}$/.test(day) ? `${dayInfo(day).long}（${dayInfo(day).near}）` : day;
+      h.append(el("span", null, label), el("i", null, `${arr.length} 条`));
+      sec.append(h);
+      const ul = el("ul", "feed-list");
+      for (const n of arr) {
+        const li = el("li", "feed-row");
+        const a = el("a", "news-hit");
+        const href = safeUrl(n.url);
+        if (href) {
+          a.href = href;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+        }
+        const main = el("div", "news-main");
+        const meta = el("div", "news-meta");
+        meta.append(el("span", `news-cat ${n.cat || ""}`, NEWS_CATS[n.cat] || n.cat || "资讯"));
+        meta.append(el("span", null, n.src_name || n.src));
+        if (n.at && n.at.length >= 16) meta.append(el("span", null, n.at.slice(11, 16)));
+        for (const tag of (n.tags || []).slice(0, 3)) meta.append(el("span", "news-tag", tag));
+        main.append(meta);
+        if (n.zh) {
+          main.append(el("h3", "news-title", n.zh), say("p", "news-orig", n.title));
+        } else {
+          main.append(say("h3", "news-title", n.title));
+        }
+        const desc = n.note || n.summary;
+        if (desc) main.append(say("p", "news-desc", desc));
+        a.append(main);
+        const thumbSrc = (n.thumb && /^thumbs\//.test(n.thumb)) ? n.thumb : safeUrl(n.img);
+        if (thumbSrc) {
+          const im = el("img", "news-thumb");
+          im.alt = "";
+          im.loading = "lazy";
+          im.decoding = "async";
+          if (!/^thumbs\//.test(thumbSrc)) im.referrerPolicy = "no-referrer";
+          im.src = thumbSrc;
+          im.addEventListener("error", () => im.remove(), { once: true });
+          a.append(im);
+        }
+        li.append(a);
+        ul.append(li);
+      }
+      sec.append(ul);
+      hostList.append(sec);
+    }
+
+    const empty = $("empty");
+    empty.hidden = list.length > 0;
+    if (!list.length) {
+      const filtered = NEWS.length > 0;
+      $("empty-title").textContent = filtered ? "没有符合条件的行业动态" : "暂无行业动态";
+      $("empty-text").textContent = filtered ? "换个关键词，或者清除分类筛选。" : "每日运行雷达脚本后会汇总 9 个公开手办与展会 RSS 源。";
+      $("reset").hidden = !filtered;
+    }
+    $("hidden-note").hidden = true;
+  }
+
   // ---- the whole page
   function render() {
+    const isFeedTab = state.tab === "alerts" || state.tab === "news";
+    const mobile = window.matchMedia("(max-width: 599px)").matches;
+    $("q").placeholder = state.tab === "alerts" ? "搜异动商品、厂商、作品"
+      : state.tab === "news" ? "搜行业新闻、展会、厂商"
+      : mobile ? "搜名称、作品" : "搜名称、作品、厂商";
+    $("sorter").hidden = isFeedTab;
+    $("open-filters").hidden = isFeedTab;
+    $("view-grid").parentElement.hidden = isFeedTab;
+
+    if (isFeedTab) {
+      renderTabs();
+      renderDays();
+      renderLede([]);
+      $("active").hidden = true;
+      $("filter-count").hidden = true;
+      if (state.tab === "alerts") renderAlertsView();
+      else renderNewsView();
+      return;
+    }
+
     const all = scope();
     const pool = all.filter(shown);
     const list = pool.filter((it) => match(it));
@@ -1159,10 +1621,18 @@
     if (!m) return null;
     try { return byKey.get(decodeURIComponent(m[1])) || null; } catch (e) { return null; }
   };
+  const hashTab = () => {
+    const m = /^#tab=(new|due|alerts|news|fav)$/.exec(location.hash);
+    return m ? m[1] : null;
+  };
   window.addEventListener("popstate", () => {
     const it = hashItem();
     if (it) openSheet(it);
-    else hideOverlays();
+    else {
+      hideOverlays();
+      const t = hashTab();
+      if (t && t !== state.tab) { state.tab = t; state.sort = "auto"; render(); }
+    }
   });
   for (const id of ["sheet", "filters"]) {
     $(id).addEventListener("cancel", (e) => { e.preventDefault(); closeOverlay(); });
@@ -1210,7 +1680,26 @@
     }
     $("rate-note").textContent = `页面上的 ¥ 一律指人民币，外币价格写作「日元」「美元」「欧元」。约合价按 1 日元 ≈ ${RATE} 元估算`
       + `（取自 HPOI 近期标注的中位数），HPOI 自己标了人民币参考价的直接用它的；美元按 1 美元 ≈ ${Number(DATA.usd) || 7.1} 元、欧元按 1 欧元 ≈ ${Number(DATA.eur) || 7.8} 元粗算。`;
-    $("brand-sub").textContent = `每天汇总 ${Object.keys(SOURCES).length} 个来源的新品`;
+    const newsRuns = NEWS_META.runs || {};
+    const newsKeys = Object.keys(newsRuns);
+    if (newsKeys.length && $("news-runs")) {
+      $("news-runs-wrap").hidden = false;
+      const ntbody = $("news-runs").querySelector("tbody");
+      for (const key of newsKeys) {
+        const run = newsRuns[key] || {};
+        const [text, color] = names[run.status] || ["—", "var(--ink-3)"];
+        const stEl = el("span", "run", text);
+        stEl.style.setProperty("--c", color);
+        const td = el("td");
+        td.append(stEl);
+        const tr = el("tr");
+        tr.append(el("td", null, run.name || key), td, el("td", "n", String(run.count == null ? 0 : run.count)), el("td", "note", run.note || ""));
+        ntbody.append(tr);
+      }
+    }
+    $("brand-sub").textContent = newsKeys.length
+      ? `每天汇总 ${Object.keys(SOURCES).length} 个手办站 · ${newsKeys.length} 个行业雷达源`
+      : `每天汇总 ${Object.keys(SOURCES).length} 个来源的新品`;
   }
   const THEMES = { auto: ["auto", "外观：跟随系统"], light: ["sun", "外观：浅色"], dark: ["moon", "外观：深色"] };
   function paintTheme() {
@@ -1311,6 +1800,8 @@
   $("newer").addEventListener("click", () => location.reload());
 
   if (window.matchMedia("(max-width: 599px)").matches) $("q").placeholder = "搜名称、作品";
+  const initTab = hashTab();
+  if (initTab) state.tab = initTab;
   renderMeta();
   paintTheme();
   render();

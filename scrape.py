@@ -32,7 +32,7 @@ from collections.abc import Callable
 from dataclasses import asdict, dataclass
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
+from urllib.parse import quote, urljoin, urlparse
 from urllib.robotparser import RobotFileParser
 
 import requests
@@ -2060,52 +2060,64 @@ def ape_insight_post_images(body: str) -> list[str]:
     return sorted(urls, key=rank)
 
 
+GOODS_SKIP_RE = re.compile(
+    r"tapestry|wall\s*scroll|dakimakura|pillow\s*cover|acrylic\s*stand|keychain|badge|"
+    r"clear\s*file|poster|mouse\s*pad|blanket|towel|photobook|trading\s*card|sexy\s*card|"
+    r"\brom\b|cd-?rom|dvd|blu-?ray|woohoo|挂画|抱枕|立牌|徽章|色纸|毛巾|写真|卡片|周边|小物|t-?shirt|hoodie",
+    re.I,
+)
+
+
+def is_non_figure_goods(row: dict[str, str]) -> bool:
+    cat = (row.get("category") or "").lower()
+    if any(w in cat for w in ("周边", "挂画", "立牌", "徽章", "抱枕", "书", "配件", "card", "tapestry")):
+        return True
+    return bool(GOODS_SKIP_RE.search(f"{row.get('name', '')} {row.get('name_alt', '')}"))
+
+
 def enrich_insight_official(fetcher: Fetcher, rows: list[dict[str, str]], today: date) -> set[str]:
-    """Upgrade recent Insight / 肉感少女 rows with official uncensored studio photos from ape-insight.jp/feed/."""
+    """Upgrade recent Insight / 肉感少女 rows with official uncensored studio photos from ape-insight.jp."""
     targets = [
         r for r in rows
         if is_face_crop_maker(r.get("maker", ""), r.get("name", ""))
         and not is_uncensored_img_url(r.get("image_url", ""))
         and not has_minor_risk_hint(f"{r.get('name', '')} {r.get('name_alt', '')}")
+        and not is_non_figure_goods(r)
         and 0 <= age_days(r, today) <= 30
     ]
     if not targets:
         return set()
+    posts: list[tuple[str, str, list[str]]] = []
     try:
         feed_xml = fetcher.text(APE_INSIGHT_FEED)
         root = ET.fromstring(feed_xml.encode("utf-8"))
+        ns = {"content": "http://purl.org/rss/1.0/modules/content/"}
+        for item in root.findall("./channel/item"):
+            title = clean(item.findtext("title"))
+            link = clean(item.findtext("link"))
+            if not link or "new-item_" not in link or re.search(r"new-item_20\d{2}-", link):
+                continue
+            if any(w in title.lower() for w in APE_INSIGHT_SKIP_WORDS):
+                continue
+            quoted = re.findall(r"「([^」]{2,24})」", title)
+            if len(quoted) != 1:
+                continue
+            body = item.findtext("content:encoded", "", ns) or ""
+            imgs = ape_insight_post_images(body)
+            if not imgs:
+                continue
+            slug = link.rstrip("/").rsplit("/", 1)[-1].lower()
+            slug = re.sub(r"^new-item_|_(?:1-\d+|2|garagekit.*)$", "", slug)
+            posts.append((quoted[0], slug, imgs))
     except (Blocked, ET.ParseError, Exception) as exc:
         log(f"   ape-insight feed skipped: {type(exc).__name__}: {exc}")
-        return set()
-
-    ns = {"content": "http://purl.org/rss/1.0/modules/content/"}
-    posts: list[tuple[str, str, list[str]]] = []
-    for item in root.findall("./channel/item"):
-        title = clean(item.findtext("title"))
-        link = clean(item.findtext("link"))
-        if not link or "new-item_" not in link or re.search(r"new-item_20\d{2}-", link):
-            continue
-        if any(w in title.lower() for w in APE_INSIGHT_SKIP_WORDS):
-            continue
-        quoted = re.findall(r"「([^」]{2,24})」", title)
-        if len(quoted) != 1:
-            continue
-        body = item.findtext("content:encoded", "", ns) or ""
-        imgs = ape_insight_post_images(body)
-        if not imgs:
-            continue
-        slug = link.rstrip("/").rsplit("/", 1)[-1].lower()
-        slug = re.sub(r"^new-item_|_(?:1-\d+|2|garagekit.*)$", "", slug)
-        posts.append((quoted[0], slug, imgs))
-
-    if not posts:
-        return set()
 
     def fold(s: str) -> str:
         return re.sub(r"[\s・･\-_'\"()（）\[\]]+", "", (s or "").lower())
 
     by_jan: dict[str, list[str]] = {}
     matched_rows: list[tuple[dict[str, str], list[str]]] = []
+    unmatched: list[dict[str, str]] = []
     for row in targets:
         blob = fold(f"{row.get('name_alt', '')} {row.get('name', '')} {row.get('character', '')}")
         imgs: list[str] = []
@@ -2122,6 +2134,44 @@ def enrich_insight_official(fetcher: Fetcher, rows: list[dict[str, str]], today:
             matched_rows.append((row, imgs))
             if re.fullmatch(r"\d{8,14}", row.get("jan", "")):
                 by_jan.setdefault(row["jan"], imgs)
+        else:
+            unmatched.append(row)
+
+    # WP REST API fallback for older / 2nd-batch Insight posts outside the latest 15 RSS items
+    wp_lookups = 0
+    wp_cache: dict[str, list[str]] = {}
+    for row in unmatched:
+        if wp_lookups >= 8:
+            break
+        jp_chars = re.findall(r"[\u30a0-\u30ff]{3,}|[\u4e00-\u9fff]{2,6}", f"{row.get('character', '')} {row.get('name_alt', '')}")
+        jp_skip = {"肉感少女", "フィギュア", "スケール", "塗装済み", "完成品", "再販", "予約", "二次受注", "全裸", "邻家姐姐", "暴露狂"}
+        q_tok = next((t for t in jp_chars if t not in jp_skip), "")
+        if not q_tok:
+            continue
+        if q_tok not in wp_cache:
+            wp_lookups += 1
+            found_imgs: list[str] = []
+            try:
+                raw = fetcher.text(f"https://ape-insight.jp/wp-json/wp/v2/posts?search={quote(q_tok)}&per_page=3")
+                wp_posts = json.loads(raw) if raw.strip().startswith("[") else []
+                for wp in wp_posts:
+                    wslug = (wp.get("slug") or "").lower()
+                    wtitle = clean(html_entities.unescape((wp.get("title") or {}).get("rendered") or ""))
+                    if "new-item_" not in wslug or re.search(r"new-item_20\d{2}-", wslug):
+                        continue
+                    if has_minor_risk_hint(wtitle):
+                        continue
+                    cand = ape_insight_post_images((wp.get("content") or {}).get("rendered") or "")
+                    if cand:
+                        found_imgs = cand
+                        break
+            except Exception as exc:
+                log(f"   ape-insight wp-json {q_tok}: {type(exc).__name__}: {exc}")
+            wp_cache[q_tok] = found_imgs
+        if wp_cache[q_tok]:
+            matched_rows.append((row, wp_cache[q_tok]))
+            if re.fullmatch(r"\d{8,14}", row.get("jan", "")):
+                by_jan.setdefault(row["jan"], wp_cache[q_tok])
 
     # Propagate matched ape-insight photos to sibling rows sharing the same JAN.
     matched_ids = {(r["source"], r["id"]) for r, _ in matched_rows}
@@ -2138,6 +2188,354 @@ def enrich_insight_official(fetcher: Fetcher, rows: list[dict[str, str]], today:
             row["thumb"] = it.thumb
             redrawn.add(row["first_seen"])
             log(f"   uncensored {row['source']} {row['id']} {row['name'][:38]} -> {imgs[0].rsplit('/', 1)[-1]}")
+    return redrawn
+
+
+NATIVE_DISTRIBUTED_MAKERS = (
+    "native", "binding", "magic bullet", "magic bullets", "rocket boy", "frog",
+    "second axe", "camelot", "progress", "pink-cat", "pink cat", "sky tube", "skytube",
+    "alphamax", "lechery", "q-six", "orchid seed", "daiki",
+)
+MAKER_JP_EN = {
+    "マジックバレット": "magic bullets",
+    "ネイティブ": "native",
+    "バインディング": "binding",
+    "ロケットボーイ": "rocket boy",
+    "インサイト": "insight",
+    "肉感少女": "insight",
+    "バイブラスター": "vibrastar",
+    "フリーイング": "freeing",
+}
+ADULT_QUERY_STOP = {
+    "original", "character", "illustration", "illustrator", "scale", "figure", "statue",
+    "complete", "painted", "pvc", "abs", "resin", "garage", "kit", "cast", "off", "castoff",
+    "limited", "edition", "bonus", "regular", "standard", "deluxe", "special", "exclusive",
+    "version", "ver", "batch", "2nd", "3rd", "1st", "rerelease", "reissue", "rerun", "remodel",
+    "nikkan", "shoujo", "nikukan", "voluptuous", "girl", "girls", "busty", "colossal", "breasts",
+    "sexy", "adult", "nude", "naked", "futanari", "succubus", "bunny", "chan", "san", "kun",
+    "sama", "series", "vol", "the", "and", "for", "with", "from", "into", "over", "under",
+    "native", "insight", "binding", "magic", "bullets", "bullet", "rocket", "boy", "q-six",
+    "qsix", "vibrastar", "freeing", "domimi", "caryatid", "nebula", "toys", "atelier", "studio",
+    "anim", "siki", "pinkmango", "pink", "devil", "angel", "zero", "creative", "omaha", "meifa",
+    "abilu", "design", "hotvenus", "pure", "eighteen", "honey", "animation", "anime",
+    "dress", "dressing", "time", "white", "black", "blue", "red", "gold", "silver", "color",
+    "costume", "outfit", "maid", "nurse", "shrine", "maiden", "school", "swimsuit", "bikini",
+    "female", "hero", "sister", "housewife", "magical", "slave", "tribe", "amazon", "breeding",
+    "exhibitionist", "toilet", "cabaret", "hostess", "cow", "empress", "mating", "gacha", "mesu",
+    "annoyingly", "cute", "kouhai", "duty", "secret", "guide", "top", "locker", "room",
+    "mahou", "akogarete", "gushing", "azur", "lane", "high", "nukitashi", "juukon", "sentai",
+    "soldier", "juusoldiers", "haze", "reverb", "treasure", "treasured", "demon", "king", "lord",
+    "floral", "ninja", "protector", "water", "lily", "darkness", "collection", "complete",
+}
+
+
+def _maker_aliases(row: dict[str, str]) -> set[str]:
+    raw = f"{row.get('maker', '')} {row.get('name', '')}".lower()
+    out: set[str] = set()
+    for jp, en in MAKER_JP_EN.items():
+        if jp in raw:
+            out.add(en)
+    for tok in re.findall(r"[a-z0-9][a-z0-9'-]{1,}", (row.get("maker") or "").lower()):
+        if tok not in ("co", "ltd", "inc", "corp", "japan", "studio", "toys", "company"):
+            out.add(tok)
+    m_clean = re.sub(r"[^a-z0-9]+", " ", (row.get("maker") or "").lower()).strip()
+    if m_clean:
+        out.add(m_clean)
+    if "native" in out or "マジックバレット" in raw:
+        out.update({"native", "magic bullets", "magic bullet"})
+    if "nikkan" in raw or "肉感少女" in raw or "insight" in out:
+        out.update({"insight", "nikukan", "voluptuous"})
+    if "fots" in out or "bfull" in out or "b'full" in raw:
+        out.update({"insight", "fots", "b'full", "bfull"})
+    if "zero" in out and "creative" in out:
+        out.add("zerocreative")
+    return {x for x in out if len(x) >= 3}
+
+
+def _distinctive_tokens(row: dict[str, str]) -> list[str]:
+    blob = f"{row.get('character', '')} {row.get('name', '')} {row.get('name_alt', '')}"
+    # Strip trailing [Maker] or (Maker) tags and "by <illustrator>:" prefixes so we match the figure, not the artist
+    blob = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", blob)
+    blob = re.sub(r"\bby\s+[A-Za-z0-9_.\s-]{2,28}:", " ", blob, flags=re.I)
+    maker_words = set(re.findall(r"[a-z0-9]{2,}", (row.get("maker") or "").lower()))
+    out: list[str] = []
+    seen: set[str] = set()
+    for m in re.finditer(r"[A-Za-z][A-Za-z0-9'-]{3,}", blob):
+        w = m.group(0).lower().strip("'-")
+        if len(w) < 4 or w in ADULT_QUERY_STOP or w in maker_words or w in seen:
+            continue
+        seen.add(w)
+        out.append(w)
+    # Prefer longer, rarer character/product tokens first
+    out.sort(key=lambda t: (-len(t), t))
+    return out
+
+
+def _variant_flags(text: str) -> set[str]:
+    low = (text or "").lower()
+    flags: set[str] = set()
+    if "futanari" in low or "ふたなり" in low:
+        flags.add("futanari")
+    if re.search(r"\bcow\b|奶牛|牛柄|牛コス", low):
+        flags.add("cow")
+    if re.search(r"\btan\b|tanned|suntan|日焼け|黑皮|小麦", low):
+        flags.add("tan")
+    if re.search(r"\bwhite\b", low):
+        flags.add("white")
+    if re.search(r"\bblack\b", low):
+        flags.add("black")
+    if re.search(r"\bdeluxe\b|\bdx\b|豪华", low):
+        flags.add("dx")
+    return flags
+
+
+def _match_wc_variation(prod: dict, vflags: set[str]) -> int | None:
+    """Return a matching WooCommerce variation ID when a combined topgkstore listing carries
+    explicit version/color variations (e.g. black-color vs white-color for Vegnaria Normal vs Cow)."""
+    variations = prod.get("variations") or []
+    if not variations or not vflags:
+        return None
+    val_sets: list[tuple[int, str]] = []
+    for v in variations:
+        vid = v.get("id")
+        if not vid:
+            continue
+        blob = " ".join(str(a.get("value") or "") for a in (v.get("attributes") or [])).lower()
+        val_sets.append((int(vid), blob))
+    all_blobs = " ".join(b for _, b in val_sets)
+    for flag, pats in (
+        ("cow", ("cow", "white")),
+        ("white", ("white",)),
+        ("black", ("black",)),
+        ("tan", ("tan", "suntan", "brown")),
+        ("futanari", ("futanari",)),
+    ):
+        if flag not in vflags:
+            continue
+        for pat in pats:
+            # For cow -> white fallback, only use white when black also exists (dual-color listing)
+            if flag == "cow" and pat == "white" and "black" not in all_blobs:
+                continue
+            for vid, blob in val_sets:
+                if pat in blob:
+                    return vid
+    return None
+def _scale_compatible(row_scale: str, title: str) -> bool:
+    m_r = re.search(r"1/(\d+(?:\.\d+)?)", row_scale or "")
+    m_t = re.search(r"1/(\d+(?:\.\d+)?)", title or "")
+    if not m_r or not m_t:
+        return True
+    r_val, t_val = float(m_r.group(1)), float(m_t.group(1))
+    # Allow 1/4.5 vs 1/5 rounding across stores (e.g. Q-six Vegnaria), reject 1/4 vs 1/7
+    return abs(r_val - t_val) <= 0.6
+
+
+def enrich_adult_uncensored(fetcher: Fetcher, rows: list[dict[str, str]], today: date,
+                            max_lookups: int = 45) -> set[str]:
+    """Replace censored retail/storefront adult figure photos (white dots, 🚫 icons, face crops)
+    across all sources with clean studio photos from open robots-allowed catalogs (topgkstore.com).
+
+    Strictly requires maker agreement, skips non-figure goods, and preserves minor-risk boundaries.
+    """
+    redrawn: set[str] = set()
+
+    # 1) Propagate any existing ape-insight / topgkstore uncensored photos across matching JANs (0 requests)
+    unc_by_jan: dict[str, dict[str, str]] = {}
+    for r in rows:
+        if re.fullmatch(r"\d{8,14}", r.get("jan", "")) and is_uncensored_img_url(r.get("image_url", "")):
+            unc_by_jan.setdefault(r["jan"], r)
+
+    candidates: list[dict[str, str]] = []
+    mainstream_skip = (
+        "medicos", "good smile", "max factory", "kotobukiya", "bandai", "megahouse",
+        "furyu", "banpresto", "sega", "taito", "kadokawa", "aniplex", "bushiroad",
+    )
+    for r in sorted(rows, key=lambda x: x["first_seen"], reverse=True):
+        is_adult = (
+            bool(r.get("adult"))
+            or r.get("rating", "") in ("观感成熟", "观感谨慎", "观感谨慎+")
+            or is_face_crop_maker(r.get("maker", ""), r.get("name", ""))
+        )
+        if not is_adult or is_uncensored_img_url(r.get("image_url", "")):
+            continue
+        if age_days(r, today) < 0 or age_days(r, today) > 30:
+            continue
+        if is_non_figure_goods(r):
+            continue
+        if any(m in (r.get("maker") or "").lower() for m in mainstream_skip):
+            continue
+        if has_minor_risk_hint(f"{r.get('name', '')} {r.get('name_alt', '')} {r.get('character', '')}"):
+            continue
+        jan = r.get("jan", "")
+        if jan and jan in unc_by_jan:
+            donor = unc_by_jan[jan]
+            r["image_url"] = donor["image_url"]
+            if donor.get("gallery"):
+                r["gallery"] = donor["gallery"]
+            it = Item(**{k: r.get(k, "") for k in CSV_FIELDS})
+            if save_thumb(fetcher, it, force=True):
+                r["thumb"] = it.thumb
+                redrawn.add(r["first_seen"])
+                log(f"   uncensored-jan {r['source']} {r['id']} {r['name'][:38]}")
+            continue
+        candidates.append(r)
+
+    if not candidates:
+        return redrawn
+
+    # 2) Group candidates by (JAN or primary token + variant) so multi-site listings do 1 lookup total
+    groups: list[list[dict[str, str]]] = []
+    by_gkey: dict[str, list[dict[str, str]]] = {}
+    for r in candidates:
+        toks = _distinctive_tokens(r)
+        vflags = sorted(_variant_flags(f"{r.get('name', '')} {r.get('name_alt', '')}"))
+        jan = r.get("jan", "")
+        if re.fullmatch(r"\d{12,14}", jan):
+            gkey = f"jan:{jan}"
+        elif toks:
+            gkey = f"tok:{toks[0]}|{'+'.join(vflags)}"
+        else:
+            continue
+        if gkey not in by_gkey:
+            grp: list[dict[str, str]] = []
+            by_gkey[gkey] = grp
+            groups.append(grp)
+        by_gkey[gkey].append(r)
+
+    query_cache: dict[str, list[dict]] = {}
+    lookups = 0
+
+    for grp in groups:
+        if lookups >= max_lookups:
+            break
+        # Merge tokens & makers across all sibling rows in this group
+        all_toks: list[str] = []
+        all_makers: set[str] = set()
+        all_vflags: set[str] = set()
+        scale_hint = ""
+        for r in grp:
+            for t in _distinctive_tokens(r):
+                if t not in all_toks:
+                    all_toks.append(t)
+            all_makers |= _maker_aliases(r)
+            all_vflags |= _variant_flags(f"{r.get('name', '')} {r.get('name_alt', '')}")
+            # Prefer exact decimal scale from name (e.g. "1/4.5") over truncated scale field ("1/4")
+            m_ns = re.search(r"1/\d+(?:\.\d+)?", r.get("name", ""))
+            if m_ns and ("." in m_ns.group(0) or not scale_hint):
+                scale_hint = m_ns.group(0)
+            elif not scale_hint and r.get("scale"):
+                scale_hint = r["scale"]
+        if not all_toks or not all_makers:
+            continue
+
+        # Try top 1-2 distinctive tokens on topgkstore.com WooCommerce Store API
+        best_imgs: list[str] = []
+        for q_tok in all_toks[:2]:
+            if q_tok not in query_cache:
+                if lookups >= max_lookups:
+                    break
+                lookups += 1
+                try:
+                    raw = fetcher.text(f"https://topgkstore.com/wp-json/wc/store/v1/products?search={quote(q_tok)}&per_page=8")
+                    query_cache[q_tok] = json.loads(raw) if raw.strip().startswith("[") else []
+                except Blocked:
+                    return redrawn
+                except Exception as exc:
+                    log(f"   topgkstore search {q_tok}: {type(exc).__name__}: {exc}")
+                    query_cache[q_tok] = []
+
+            prods = query_cache.get(q_tok) or []
+            scored: list[tuple[int, list[str], str, int | None]] = []
+            for p in prods:
+                ptitle_raw = clean(html_entities.unescape(p.get("name") or ""))
+                ptitle = ptitle_raw.lower()
+                if has_minor_risk_hint(ptitle_raw):
+                    continue
+                if not _scale_compatible(scale_hint, ptitle):
+                    continue
+                # Must match at least one distinctive character/product token
+                tok_hits = [t for t in all_toks if t in ptitle]
+                if not tok_hits:
+                    continue
+                # Strict maker agreement is mandatory to prevent wrong-maker/wrong-character swaps
+                maker_hit = any(m in ptitle for m in all_makers)
+                if not maker_hit:
+                    continue
+                # Variant compatibility: check title first, then WooCommerce variations for combined listings
+                p_vflags = _variant_flags(ptitle)
+                var_id = _match_wc_variation(p, all_vflags)
+                if ("white" in all_vflags and "white" not in p_vflags and not var_id) or (
+                    "black" in all_vflags and "black" not in p_vflags and not var_id
+                ):
+                    continue
+                if "cow" in all_vflags and "cow" not in p_vflags and not var_id:
+                    continue
+                if "tan" in all_vflags and "tan" not in p_vflags and not var_id:
+                    continue
+                if "futanari" in all_vflags and "futanari" not in p_vflags and not var_id:
+                    continue
+                if "futanari" not in all_vflags and "futanari" in p_vflags and "/" not in ptitle_raw:
+                    continue
+
+                imgs = [
+                    norm_img_url(im.get("src", ""))
+                    for im in (p.get("images") or [])
+                    if isinstance(im, dict) and im.get("src") and not im.get("src", "").lower().endswith(".avif")
+                ]
+                if not imgs:
+                    continue
+                score = 10 + len(tok_hits) * 4 + (3 if (all_vflags & p_vflags) or var_id else 0)
+                if len(imgs) >= 4:
+                    score += 2
+                scored.append((score, imgs, ptitle_raw, var_id))
+
+            if scored:
+                scored.sort(key=lambda x: x[0], reverse=True)
+                _, cand_imgs, matched_title, var_id = scored[0]
+                if var_id:
+                    try:
+                        vraw = fetcher.text(f"https://topgkstore.com/wp-json/wc/store/v1/products/{var_id}")
+                        vprod = json.loads(vraw) if vraw.strip().startswith("{") else {}
+                        vimgs = [
+                            norm_img_url(im.get("src", ""))
+                            for im in (vprod.get("images") or [])
+                            if isinstance(im, dict) and im.get("src") and not im.get("src", "").lower().endswith(".avif")
+                        ]
+                        if vimgs:
+                            cand_imgs = vimgs + [u for u in cand_imgs if u not in vimgs]
+                    except Exception:
+                        pass
+                best_imgs = cand_imgs
+                log(f"   topgk-match [{q_tok}] -> {matched_title[:52]} ({len(best_imgs)} imgs{f', var={var_id}' if var_id else ''})")
+                break
+
+        if not best_imgs:
+            continue
+
+        # Pick best lead photo among first 2 images (prefer >=500px wide & upright/square full shot)
+        lead_imgs = list(best_imgs)
+        if len(lead_imgs) >= 2 and Image is not None:
+            try:
+                b0 = fetcher.image(lead_imgs[0])
+                with Image.open(io.BytesIO(b0)) as im0:
+                    w0, h0 = im0.size
+                if w0 < 500:
+                    b1 = fetcher.image(lead_imgs[1])
+                    with Image.open(io.BytesIO(b1)) as im1:
+                        if im1.size[0] >= 550:
+                            lead_imgs = [lead_imgs[1], lead_imgs[0], *lead_imgs[2:]]
+            except Exception:
+                pass
+
+        for r in grp:
+            r["image_url"] = lead_imgs[0]
+            r["gallery"] = join_gallery(lead_imgs, limit=6)
+            it = Item(**{k: r.get(k, "") for k in CSV_FIELDS})
+            if save_thumb(fetcher, it, force=True):
+                r["thumb"] = it.thumb
+                redrawn.add(r["first_seen"])
+                log(f"   uncensored-adult {r['source']} {r['id']} {r['name'][:38]} -> {lead_imgs[0].rsplit('/', 1)[-1]}")
+
     return redrawn
 
 
@@ -2442,12 +2840,30 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Collect new figures and thumbnails from 12 figure websites.")
     parser.add_argument("--refresh-days", type=int, default=0, metavar="N",
                         help="also re-read the detail page of every item first seen in the last N days")
+    parser.add_argument("--enrich-only", action="store_true",
+                        help="skip scraping 12 sites; only run uncensored/full-body image enrichment on recent rows")
     args = parser.parse_args()
     now = datetime.now(BEIJING)
     today = now.date()
     rows = load_rows()
-    known = {(r["source"], r["id"]) for r in rows}
     fetcher = Fetcher()
+
+    if args.enrich_only:
+        log("== full-body & uncensored enrich (enrich-only)")
+        enriched_days = (
+            enrich_insight_official(fetcher, rows, today)
+            | enrich_censored_hpoi(fetcher, rows, today)
+            | enrich_adult_uncensored(fetcher, rows, today)
+        )
+        log(f"   enriched pictures updated on {len(enriched_days)} days")
+        save_rows(rows)
+        for day in sorted(enriched_days):
+            DAILY_DIR.mkdir(exist_ok=True)
+            (DAILY_DIR / f"{day}.md").write_text(render_day(day, [r for r in rows if r["first_seen"] == day]),
+                                                 encoding="utf-8")
+        return 0
+
+    known = {(r["source"], r["id"]) for r in rows}
     status: dict[str, dict] = {}
     new_rows: list[dict[str, str]] = []
     for src in SOURCE_DEFS:
@@ -2489,7 +2905,11 @@ def main() -> int:
     refreshed, refresh_days = refresh_rows(fetcher, rows, pick, today)
     log(f"   {refreshed} items re-read")
     log("== full-body enrich")
-    enriched_days = enrich_insight_official(fetcher, rows, today) | enrich_censored_hpoi(fetcher, rows, today)
+    enriched_days = (
+        enrich_insight_official(fetcher, rows, today)
+        | enrich_censored_hpoi(fetcher, rows, today)
+        | enrich_adult_uncensored(fetcher, rows, today)
+    )
     log(f"   full-body pictures updated on {len(enriched_days)} days")
     log("== thumbnails")
     redrawn = upgrade_thumbs(fetcher, rows, today) | refresh_days | enriched_days

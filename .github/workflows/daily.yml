@@ -10,10 +10,20 @@ on:
     - cron: "17 20 * * *"  # 04:17
     - cron: "7 22 * * *"   # 06:07
   workflow_dispatch:
+    inputs:
+      skip_scrape:
+        description: "跳过 12 站抓取，仅重跑雷达/晨报与网页构建"
+        type: boolean
+        default: false
+      force_push:
+        description: "强制推送今日 Telegram 晨报（忽略当日去重）"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
       - scrape.py
+      - radar.py
       - build_site.py
       - page/**
       - requirements.txt
@@ -62,13 +72,16 @@ jobs:
     needs: due
     if: needs.due.outputs.run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     permissions:
       contents: write
+    outputs:
+      should_push: ${{ steps.radar.outputs.should_push }}
     steps:
       - uses: actions/checkout@v5
         with:
           ref: ${{ github.ref }}
+          fetch-depth: 2
 
       - uses: actions/setup-python@v6
         with:
@@ -78,7 +91,28 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Scrape
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.skip_scrape) }}
         run: python scrape.py
+
+      - name: Radar (alerts, RSS, brief)
+        id: radar
+        if: ${{ !cancelled() }}
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL || vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL || vars.LLM_MODEL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID || vars.TELEGRAM_THREAD_ID }}
+        run: |
+          args="--no-push"
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] || [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            args="$args --mark-push"
+          fi
+          if [ "${{ github.event_name == 'workflow_dispatch' && inputs.force_push }}" = "true" ]; then
+            args="$args --force-push"
+          fi
+          python radar.py $args
 
       # Commit even when every source failed, so README shows what happened.
       - name: Commit results
@@ -123,3 +157,30 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  notify:
+    needs: [scrape, pages]
+    if: ${{ !cancelled() && needs.pages.result == 'success' && needs.scrape.outputs.should_push == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Push Telegram morning brief
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID || vars.TELEGRAM_THREAD_ID }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://peipei707.github.io/figure-news/' }}
+        run: python radar.py --push-only --force-push
