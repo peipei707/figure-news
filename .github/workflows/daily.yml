@@ -23,6 +23,7 @@ on:
     branches: [main]
     paths:
       - scrape.py
+      - enrich.py
       - radar.py
       - build_site.py
       - page/**

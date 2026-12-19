@@ -627,7 +627,7 @@ def product_of(members: list[dict[str, str]], aliases: Aliases, rate: float, tod
 
     def is_uncensored_source(m: dict[str, str]) -> bool:
         u = (m.get("image_url") or "").lower()
-        return "ape-insight.jp/" in u or "topgkstore.com/" in u or "native-store.net/" in u
+        return "ape-insight.jp/" in u or "topgkstore.com/" in u
 
     # Prefer official uncensored full-body photos first, then normal retail full-body, and
     # leave un-enriched HPOI face-crop covers or site placeholders as a last resort.
