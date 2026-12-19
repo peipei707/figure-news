@@ -1,0 +1,438 @@
+{
+  "day": "2026-12-20",
+  "data_day": "2026-12-20",
+  "generated_at": "2026-12-20 05:39",
+  "mode": "rule",
+  "model": "",
+  "headline": "12-20 手办雷达：27 件新品 · 66 件临期截订",
+  "overview": "2026-12-20 共收录新品 27 件（可预订 12 件），活跃厂商以 Platz(8)、Good Smile Company(6) 为主。热门作品集中在 Girls & Panzer(2)、蔚蓝档案(1)。需重点关注：23 件新品已现满订/紧俏，66 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 59 条手办与展会动态。",
+  "stats": {
+    "new_items": 27,
+    "preorder": 12,
+    "scarce": 23,
+    "closing_3d": 66,
+    "closing_7d": 66,
+    "alerts_today": 77,
+    "news_48h": 59
+  },
+  "highlights": [
+    {
+      "k": "Sofmap/102085818",
+      "day": "2026-12-20",
+      "title": "森倉円イラスト『サンタ・ガール』",
+      "maker": "Union Creative",
+      "scale": "",
+      "price": "24,000 日元（≈¥989）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "Union Creative · 24,000 日元（≈¥989）",
+      "reason": "1 站满订"
+    },
+    {
+      "k": "Sofmap/102220524",
+      "day": "2026-12-20",
+      "title": "ねんどろいど GUILTY GEAR -STRIVE-（ギルティギア ストライヴ） ラムレザル＝ヴァレンタイン",
+      "maker": "Good Smile Company",
+      "scale": "",
+      "price": "9,500 日元（≈¥391）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "Good Smile Company · 9,500 日元（≈¥391）",
+      "reason": "1 站满订"
+    },
+    {
+      "k": "Sofmap/102038057",
+      "day": "2026-12-20",
+      "title": "B-style アズールレーン エムデン バニーVer.",
+      "maker": "FREEing",
+      "scale": "1/4",
+      "price": "44,000 日元（≈¥1,813）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "FREEing · 1/4 · 44,000 日元（≈¥1,813）",
+      "reason": "1 站满订"
+    },
+    {
+      "k": "Sofmap/102038073",
+      "day": "2026-12-20",
+      "title": "ヴァンパイア リリス",
+      "maker": "寿屋",
+      "scale": "1/7",
+      "price": "27,500 日元（≈¥1,133）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "寿屋 · 1/7 · 27,500 日元（≈¥1,133）",
+      "reason": "1 站满订"
+    },
+    {
+      "k": "Sofmap/102078626",
+      "day": "2026-12-20",
+      "title": "軌跡シリーズ アリサ・ラインフォルト",
+      "maker": "寿屋",
+      "scale": "1/8",
+      "price": "24,750 日元（≈¥1,020）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "寿屋 · 1/8 · 24,750 日元（≈¥1,020）",
+      "reason": "1 站满订"
+    }
+  ],
+  "alerts": [
+    {
+      "k": "TokyoFigure/1755",
+      "type": "closing_soon",
+      "severity": "high",
+      "name": "アルティメットプレミアムマスターライン 『NINJA GAIDEN 4』 リュウ・ハヤブサ DX版",
+      "badge": "临期截订",
+      "title": "即将截订：明天截订（12-21）",
+      "detail": "Prime 1 Studio · 306,790 日元",
+      "text": "【临期截订】アルティメットプレミアムマスターライン 『NINJA GAIDEN 4』 リュウ・ハヤブサ DX版 — 即将截订：明天截订（12-21）"
+    },
+    {
+      "k": "GoodSmile/1141582",
+      "type": "closing_soon",
+      "severity": "med",
+      "name": "POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver.",
+      "badge": "临期截订",
+      "title": "即将截订：剩 3 天截订（12-23）",
+      "detail": "Good Smile Company · 7,500 日元 · 满订 1 站",
+      "text": "【临期截订】POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver. — 即将截订：剩 3 天截订（12-23）"
+    },
+    {
+      "k": "HPOI/141707",
+      "type": "heat_surge",
+      "severity": "med",
+      "name": "figma#717 新世纪福音战士新剧场版 绫波零 长发版",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+57)",
+      "detail": "关注 85→98 · 想买 39→46 · 预订 11→21",
+      "text": "【人气飙升】figma#717 新世纪福音战士新剧场版 绫波零 长发版 — HPOI 人气飙升 (+57)"
+    },
+    {
+      "k": "HPOI/141448",
+      "type": "heat_surge",
+      "severity": "med",
+      "name": "胜利女神：新的希望 娜由塔 白色之秋",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+51)",
+      "detail": "关注 156→197 · 想买 25→30",
+      "text": "【人气飙升】胜利女神：新的希望 娜由塔 白色之秋 — HPOI 人气飙升 (+51)"
+    },
+    {
+      "k": "Sofmap/102085818",
+      "type": "sold_out",
+      "severity": "med",
+      "name": "森倉円イラスト『サンタ・ガール』",
+      "badge": "新满订",
+      "title": "新品即满订（1/1 站）",
+      "detail": "Union Creative · 24,000 日元",
+      "text": "【新满订】森倉円イラスト『サンタ・ガール』 — 新品即满订（1/1 站）"
+    }
+  ],
+  "news_picks": [
+    {
+      "id": "825e10e11c9d",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/825e10e11c9d.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2165/701/1.jpg",
+      "title": "風をまといながら弓を引く！「アズールプロミリア シンフォーリア」【あみあみ展示撮り下ろし】ウッドエルフの少女をフィギュア化",
+      "orig_title": "風をまといながら弓を引く！「アズールプロミリア シンフォーリア」【あみあみ展示撮り下ろし】ウッドエルフの少女をフィギュア化",
+      "url": "https://hobby.watch.impress.co.jp/docs/special/2165701.html",
+      "note": "展会"
+    },
+    {
+      "id": "34ac02a32411",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/34ac02a32411.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2165/758/1.jpg",
+      "title": "錬金術士も今日はバカンス気分！「ユミアのアトリエ ～追憶の錬金術士と幻創の地～ ユミア・リースフェルト 水着Style」【あみあみ展示撮り下ろし】ビーチボールを小脇に抱えた水着姿のユミアを立体化",
+      "orig_title": "錬金術士も今日はバカンス気分！「ユミアのアトリエ ～追憶の錬金術士と幻創の地～ ユミア・リースフェルト 水着Style」【あみあみ展示撮り下ろし】ビーチボールを小脇に抱えた水着姿のユミアを立体化",
+      "url": "https://hobby.watch.impress.co.jp/docs/special/2165758.html",
+      "note": "展会"
+    },
+    {
+      "id": "079f09f91197",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/079f09f91197.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2165/425/1.jpg",
+      "title": "夢の杖を掲げて大空へ！「カードキャプターさくら クリアカード編 木之本桜 -soar-」【あみあみ展示撮り下ろし】星をモチーフにしたバトルコスチューム姿で立体化",
+      "orig_title": "夢の杖を掲げて大空へ！「カードキャプターさくら クリアカード編 木之本桜 -soar-」【あみあみ展示撮り下ろし】星をモチーフにしたバトルコスチューム姿で立体化",
+      "url": "https://hobby.watch.impress.co.jp/docs/special/2165425.html",
+      "note": "展会"
+    },
+    {
+      "id": "5c70a3366e50",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "原型",
+        "可动"
+      ],
+      "thumb": "thumbs/news/5c70a3366e50.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261219_1797682991924-200x150.jpg",
+      "title": "【カグラバチ】S.H.Figuarts「双城厳一」可動フィギュア【商品化決定】",
+      "orig_title": "【カグラバチ】S.H.Figuarts「双城厳一」可動フィギュア【商品化決定】",
+      "url": "https://figsoku.net/blog-entry-544140.html",
+      "note": "原型 · 可动"
+    },
+    {
+      "id": "13098f85c1cb",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/13098f85c1cb.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261219_1797682941295-200x150.jpg",
+      "title": "【初音ミク】ねんどろいど「レーシングミク 2027Ver.」商品化決定【原型公開】",
+      "orig_title": "【初音ミク】ねんどろいど「レーシングミク 2027Ver.」商品化決定【原型公開】",
+      "url": "https://figsoku.net/blog-entry-544138.html",
+      "note": "原型"
+    },
+    {
+      "id": "bc18fb52d1d9",
+      "src": "Hobby Japan Web",
+      "cat": "media",
+      "tags": [
+        "展会",
+        "测评"
+      ],
+      "thumb": "thumbs/news/bc18fb52d1d9.webp",
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/megawjfes01-1024x683.jpg",
+      "title": "ジャンフェス会場に「メガハウス」新作フィギュアが多数展示！【ワンピース、ナルト、ヒロアカ、銀魂、デジモンなど／ジャンプフェスタ2027】",
+      "orig_title": "ジャンフェス会場に「メガハウス」新作フィギュアが多数展示！【ワンピース、ナルト、ヒロアカ、銀魂、デジモンなど／ジャンプフェスタ2027】",
+      "url": "https://hjweb.jp/article/2924966/",
+      "note": "展会 · 测评"
+    }
+  ],
+  "week": {
+    "range": "12-14 ~ 12-20",
+    "headline": "本周手办雷达（12-14 ~ 12-20）：345 件新品 · 66 件 7 日截订",
+    "overview": "近 7 天（12-14 ~ 12-20）共收录 345 件新品，活跃厂商：Good Smile Company(34)、万代(34)、FuRyu(14)；热门作品：漫威(21)、Original(11)、Original Character(10)。未来 7 天有 66 件商品截订，近 7 天同步捕获 73 条行业与展会动态。",
+    "stats": {
+      "new_items": 345,
+      "preorder": 216,
+      "scarce": 199,
+      "closing_7d": 66,
+      "alerts_7d": 137,
+      "news_7d": 73
+    },
+    "highlights": [
+      {
+        "k": "HPOI/141586",
+        "day": "2026-12-15",
+        "title": "女帝 薇格纳莉娅 奶牛装",
+        "maker": "Q-six",
+        "scale": "1/4",
+        "price": "34,980 日元（≈¥1,451）",
+        "badge": "余量紧俏",
+        "tone": "soon",
+        "meta": "Q-six · 1/4 · 34,980 日元（≈¥1,451）",
+        "reason": "余量紧俏 · 3 站同步 · HPOI 关注 341 / 想买 113 · 渠道折约 -11%"
+      },
+      {
+        "k": "HPOI/141556",
+        "day": "2026-12-14",
+        "title": "粘土人#3224 酒鬼女神的酒诡 梵·醺儿",
+        "maker": "良笑",
+        "scale": "无比例",
+        "price": "7,700 日元（≈¥317）",
+        "badge": "2站满订",
+        "tone": "due",
+        "meta": "良笑 · 无比例 · 7,700 日元（≈¥317）",
+        "reason": "2 站满订 · 8 站同步 · HPOI 关注 174 / 想买 66 · 店价 -14%"
+      },
+      {
+        "k": "HPOI/141665",
+        "day": "2026-12-17",
+        "title": "保健室的失格医生 新品",
+        "maker": "Hobby Rangers",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 394",
+        "tone": "ok",
+        "meta": "Hobby Rangers · 价格未定",
+        "reason": "HPOI 关注 394 / 想买 66"
+      },
+      {
+        "k": "HPOI/141790",
+        "day": "2026-12-19",
+        "title": "藤本幸乃",
+        "maker": "B.R.Honey",
+        "scale": "1/6",
+        "price": "价格未定",
+        "badge": "关注 280",
+        "tone": "ok",
+        "meta": "B.R.Honey · 1/6 · 价格未定",
+        "reason": "HPOI 关注 280 / 想买 34"
+      },
+      {
+        "k": "HPOI/141707",
+        "day": "2026-12-18",
+        "title": "figma#717 新世纪福音战士新剧场版 绫波零 长发版",
+        "maker": "良笑",
+        "scale": "无比例",
+        "price": "11,000 日元（≈¥453）",
+        "badge": "余量紧俏",
+        "tone": "soon",
+        "meta": "良笑 · 无比例 · 11,000 日元（≈¥453）",
+        "reason": "余量紧俏 · 4 站同步 · HPOI 关注 98 / 想买 46 · 渠道折约 -12%"
+      }
+    ],
+    "alerts": [
+      {
+        "k": "TokyoFigure/1755",
+        "type": "closing_soon",
+        "severity": "high",
+        "name": "アルティメットプレミアムマスターライン 『NINJA GAIDEN 4』 リュウ・ハヤブサ DX版",
+        "badge": "临期截订",
+        "title": "即将截订：明天截订（12-21）",
+        "detail": "Prime 1 Studio · 306,790 日元",
+        "text": "【临期截订】アルティメットプレミアムマスターライン 『NINJA GAIDEN 4』 リュウ・ハヤブサ DX版 — 即将截订：明天截订（12-21）"
+      },
+      {
+        "k": "GoodSmile/1141582",
+        "type": "closing_soon",
+        "severity": "med",
+        "name": "POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver.",
+        "badge": "临期截订",
+        "title": "即将截订：剩 3 天截订（12-23）",
+        "detail": "Good Smile Company · 7,500 日元 · 满订 1 站",
+        "text": "【临期截订】POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver. — 即将截订：剩 3 天截订（12-23）"
+      },
+      {
+        "k": "HPOI/141707",
+        "type": "heat_surge",
+        "severity": "med",
+        "name": "figma#717 新世纪福音战士新剧场版 绫波零 长发版",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+57)",
+        "detail": "关注 85→98 · 想买 39→46 · 预订 11→21",
+        "text": "【人气飙升】figma#717 新世纪福音战士新剧场版 绫波零 长发版 — HPOI 人气飙升 (+57)"
+      },
+      {
+        "k": "HPOI/141448",
+        "type": "heat_surge",
+        "severity": "med",
+        "name": "胜利女神：新的希望 娜由塔 白色之秋",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+51)",
+        "detail": "关注 156→197 · 想买 25→30",
+        "text": "【人气飙升】胜利女神：新的希望 娜由塔 白色之秋 — HPOI 人气飙升 (+51)"
+      },
+      {
+        "k": "Sofmap/102085818",
+        "type": "sold_out",
+        "severity": "med",
+        "name": "森倉円イラスト『サンタ・ガール』",
+        "badge": "新满订",
+        "title": "新品即满订（1/1 站）",
+        "detail": "Union Creative · 24,000 日元",
+        "text": "【新满订】森倉円イラスト『サンタ・ガール』 — 新品即满订（1/1 站）"
+      }
+    ],
+    "news_picks": [
+      {
+        "id": "825e10e11c9d",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/825e10e11c9d.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2165/701/1.jpg",
+        "title": "風をまといながら弓を引く！「アズールプロミリア シンフォーリア」【あみあみ展示撮り下ろし】ウッドエルフの少女をフィギュア化",
+        "orig_title": "風をまといながら弓を引く！「アズールプロミリア シンフォーリア」【あみあみ展示撮り下ろし】ウッドエルフの少女をフィギュア化",
+        "url": "https://hobby.watch.impress.co.jp/docs/special/2165701.html",
+        "note": "展会"
+      },
+      {
+        "id": "34ac02a32411",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/34ac02a32411.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2165/758/1.jpg",
+        "title": "錬金術士も今日はバカンス気分！「ユミアのアトリエ ～追憶の錬金術士と幻創の地～ ユミア・リースフェルト 水着Style」【あみあみ展示撮り下ろし】ビーチボールを小脇に抱えた水着姿のユミアを立体化",
+        "orig_title": "錬金術士も今日はバカンス気分！「ユミアのアトリエ ～追憶の錬金術士と幻創の地～ ユミア・リースフェルト 水着Style」【あみあみ展示撮り下ろし】ビーチボールを小脇に抱えた水着姿のユミアを立体化",
+        "url": "https://hobby.watch.impress.co.jp/docs/special/2165758.html",
+        "note": "展会"
+      },
+      {
+        "id": "079f09f91197",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/079f09f91197.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2165/425/1.jpg",
+        "title": "夢の杖を掲げて大空へ！「カードキャプターさくら クリアカード編 木之本桜 -soar-」【あみあみ展示撮り下ろし】星をモチーフにしたバトルコスチューム姿で立体化",
+        "orig_title": "夢の杖を掲げて大空へ！「カードキャプターさくら クリアカード編 木之本桜 -soar-」【あみあみ展示撮り下ろし】星をモチーフにしたバトルコスチューム姿で立体化",
+        "url": "https://hobby.watch.impress.co.jp/docs/special/2165425.html",
+        "note": "展会"
+      },
+      {
+        "id": "5c70a3366e50",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型",
+          "可动"
+        ],
+        "thumb": "thumbs/news/5c70a3366e50.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261219_1797682991924-200x150.jpg",
+        "title": "【カグラバチ】S.H.Figuarts「双城厳一」可動フィギュア【商品化決定】",
+        "orig_title": "【カグラバチ】S.H.Figuarts「双城厳一」可動フィギュア【商品化決定】",
+        "url": "https://figsoku.net/blog-entry-544140.html",
+        "note": "原型 · 可动"
+      },
+      {
+        "id": "13098f85c1cb",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/13098f85c1cb.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261219_1797682941295-200x150.jpg",
+        "title": "【初音ミク】ねんどろいど「レーシングミク 2027Ver.」商品化決定【原型公開】",
+        "orig_title": "【初音ミク】ねんどろいど「レーシングミク 2027Ver.」商品化決定【原型公開】",
+        "url": "https://figsoku.net/blog-entry-544138.html",
+        "note": "原型"
+      },
+      {
+        "id": "bc18fb52d1d9",
+        "src": "Hobby Japan Web",
+        "cat": "media",
+        "tags": [
+          "展会",
+          "测评"
+        ],
+        "thumb": "thumbs/news/bc18fb52d1d9.webp",
+        "img": "https://hjweb.jp/wp-content/uploads/2026/12/megawjfes01-1024x683.jpg",
+        "title": "ジャンフェス会場に「メガハウス」新作フィギュアが多数展示！【ワンピース、ナルト、ヒロアカ、銀魂、デジモンなど／ジャンプフェスタ2027】",
+        "orig_title": "ジャンフェス会場に「メガハウス」新作フィギュアが多数展示！【ワンピース、ナルト、ヒロアカ、銀魂、デジモンなど／ジャンプフェスタ2027】",
+        "url": "https://hjweb.jp/article/2924966/",
+        "note": "展会 · 测评"
+      }
+    ]
+  },
+  "tips": [
+    "未来 7 天共 66 件商品截订，建议优先核对「预订」与「异动」视图。"
+  ]
+}
