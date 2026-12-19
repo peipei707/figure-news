@@ -1,6 +1,6 @@
 {
   "day": "2026-12-19",
-  "updated": "2026-12-19 18:23",
+  "updated": "2026-12-19 18:27",
   "rows": {
     "HPOI/139055": {
       "source": "HPOI",
@@ -43507,7 +43507,7 @@
       "preorder_end": "",
       "release": "未知",
       "follows": 244,
-      "wants": 45,
+      "wants": 46,
       "preorders": 5,
       "owned": 1,
       "stats_date": "2026-12-19"
@@ -71694,8 +71694,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 351,
-      "buzz": 351
+      "heat": 353,
+      "buzz": 353
     },
     "HPOI/141073": {
       "k": "HPOI/141073",
