@@ -1,19 +1,19 @@
 {
   "day": "2026-12-19",
   "data_day": "2026-12-19",
-  "generated_at": "2026-12-19 19:26",
+  "generated_at": "2026-12-19 19:32",
   "mode": "rule",
   "model": "",
-  "headline": "12-19 手办雷达：104 件新品 · 2 件临期截订",
-  "overview": "2026-12-19 共收录新品 104 件（可预订 48 件），活跃厂商以 万代(17)、Good Smile Company(9) 为主。热门作品集中在 JOJO的奇妙冒险(9)、电锯人(8)。需重点关注：43 件新品已现满订/紧俏，2 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 47 条手办与展会动态。",
+  "headline": "12-19 手办雷达：105 件新品 · 2 件临期截订",
+  "overview": "2026-12-19 共收录新品 105 件（可预订 49 件），活跃厂商以 万代(17)、Good Smile Company(9) 为主。热门作品集中在 JOJO的奇妙冒险(9)、电锯人(8)。需重点关注：43 件新品已现满订/紧俏，2 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 48 条手办与展会动态。",
   "stats": {
-    "new_items": 104,
-    "preorder": 48,
+    "new_items": 105,
+    "preorder": 49,
     "scarce": 43,
     "closing_3d": 2,
     "closing_7d": 66,
     "alerts_today": 71,
-    "news_48h": 47
+    "news_48h": 48
   },
   "highlights": [
     {
@@ -23,10 +23,10 @@
       "maker": "B.R.Honey",
       "scale": "1/6",
       "price": "价格未定",
-      "badge": "关注 251",
+      "badge": "关注 254",
       "tone": "ok",
       "meta": "B.R.Honey · 1/6 · 价格未定",
-      "reason": "HPOI 关注 251 / 想买 29"
+      "reason": "HPOI 关注 254 / 想买 29"
     },
     {
       "k": "HPOI/141751",
@@ -221,15 +221,15 @@
   ],
   "week": {
     "range": "12-13 ~ 12-19",
-    "headline": "本周手办雷达（12-13 ~ 12-19）：322 件新品 · 66 件 7 日截订",
-    "overview": "近 7 天（12-13 ~ 12-19）共收录 322 件新品，活跃厂商：万代(31)、Good Smile Company(28)、FuRyu(14)；热门作品：漫威(20)、Original(11)、Original Character(10)。未来 7 天有 66 件商品截订，近 7 天同步捕获 58 条行业与展会动态。",
+    "headline": "本周手办雷达（12-13 ~ 12-19）：323 件新品 · 66 件 7 日截订",
+    "overview": "近 7 天（12-13 ~ 12-19）共收录 323 件新品，活跃厂商：万代(31)、Good Smile Company(28)、FuRyu(14)；热门作品：漫威(20)、Original(11)、Original Character(10)。未来 7 天有 66 件商品截订，近 7 天同步捕获 59 条行业与展会动态。",
     "stats": {
-      "new_items": 322,
-      "preorder": 204,
+      "new_items": 323,
+      "preorder": 205,
       "scarce": 176,
       "closing_7d": 66,
       "alerts_7d": 62,
-      "news_7d": 58
+      "news_7d": 59
     },
     "highlights": [
       {

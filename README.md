@@ -2,7 +2,7 @@
 
 每天清晨（北京时间）自动抓一次 HPOI、Good Smile 官网、Native 官网、MegaHouse 官网、KDcolle 官网、Tokyo Figure、Sofmap、HLJ、Hobby-Genki、Nin-Nin-Game、Solaris Japan、Figuya 共 12 个网站的新品和商品图片，按天汇总成表。
 
-**最新一期：[2026-12-19](daily/2026-12-19.md)（176 件）**
+**最新一期：[2026-12-19](daily/2026-12-19.md)（178 件）**
 
 **公开网页：[https://peipei707.github.io/figure-news/](https://peipei707.github.io/figure-news/)**（GitHub Pages，每天抓取后自动更新，最近 30 天）
 
@@ -10,7 +10,7 @@
 
 ## 上次运行
 
-2026-12-19 18:54（北京时间）
+2026-12-19 19:27（北京时间）
 
 | 来源 | 结果 | 新增 | 备注 |
 |---|---|---|---|
@@ -29,7 +29,7 @@
 
 ## 最近 30 天
 
-- [2026-12-19](daily/2026-12-19.md) · 176 件
+- [2026-12-19](daily/2026-12-19.md) · 178 件
 - [2026-12-18](daily/2026-12-18.md) · 73 件
 - [2026-12-17](daily/2026-12-17.md) · 40 件
 - [2026-12-16](daily/2026-12-16.md) · 26 件

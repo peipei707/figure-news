@@ -1,6 +1,6 @@
 {
   "day": "2026-12-19",
-  "updated": "2026-12-19 19:26",
+  "updated": "2026-12-19 19:32",
   "rows": {
     "HPOI/139055": {
       "source": "HPOI",
@@ -45900,7 +45900,7 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 650,
+      "follows": 655,
       "wants": 125,
       "preorders": 36,
       "owned": 0,
@@ -58611,7 +58611,7 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 251,
+      "follows": 254,
       "wants": 29,
       "preorders": 3,
       "owned": 0,
@@ -61903,6 +61903,44 @@
       "preorders": 0,
       "owned": 0,
       "stats_date": "2026-12-19"
+    },
+    "HPOI/141828": {
+      "source": "HPOI",
+      "id": "141828",
+      "first_seen": "2026-12-19",
+      "name": "掌中神话 齐天大圣王座 虎 场景地台",
+      "maker": "旭旸亿物",
+      "series": "",
+      "price": "588",
+      "currency": "CNY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-06",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-19"
+    },
+    "HPOI/141827": {
+      "source": "HPOI",
+      "id": "141827",
+      "first_seen": "2026-12-19",
+      "name": "手套玩偶机器人",
+      "maker": "quesQ",
+      "series": "",
+      "price": "4950",
+      "currency": "JPY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-04",
+      "follows": 1,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-19"
     }
   },
   "products": {
@@ -62344,6 +62382,22 @@
       "heat": 0,
       "buzz": 0
     },
+    "HPOI/141828": {
+      "k": "HPOI/141828",
+      "keys": [
+        "HPOI/141828"
+      ],
+      "day": "2026-12-19",
+      "name": "掌中神话 齐天大圣王座 虎 场景地台",
+      "cny": 588,
+      "pe": "",
+      "rel": "2027-06",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
     "HPOI/141825": {
       "k": "HPOI/141825",
       "keys": [
@@ -62693,8 +62747,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 318,
-      "buzz": 318
+      "heat": 321,
+      "buzz": 321
     },
     "HPOI/141789": {
       "k": "HPOI/141789",
@@ -64509,22 +64563,6 @@
       "heat": 0,
       "buzz": 45
     },
-    "NinNinGame/275537": {
-      "k": "NinNinGame/275537",
-      "keys": [
-        "NinNinGame/275537"
-      ],
-      "day": "2026-12-17",
-      "name": "Tebukurobot: Glove Bot - Mini Figure Collection (9 Pack Box)",
-      "cny": 185,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
     "NinNinGame/275528": {
       "k": "NinNinGame/275528",
       "keys": [
@@ -64672,6 +64710,23 @@
       "low": 1,
       "heat": 0,
       "buzz": 43
+    },
+    "HPOI/141827": {
+      "k": "HPOI/141827",
+      "keys": [
+        "HPOI/141827",
+        "NinNinGame/275537"
+      ],
+      "day": "2026-12-17",
+      "name": "手套玩偶机器人",
+      "cny": 205,
+      "pe": "",
+      "rel": "2027-04",
+      "cov": 2,
+      "sold": 0,
+      "low": 1,
+      "heat": 1,
+      "buzz": 44
     },
     "HPOI/141701": {
       "k": "HPOI/141701",
@@ -69732,8 +69787,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1008,
-      "buzz": 1008
+      "heat": 1013,
+      "buzz": 1013
     },
     "HPOI/141278": {
       "k": "HPOI/141278",

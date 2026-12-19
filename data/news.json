@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 18:59",
+  "updated": "2026-12-19 19:32",
   "cats": {
     "event": "展会公告",
     "official": "厂商官博",
@@ -66,12 +66,28 @@
     "Toyark": {
       "name": "Toyark 欧美可动",
       "cat": "west",
-      "status": "ok",
-      "count": 10,
-      "note": ""
+      "status": "blocked",
+      "count": 0,
+      "note": "HTTP 403"
     }
   },
   "items": [
+    {
+      "id": "a83ee11c60cb",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【オリジナルロボ】MOTOR NUCLEAR「MNP-CR02DC 忠勇級 六五式・戟虎II型・突撃型 砂漠迷彩Ver.」プラモデル【予約開始・画像追加】",
+      "summary": "■画像追加 ■予約開始 「ホビーサーチ」で見る 「楽天」で見る 「ヤフー」で見る オリジナルロボ MNP-CR02DC 忠勇級 六五式・戟虎II型・突撃型 砂漠迷彩Ver. プラモデル 価格13,530円（税込） 2 […]",
+      "url": "https://figsoku.net/blog-entry-540609.html",
+      "day": "2026-12-19",
+      "at": "2026-12-19 19:00",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261218_1797598503620-200x150.jpg",
+      "thumb": "thumbs/news/a83ee11c60cb.webp"
+    },
     {
       "id": "13bbc77292be",
       "src": "HobbyWatch",
