@@ -611,6 +611,10 @@ def product_of(members: list[dict[str, str]], aliases: Aliases, rate: float, tod
         biz["lead"] = lead
     item["biz"] = biz
 
+    def is_placeholder_img(m: dict[str, str]) -> bool:
+        u = (m.get("image_url") or "").lower()
+        return any(p in u for p in ("noimage.png", "now_printing.gif", "no_image.", "coming_soon"))
+
     def is_censored_hpoi(m: dict[str, str]) -> bool:
         return (
             m["source"] == "HPOI"
@@ -623,17 +627,20 @@ def product_of(members: list[dict[str, str]], aliases: Aliases, rate: float, tod
         return "ape-insight.jp/" in u or "topgkstore.com/" in u
 
     # Prefer official uncensored full-body photos first, then normal retail full-body, and
-    # leave un-enriched HPOI face-crop covers as a last resort.
+    # leave un-enriched HPOI face-crop covers or site placeholders as a last resort.
     for tier in (0, 1, 2):
         for src in IMAGE_FROM:
             m = by_source.get(src)
             if not m:
                 continue
-            censored = is_censored_hpoi(m)
+            placeholder = is_placeholder_img(m)
+            censored = is_censored_hpoi(m) or placeholder
             uncensored = is_uncensored_source(m)
             if tier == 0 and not uncensored:
                 continue
             if tier == 1 and censored:
+                continue
+            if tier == 2 and placeholder:
                 continue
             thumb = m.get("thumb")
             if thumb and (ROOT / thumb).is_file():

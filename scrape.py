@@ -1247,12 +1247,20 @@ def tokyofigure_detail(html: str, it: Item) -> None:
     it.status = " · ".join(dict.fromkeys(tags))
     if has_adult_hint(text[:2500]):
         it.adult = "1"
-    # Tokyo Figure's og:image is always a cropped 16:9 close-up banner; the product gallery's
-    # save_image photos (excluding the header logo) hold the complete full-body studio shots.
+    # Tokyo Figure's og:image is always a cropped 16:9 close-up banner, and the page header's
+    # .panel-heading can also host a manufacturer logo under save_image (e.g. MAGI ARTS).
+    # Restrict selection to the product gallery thumbnails (.ad-thumbs / .ad-image-wrapper).
+    gal_nodes = soup.select(".ad-thumbs img[src*='save_image']") or soup.select(".ad-image-wrapper img[src*='save_image']")
+    if not gal_nodes:
+        gal_nodes = [
+            img for img in soup.select("img[src*='save_image']")
+            if not img.find_parent(class_="panel-heading")
+        ]
     gal = [
         urljoin(TF_BASE, img.get("src", ""))
-        for img in soup.select("img[src*='save_image']")
+        for img in gal_nodes
         if "0218170745_67b43fd1499eb" not in (img.get("src") or "")
+        and not img.find_parent(class_="panel-heading")
     ]
     it.gallery = join_gallery(gal, limit=6)
     if gal:
@@ -2289,6 +2297,174 @@ def _variant_flags(text: str) -> set[str]:
     return flags
 
 
+def _score_castoff_photo(raw: bytes) -> tuple[int, int, float, int] | None:
+    """Score a candidate adult figure photo to prefer full-res, upright/square, cast-off (higher skin ratio)
+    studio shots with zero interior pure-white censor dots/stickers or white-clothed patches.
+
+    Returns (aspect_ok, zero_white_blobs, skin_pct, min_dim), higher is better.
+    """
+    if Image is None:
+        return None
+    try:
+        with Image.open(io.BytesIO(raw)) as im:
+            ow, oh = im.size
+            if min(ow, oh) < 360:
+                return None
+            aspect_ok = 1 if (min(ow, oh) >= 480 and (ow / max(1, oh)) <= 1.35) else 0
+            sm = im.convert("RGB").resize((160, 200))
+    except Exception:
+        return None
+    w, h = sm.size
+    px = sm.load()
+    is_w = [[px[x, y][0] >= 245 and px[x, y][1] >= 245 and px[x, y][2] >= 245 for x in range(w)] for y in range(h)]
+    # Flood-fill pure-white pixels connected to image borders (white studio backdrop / bedsheet)
+    vis = [[False] * w for _ in range(h)]
+    q: list[tuple[int, int]] = []
+    for x in range(w):
+        if is_w[0][x]:
+            vis[0][x] = True
+            q.append((x, 0))
+        if is_w[h - 1][x]:
+            vis[h - 1][x] = True
+            q.append((x, h - 1))
+    for y in range(h):
+        if is_w[y][0]:
+            vis[y][0] = True
+            q.append((0, y))
+        if is_w[y][w - 1]:
+            vis[y][w - 1] = True
+            q.append((w - 1, y))
+    while q:
+        cx, cy = q.pop()
+        for nx, ny in ((cx + 1, cy), (cx - 1, cy), (cx, cy + 1), (cx, cy - 1)):
+            if 0 <= nx < w and 0 <= ny < h and not vis[ny][nx] and is_w[ny][nx]:
+                vis[ny][nx] = True
+                q.append((nx, ny))
+    # Count isolated interior pure-white islands (>= 90 px on 160x200 = censor blobs / stickers / white lingerie)
+    big_white_blobs = 0
+    for y in range(h):
+        for x in range(w):
+            if is_w[y][x] and not vis[y][x]:
+                cnt = 0
+                vis[y][x] = True
+                sq = [(x, y)]
+                while sq:
+                    cx, cy = sq.pop()
+                    cnt += 1
+                    for nx, ny in ((cx + 1, cy), (cx - 1, cy), (cx, cy + 1), (cx, cy - 1)):
+                        if 0 <= nx < w and 0 <= ny < h and not vis[ny][nx] and is_w[ny][nx]:
+                            vis[ny][nx] = True
+                            sq.append((nx, ny))
+                if cnt >= 90:
+                    big_white_blobs += 1
+    # Warm anime-figure skin-tone ratio in central 70% frame
+    pts = [px[x, y] for y in range(30, 170) for x in range(24, 136)]
+    skin_pct = (
+        sum(
+            1 for r0, g0, b0 in pts
+            if r0 >= 165 and 110 <= g0 <= 235 and 90 <= b0 <= 215
+            and (r0 - g0) >= 10 and (r0 - b0) >= 20 and r0 < 250
+        )
+        / len(pts)
+        * 100.0
+    )
+    return (aspect_ok, 1 if big_white_blobs == 0 else 0, round(skin_pct, 2), min(ow, oh))
+
+
+def _pick_best_castoff_lead(fetcher: Fetcher, imgs: list[str], *, max_check: int = 8) -> list[str]:
+    """Reorder a topgkstore gallery so the cleanest full-res cast-off photo (zero white censor dots,
+    highest skin ratio) leads at index 0."""
+    unique = list(dict.fromkeys(imgs))
+    if len(unique) <= 1 or Image is None:
+        return unique
+
+    def num_of(u: str) -> int:
+        m = re.search(r"-(\d+)(?:-scaled)?\.[a-z]+$", u, re.I)
+        return int(m.group(1)) if m else 999
+
+    # Inspect index 0 plus the lowest-numbered studio photos (often -1..-7 where cast-off shots sit)
+    probe = [unique[0]]
+    for u in sorted(unique[1:], key=num_of):
+        if u not in probe:
+            probe.append(u)
+        if len(probe) >= max_check:
+            break
+
+    scored: list[tuple[tuple[int, int, float, int], str]] = []
+    for u in probe:
+        try:
+            raw = fetcher.image(u)
+        except Exception:
+            continue
+        sc = _score_castoff_photo(raw)
+        if sc is not None:
+            scored.append((sc, u))
+    if not scored:
+        return unique
+    scored.sort(key=lambda x: x[0], reverse=True)
+    best_u = scored[0][1]
+    return [best_u] + [u for u in unique if u != best_u]
+
+
+def enrich_castoff_leads(fetcher: Fetcher, rows: list[dict[str, str]], today: date,
+                         max_age_days: int = 2) -> set[str]:
+    """For recent adult rows already on topgkstore.com (single-variant) or TokyoFigure logo covers,
+    upgrade existing lead photos to the cleanest cast-off / non-logo studio photo."""
+    redrawn: set[str] = set()
+
+    # A) Repair any TokyoFigure rows whose gallery[0] was a brand .png logo (like MAGI ARTS)
+    for r in rows:
+        if r["source"] != "TokyoFigure":
+            continue
+        gals = [u for u in (r.get("gallery") or "").split("|") if u]
+        img = r.get("image_url", "")
+        if img.lower().endswith(".png") and len(gals) >= 2:
+            clean_gals = [u for u in gals if not u.lower().endswith(".png")]
+            if clean_gals:
+                r["image_url"] = clean_gals[0]
+                r["gallery"] = join_gallery(clean_gals, limit=6)
+                it = Item(**{k: r.get(k, "") for k in CSV_FIELDS})
+                if save_thumb(fetcher, it, force=True):
+                    r["thumb"] = it.thumb
+                    redrawn.add(r["first_seen"])
+                    log(f"   fixed-logo {r['source']} {r['id']} {r['name'][:38]} -> {clean_gals[0].rsplit('/', 1)[-1]}")
+
+    # B) Re-rank already-enriched single-variant topgkstore galleries to prefer zero-white-dot cast-off covers
+    # Group by identical topgkstore gallery so multi-site siblings share 1 check
+    by_gal: dict[str, list[dict[str, str]]] = {}
+    for r in rows:
+        if age_days(r, today) < 0 or age_days(r, today) > max_age_days:
+            continue
+        if "topgkstore.com/" not in (r.get("image_url") or "").lower():
+            continue
+        if has_minor_risk_hint(f"{r.get('name', '')} {r.get('name_alt', '')}"):
+            continue
+        # Skip dual-variant color/costume splits whose lead image was explicitly chosen from WooCommerce variation
+        vflags = _variant_flags(f"{r.get('name', '')} {r.get('name_alt', '')}")
+        if vflags & {"cow", "white", "black"}:
+            continue
+        gals = [u for u in (r.get("gallery") or "").split("|") if u]
+        if len(gals) < 2:
+            continue
+        gkey = "|".join(sorted(gals))
+        by_gal.setdefault(gkey, []).append(r)
+
+    for grp in by_gal.values():
+        gals = [u for u in (grp[0].get("gallery") or "").split("|") if u]
+        reordered = _pick_best_castoff_lead(fetcher, gals, max_check=6)
+        if not reordered or reordered[0] == grp[0].get("image_url"):
+            continue
+        for r in grp:
+            r["image_url"] = reordered[0]
+            r["gallery"] = join_gallery(reordered, limit=6)
+            it = Item(**{k: r.get(k, "") for k in CSV_FIELDS})
+            if save_thumb(fetcher, it, force=True):
+                r["thumb"] = it.thumb
+                redrawn.add(r["first_seen"])
+                log(f"   castoff-lead {r['source']} {r['id']} {r['name'][:38]} -> {reordered[0].rsplit('/', 1)[-1]}")
+    return redrawn
+
+
 def _match_wc_variation(prod: dict, vflags: set[str]) -> int | None:
     """Return a matching WooCommerce variation ID when a combined topgkstore listing carries
     explicit version/color variations (e.g. black-color vs white-color for Vegnaria Normal vs Cow)."""
@@ -2430,6 +2606,7 @@ def enrich_adult_uncensored(fetcher: Fetcher, rows: list[dict[str, str]], today:
 
         # Try top 1-2 distinctive tokens on topgkstore.com WooCommerce Store API
         best_imgs: list[str] = []
+        best_var_id: int | None = None
         for q_tok in all_toks[:2]:
             if q_tok not in query_cache:
                 if lookups >= max_lookups:
@@ -2506,15 +2683,20 @@ def enrich_adult_uncensored(fetcher: Fetcher, rows: list[dict[str, str]], today:
                     except Exception:
                         pass
                 best_imgs = cand_imgs
+                best_var_id = var_id
                 log(f"   topgk-match [{q_tok}] -> {matched_title[:52]} ({len(best_imgs)} imgs{f', var={var_id}' if var_id else ''})")
                 break
 
         if not best_imgs:
             continue
 
-        # Pick best lead photo among first 2 images (prefer >=500px wide & upright/square full shot)
+        # Pick best lead photo: for variation-locked listings keep the exact variation photo first
+        # (only swapping out narrow <500px teasers); for single-variant adult figures, prefer the
+        # cleanest cast-off (unclothed, zero white censor dots) studio photo automatically.
         lead_imgs = list(best_imgs)
-        if len(lead_imgs) >= 2 and Image is not None:
+        if not best_var_id and len(lead_imgs) >= 2:
+            lead_imgs = _pick_best_castoff_lead(fetcher, lead_imgs, max_check=8)
+        elif len(lead_imgs) >= 2 and Image is not None:
             try:
                 b0 = fetcher.image(lead_imgs[0])
                 with Image.open(io.BytesIO(b0)) as im0:
@@ -2854,6 +3036,7 @@ def main() -> int:
             enrich_insight_official(fetcher, rows, today)
             | enrich_censored_hpoi(fetcher, rows, today)
             | enrich_adult_uncensored(fetcher, rows, today)
+            | enrich_castoff_leads(fetcher, rows, today, max_age_days=30)
         )
         log(f"   enriched pictures updated on {len(enriched_days)} days")
         save_rows(rows)
@@ -2909,6 +3092,7 @@ def main() -> int:
         enrich_insight_official(fetcher, rows, today)
         | enrich_censored_hpoi(fetcher, rows, today)
         | enrich_adult_uncensored(fetcher, rows, today)
+        | enrich_castoff_leads(fetcher, rows, today)
     )
     log(f"   full-body pictures updated on {len(enriched_days)} days")
     log("== thumbnails")
