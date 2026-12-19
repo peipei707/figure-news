@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 16:20",
+  "updated": "2026-12-19 17:26",
   "cats": {
     "event": "展会公告",
     "official": "厂商官博",
@@ -25,7 +25,7 @@
       "name": "Hobby Japan Web",
       "cat": "media",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "note": ""
     },
     "WonderFestival": {
@@ -72,6 +72,48 @@
     }
   },
   "items": [
+    {
+      "id": "b48c5ca3f4ef",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "『銀魂』のてのひらシリーズ新作は「神楽」と「桂小太郎」がラインナップ！キャラクター性を存分に表現したお座りポーズや細部の造形は必見！",
+      "summary": "『銀魂』新作は神楽と桂小太郎 好評のアニメ『銀魂』のてのひらシリーズからは、神楽と桂小太郎がラインナップ！ 小スケールながら細部まで作り込まれた造形とキャラクター性を存分に表現したお座りポーズが魅力満載だ。 G.E.M […]",
+      "url": "https://hjweb.jp/article/2919858/",
+      "day": "2026-12-19",
+      "at": "2026-12-19 17:00",
+      "tags": [],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/1014_00007-819x1024.jpg",
+      "thumb": "thumbs/news/b48c5ca3f4ef.webp"
+    },
+    {
+      "id": "7138a9e71d4d",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "FigUnity「学園アイドルマスター」デフォルメフィギュア【出荷日更新・12月22日頃発売】",
+      "summary": "■【出荷日更新・12月22日頃発売】 「Amazon」で見る 「あみあみ」で見る 「駿河屋」で見る 「DMM」で見る 「ホビーサーチ」で見る 「でじたみん」で見る 「アニメイト」で見る 「Neowing」で見る 「楽 […]",
+      "url": "https://figsoku.net/blog-entry-499641.html",
+      "day": "2026-12-19",
+      "at": "2026-12-19 17:00",
+      "tags": [],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20260401_1774973408387-200x150.jpg",
+      "thumb": "thumbs/news/7138a9e71d4d.webp"
+    },
+    {
+      "id": "fee19c7dd6fb",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【軌跡シリーズ】コトブキヤ「アリサ・ラインフォルト」フィギュア【本日発売】",
+      "summary": "■【本日発売】 「Amazon」で見る 「あみあみ」で見る 「DMM」で見る 「ホビーサーチ」で見る 「でじたみん」で見る 「アニメイト」で見る 「ホビーリンク」で見る 「イエサブ」で見る 「駿河屋」で見る 「楽天ブ […]",
+      "url": "https://figsoku.net/blog-entry-506954.html",
+      "day": "2026-12-19",
+      "at": "2026-12-19 16:30",
+      "tags": [],
+      "img": "https://figsoku.net/wp-content/uploads/2026/06/202606091516571-200x150.jpg",
+      "thumb": "thumbs/news/fee19c7dd6fb.webp"
+    },
     {
       "id": "f36d21f8c792",
       "src": "Figsoku",
@@ -338,7 +380,9 @@
       "url": "https://hobby.watch.impress.co.jp/docs/news/2165873.html",
       "day": "2026-12-18",
       "at": "2026-12-18 23:00",
-      "tags": []
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2165/873/001.jpg",
+      "thumb": "thumbs/news/9290165afbc3.webp"
     },
     {
       "id": "2a278a9a003a",
@@ -523,7 +567,9 @@
       "url": "https://hobby.watch.impress.co.jp/docs/news/2166048.html",
       "day": "2026-12-18",
       "at": "2026-12-18 13:30",
-      "tags": []
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/048/main.jpg",
+      "thumb": "thumbs/news/460f0e4c360d.webp"
     },
     {
       "id": "60d6e4872ca6",
@@ -535,7 +581,9 @@
       "url": "https://hobby.watch.impress.co.jp/docs/news/2166040.html",
       "day": "2026-12-18",
       "at": "2026-12-18 13:01",
-      "tags": []
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/040/011.jpg",
+      "thumb": "thumbs/news/60d6e4872ca6.webp"
     },
     {
       "id": "2b0ca63ad7b0",
@@ -550,7 +598,9 @@
       "tags": [
         "开订",
         "再贩"
-      ]
+      ],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/038/001.jpg",
+      "thumb": "thumbs/news/2b0ca63ad7b0.webp"
     },
     {
       "id": "98a04cb54d6e",

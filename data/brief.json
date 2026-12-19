@@ -1,19 +1,19 @@
 {
   "day": "2026-12-19",
   "data_day": "2026-12-19",
-  "generated_at": "2026-12-19 17:06",
+  "generated_at": "2026-12-19 17:26",
   "mode": "rule",
   "model": "",
-  "headline": "12-19 手办雷达：85 件新品 · 2 件临期截订",
-  "overview": "2026-12-19 共收录新品 85 件（可预订 47 件），活跃厂商以 万代(15)、Good Smile Company(9) 为主。热门作品集中在 JOJO的奇妙冒险(9)、Original Character(8)。需重点关注：43 件新品已现满订/紧俏，2 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 39 条手办与展会动态。",
+  "headline": "12-19 手办雷达：102 件新品 · 2 件临期截订",
+  "overview": "2026-12-19 共收录新品 102 件（可预订 48 件），活跃厂商以 万代(17)、Good Smile Company(9) 为主。热门作品集中在 JOJO的奇妙冒险(9)、电锯人(8)。需重点关注：43 件新品已现满订/紧俏，2 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 42 条手办与展会动态。",
   "stats": {
-    "new_items": 85,
-    "preorder": 47,
+    "new_items": 102,
+    "preorder": 48,
     "scarce": 43,
     "closing_3d": 2,
     "closing_7d": 66,
-    "alerts_today": 60,
-    "news_48h": 39
+    "alerts_today": 61,
+    "news_48h": 42
   },
   "highlights": [
     {
@@ -23,10 +23,10 @@
       "maker": "B.R.Honey",
       "scale": "1/6",
       "price": "价格未定",
-      "badge": "关注 144",
+      "badge": "关注 239",
       "tone": "ok",
       "meta": "B.R.Honey · 1/6 · 价格未定",
-      "reason": "HPOI 关注 144 / 想买 16"
+      "reason": "HPOI 关注 239 / 想买 26"
     },
     {
       "k": "HPOI/141751",
@@ -39,6 +39,18 @@
       "tone": "due",
       "meta": "良笑赛车 · 1/7 · 33,000 日元（≈¥1,360）",
       "reason": "1 站满订 · 4 站同步 · HPOI 关注 36 / 想买 14"
+    },
+    {
+      "k": "HPOI/141821",
+      "day": "2026-12-19",
+      "title": "水无濑海",
+      "maker": "Union Creative",
+      "scale": "",
+      "price": "26,400 日元（≈¥1,095）",
+      "badge": "关注 80",
+      "tone": "ok",
+      "meta": "Union Creative · 26,400 日元（≈¥1,095）",
+      "reason": "HPOI 关注 80 / 想买 19"
     },
     {
       "k": "HLJ/ABI25030",
@@ -63,18 +75,6 @@
       "tone": "ok",
       "meta": "良笑 · 价格未定",
       "reason": "HPOI 关注 62 / 想买 18"
-    },
-    {
-      "k": "HLJ/PRS12645",
-      "day": "2026-12-19",
-      "title": "Legacy Art Shin-ichi Sakamoto Innocent Rouge Marie-Joseph Sanson",
-      "maker": "Prime 1 Studio",
-      "scale": "1/4",
-      "price": "216,900 日元（≈¥8,936）",
-      "badge": "1站满订",
-      "tone": "due",
-      "meta": "Prime 1 Studio · 1/4 · 216,900 日元（≈¥8,936）",
-      "reason": "1 站满订 · 2 站同步"
     }
   ],
   "alerts": [
@@ -220,15 +220,15 @@
   ],
   "week": {
     "range": "12-13 ~ 12-19",
-    "headline": "本周手办雷达（12-13 ~ 12-19）：303 件新品 · 66 件 7 日截订",
-    "overview": "近 7 天（12-13 ~ 12-19）共收录 303 件新品，活跃厂商：万代(29)、Good Smile Company(28)、TAITO(12)；热门作品：漫威(18)、Original(11)、Original Character(10)。未来 7 天有 66 件商品截订，近 7 天同步捕获 50 条行业与展会动态。",
+    "headline": "本周手办雷达（12-13 ~ 12-19）：320 件新品 · 66 件 7 日截订",
+    "overview": "近 7 天（12-13 ~ 12-19）共收录 320 件新品，活跃厂商：万代(31)、Good Smile Company(28)、FuRyu(14)；热门作品：漫威(18)、Original(11)、Original Character(10)。未来 7 天有 66 件商品截订，近 7 天同步捕获 53 条行业与展会动态。",
     "stats": {
-      "new_items": 303,
-      "preorder": 203,
+      "new_items": 320,
+      "preorder": 204,
       "scarce": 176,
       "closing_7d": 66,
-      "alerts_7d": 51,
-      "news_7d": 50
+      "alerts_7d": 52,
+      "news_7d": 53
     },
     "highlights": [
       {

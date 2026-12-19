@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 17:06",
+  "updated": "2026-12-19 17:26",
   "types": {
     "closing_soon": "临期截订",
     "sold_out": "新满订",
@@ -284,6 +284,21 @@
       "detail": "关注 139→209 · 想买 47→69"
     },
     {
+      "id": "9c43d66fa2ff",
+      "day": "2026-12-19",
+      "type": "hot_new",
+      "severity": "med",
+      "k": "HPOI/141790",
+      "name": "藤本幸乃",
+      "maker": "B.R.Honey",
+      "ip": "",
+      "img": "thumbs/HPOI/141790.webp",
+      "adult": 1,
+      "buzz": 300,
+      "title": "多站同步热门新品（1 站 · 热度 300）",
+      "detail": "B.R.Honey · 价格未定"
+    },
+    {
       "id": "f6b10e699f34",
       "day": "2026-12-19",
       "type": "heat_surge",
@@ -329,21 +344,6 @@
       "detail": "关注 94→138 · 想买 30→38 · 预订 0→2"
     },
     {
-      "id": "9c43d66fa2ff",
-      "day": "2026-12-19",
-      "type": "hot_new",
-      "severity": "med",
-      "k": "HPOI/141790",
-      "name": "藤本幸乃",
-      "maker": "B.R.Honey",
-      "ip": "",
-      "img": "thumbs/HPOI/141790.webp",
-      "adult": 1,
-      "buzz": 179,
-      "title": "多站同步热门新品（1 站 · 热度 179）",
-      "detail": "B.R.Honey · 价格未定"
-    },
-    {
       "id": "77e6918bf871",
       "day": "2026-12-19",
       "type": "heat_surge",
@@ -372,6 +372,21 @@
       "buzz": 126,
       "title": "HPOI 人气飙升 (+44)",
       "detail": "关注 58→93 · 想买 12→15 · 预订 0→1"
+    },
+    {
+      "id": "932297186ab2",
+      "day": "2026-12-19",
+      "type": "hot_new",
+      "severity": "med",
+      "k": "HPOI/141821",
+      "name": "水无濑海",
+      "maker": "Union Creative",
+      "ip": "",
+      "img": "thumbs/HPOI/141821.webp",
+      "adult": 0,
+      "buzz": 121,
+      "title": "多站同步热门新品（1 站 · 热度 121）",
+      "detail": "Union Creative · 26,400 日元"
     },
     {
       "id": "0fa9cbcb294a",

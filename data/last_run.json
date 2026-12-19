@@ -1,19 +1,19 @@
 {
-  "time": "2026-12-19 06:13",
+  "time": "2026-12-19 17:20",
   "sources": {
     "HPOI": {
       "status": "ok",
-      "new": 33,
+      "new": 17,
       "note": ""
     },
     "GoodSmile": {
       "status": "ok",
-      "new": 19,
+      "new": 0,
       "note": ""
     },
     "Native": {
       "status": "ok",
-      "new": 1,
+      "new": 0,
       "note": ""
     },
     "MegaHobby": {
@@ -28,37 +28,37 @@
     },
     "TokyoFigure": {
       "status": "ok",
-      "new": 1,
+      "new": 0,
       "note": ""
     },
     "HLJ": {
       "status": "ok",
-      "new": 24,
+      "new": 0,
       "note": ""
     },
     "Sofmap": {
       "status": "ok",
-      "new": 5,
+      "new": 0,
       "note": ""
     },
     "HobbyGenki": {
       "status": "ok",
-      "new": 18,
+      "new": 0,
       "note": ""
     },
     "NinNinGame": {
       "status": "ok",
-      "new": 24,
+      "new": 0,
       "note": ""
     },
     "Solaris": {
       "status": "ok",
-      "new": 31,
+      "new": 0,
       "note": ""
     },
     "Figuya": {
       "status": "ok",
-      "new": 1,
+      "new": 0,
       "note": ""
     }
   }
