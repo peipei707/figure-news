@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 17:59",
+  "updated": "2026-12-19 18:05",
   "types": {
     "closing_soon": "临期截订",
     "sold_out": "新满订",
@@ -294,8 +294,8 @@
       "ip": "",
       "img": "thumbs/HPOI/141790.webp",
       "adult": 1,
-      "buzz": 300,
-      "title": "多站同步热门新品（1 站 · 热度 300）",
+      "buzz": 309,
+      "title": "多站同步热门新品（1 站 · 热度 309）",
       "detail": "B.R.Honey · 价格未定"
     },
     {
@@ -546,7 +546,7 @@
       "k": "Sofmap/100970863",
       "name": "ウマ娘 プリティーダービー シンボリルドルフ 勝負服Ver.",
       "maker": "Claynel",
-      "ip": "",
+      "ip": "赛马娘",
       "img": "thumbs/Sofmap/100970863.webp",
       "adult": 0,
       "buzz": 60,

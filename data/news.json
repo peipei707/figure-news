@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 17:26",
+  "updated": "2026-12-19 18:05",
   "cats": {
     "event": "展会公告",
     "official": "厂商官博",
@@ -72,6 +72,36 @@
     }
   },
   "items": [
+    {
+      "id": "b3215b395221",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【オリジナル可動フィギュア】CHENJI CRAFT「ゴブリン ウォーリアー」1/12可動フィギュア【制作決定】",
+      "summary": "■オリジナル可動フィギュアシリーズ「聖痕回廊」より「ゴブリン ウォーリアー」1/12スケール可動フィギュア 3種制作決定 メーカー CHENJI CRAFT weibo.com/u/7996570455?tabtyp […]",
+      "url": "https://figsoku.net/blog-entry-543998.html",
+      "day": "2026-12-19",
+      "at": "2026-12-19 18:00",
+      "tags": [
+        "可动"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261218_1797592685672-200x150.jpg",
+      "thumb": "thumbs/news/b3215b395221.webp"
+    },
+    {
+      "id": "652984f13d02",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【ヴァンパイア】コトブキヤ「リリス」「モリガン・アーンスランド」フィギュア【リリス本日発売】",
+      "summary": "【本日発売】 ■【本日発売】 「コトブキヤショップ」で見る 「Amazon」で見る 「あみあみ」で見る 「駿河屋」で見る 「DMM」で見る 「ホビーサーチ」で見る 「アニメイト」で見る 「Neowing」で見る 「楽天 […]",
+      "url": "https://figsoku.net/blog-entry-502890.html",
+      "day": "2026-12-19",
+      "at": "2026-12-19 17:30",
+      "tags": [],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20260430_1777517771378-200x150.jpg",
+      "thumb": "thumbs/news/652984f13d02.webp"
+    },
     {
       "id": "b48c5ca3f4ef",
       "src": "HJWeb",
