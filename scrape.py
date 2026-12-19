@@ -93,6 +93,14 @@ APE_INSIGHT_SKIP_WORDS = (
     "ガレージキット", "garage kit", "今週の新商品情報", "出荷", "フォトギャラリー", "お知らせ",
 )
 UNCENSORED_IMG_HOSTS = ("ape-insight.jp", "topgkstore.com", "native-store.net")
+PLACEHOLDER_IMG_RE = re.compile(
+    r"no[_-]?image|now[_-]?printing|image[_-]?coming[_-]?soon|coming[_-]?soon|dummy[_-]?img",
+    re.I,
+)
+
+
+def is_placeholder_img_url(url: str) -> bool:
+    return not (url or "").strip() or bool(PLACEHOLDER_IMG_RE.search(url or ""))
 
 
 def is_uncensored_img_url(url: str) -> bool:
@@ -1880,7 +1888,7 @@ def save_thumb(fetcher: Fetcher, it: Item, force: bool = False) -> bool:
         urls = []
         for raw in (it.image_url, it.thumb_src):
             u = norm_img_url(raw)
-            if not u:
+            if not u or is_placeholder_img_url(u):
                 continue
             cdn = solaris_cdn_url(u)
             if cdn:
@@ -2020,15 +2028,28 @@ def is_censored_hpoi_row(row: dict[str, str]) -> bool:
     )
 
 
-def _shopify_full_images(fetcher: Fetcher, host: str, handle: str, maker_hint: str = "") -> list[str]:
-    """Fetch a Shopify product's full-resolution gallery URLs, skipping face cutouts when needed."""
+def _shopify_product_info(fetcher: Fetcher, host: str, handle: str, maker_hint: str = "") -> tuple[list[str], bool]:
+    """Fetch a Shopify product's non-placeholder full-res gallery URLs and NSFW flag."""
     raw = fetcher.text(f"https://{host}/products/{handle}.json")
     prod = json.loads(raw).get("product") or {}
-    imgs = [norm_img_url(im.get("src", "")) for im in (prod.get("images") or []) if isinstance(im, dict) and im.get("src")]
+    imgs = [
+        norm_img_url(im.get("src", ""))
+        for im in (prod.get("images") or [])
+        if isinstance(im, dict) and im.get("src") and not is_placeholder_img_url(im.get("src", ""))
+    ]
     vendor = clean(prod.get("vendor")) or maker_hint
     title = clean(prod.get("title"))
     if is_face_crop_maker(vendor, title) and len(imgs) >= 2:
         imgs = imgs[1:]
+    raw_tags = prod.get("tags") or ""
+    tag_list = raw_tags if isinstance(raw_tags, list) else [t.strip() for t in str(raw_tags).split(",")]
+    is_nsfw = any(str(t).strip().lower() in ("nsfw", "18+", "adult", "r18", "r-18") for t in tag_list)
+    return imgs, is_nsfw
+
+
+def _shopify_full_images(fetcher: Fetcher, host: str, handle: str, maker_hint: str = "") -> list[str]:
+    """Fetch a Shopify product's full-resolution gallery URLs, skipping face cutouts when needed."""
+    imgs, _ = _shopify_product_info(fetcher, host, handle, maker_hint)
     return imgs
 
 
@@ -2710,6 +2731,320 @@ def enrich_censored_hpoi(fetcher: Fetcher, rows: list[dict[str, str]], today: da
     return redrawn
 
 
+PRIZE_LINE_ALIASES: tuple[tuple[str, tuple[str, ...]], ...] = (
+    ("desktop cute", ("desktop cute", "esktop cute")),
+    ("coreful", ("coreful",)),
+    ("amp+", ("amp+", "artist masterpiece+", "artist masterpiece")),
+    ("moflock", ("moflock",)),
+    ("t-most", ("t-most", "tmost")),
+    ("bicute", ("bicute bunnies", "bicute")),
+    ("luminasta", ("luminasta",)),
+    ("trio-try-it", ("trio-try-it",)),
+    ("tenitol", ("tenitol",)),
+    ("pop up parade", ("pop up parade",)),
+    ("nendoroid", ("nendoroid",)),
+)
+BILINGUAL_PRIZE_TOKENS: dict[str, tuple[str, ...]] = {
+    "nana": ("nana", "ナナ", "娜娜"),
+    "yami": ("yami", "golden darkness", "金色の闇", "金色暗影"),
+    "mikan": ("mikan", "美柑"),
+    "momo": ("momo", "モモ", "梦梦"),
+    "lala": ("lala", "ララ", "菈菈"),
+    "marin": ("marin", "マリン", "海梦"),
+    "kitagawa": ("kitagawa", "喜多川"),
+    "chitanda": ("chitanda", "千反田"),
+    "frieren": ("frieren", "フリーレン", "芙莉莲"),
+    "teto": ("teto", "テト", "重音"),
+    "omgkawaiiangel": ("omgkawaiiangel", "chouzetsu saikawa", "超絶最かわてんし", "超天"),
+    "iroha": ("iroha", "彩叶"),
+    "yachiyo": ("yachiyo", "ヤチヨ", "八千代"),
+    "ouka": ("ouka", "桜翔"),
+    "mizuka": ("mizuka", "瑞佳"),
+    "chinese": ("chinese", "チャイナ", "旗袍"),
+    "dress": ("dress", "ドレス", "旗袍", "连衣裙"),
+    "room": ("room", "ルームウェア", "roomwear", "居家"),
+    "wear": ("wear", "ルームウェア", "roomwear", "居家"),
+    "yukata": ("yukata", "浴衣"),
+    "cherry": ("cherry", "さくらんぼ", "樱桃"),
+    "cushion": ("cushion", "クッション", "抱枕"),
+    "lobelia": ("lobelia", "ロベリア", "罗贝莉亚"),
+    "fluffy": ("fluffy", "mokomoko", "もこもこ"),
+    "bunny": ("bunny", "バニー", "兔女郎"),
+    "synthesizer": ("synthesizer", "synthv"),
+    "concert": ("concert", "コンサート", "ライブ"),
+}
+PRIZE_STOP_WORDS = {
+    "figure", "scale", "reissue", "renewal", "version", "ver", "the", "and", "for", "with",
+    "beyond", "journey", "end", "darkness", "love", "ru", "dress", "darling", "princess",
+    "cosmic", "grow", "show", "sunflower", "circus", "needy", "girl", "overdose", "desktop",
+    "cute", "coreful", "amp", "moflock", "most", "taito", "prize", "edition", "limited",
+    "series", "collection", "character", "original", "collaboration", "black", "white", "pink",
+}
+
+
+def _extract_prize_line(text: str) -> str:
+    low = (text or "").lower()
+    for canon, aliases in PRIZE_LINE_ALIASES:
+        if any(a in low for a in aliases):
+            return canon
+    return ""
+
+
+def _extract_ver_tokens(name: str) -> list[str]:
+    """Extract distinctive version/outfit words inside '-... ver.-' or '(... Ver.)'."""
+    m = re.search(r"[-~(（]\s*([^-~()（）]{2,40}?)\s*ver\.?\s*[-~)）]?", name or "", re.I)
+    if not m:
+        return []
+    raw = m.group(1).lower()
+    toks = [w for w in re.findall(r"[a-z0-9]{2,}", raw) if w not in ("ver", "version", "the", "ai", "of", "and")]
+    return list(dict.fromkeys(toks))
+
+
+def _token_matches_blob(tok: str, blob: str) -> bool:
+    aliases = BILINGUAL_PRIZE_TOKENS.get(tok, (tok,))
+    for a in aliases:
+        if re.fullmatch(r"[a-z0-9]+", a):
+            if len(a) <= 4:
+                if re.search(rf"(?<![a-z0-9]){re.escape(a)}(?![a-z0-9])", blob):
+                    return True
+            elif a in blob:
+                return True
+        elif a in blob:
+            return True
+    return False
+
+
+def _match_prize_title(row: dict[str, str], cand_title: str) -> bool:
+    """Strictly verify a candidate figure title matches a missing-image prize/reissue row."""
+    name = row.get("name", "")
+    line = _extract_prize_line(name)
+    if not line:
+        return False
+    cand_low = (cand_title or "").lower()
+    if _extract_prize_line(cand_low) != line:
+        return False
+
+    name_low = name.lower()
+    ver_toks = _extract_ver_tokens(name)
+
+    # Special compound character check: Sakura Miku must never match regular Hatsune Miku
+    if "sakura miku" in name_low:
+        if not ("sakura" in cand_low and "miku" in cand_low):
+            return False
+    else:
+        # Remove version suffix & line tokens before picking character tokens
+        base = re.sub(r"[-~(（][^-~()（）]*ver\.?[-~)）]?", " ", name_low, flags=re.I)
+        for _, aliases in PRIZE_LINE_ALIASES:
+            for a in aliases:
+                base = base.replace(a, " ")
+        char_toks = [
+            w for w in re.findall(r"[a-z]{4,}", base)
+            if w not in PRIZE_STOP_WORDS and w not in ver_toks
+        ]
+        if not char_toks:
+            return False
+        # Require at least one distinctive character token match (prefer surname/name tokens)
+        if not any(_token_matches_blob(t, cand_low) for t in char_toks):
+            return False
+        # If multiple distinctive words from a character name exist (e.g. "mikan", "yuki" or "iroha", "sakayori"),
+        # reject wrong character from same franchise (e.g. Momo vs Mikan, Mea vs Nana)
+        if "to love-ru" in name_low:
+            char_keys = [k for k in ("nana", "yami", "mikan", "momo", "lala") if k in name_low]
+            if char_keys and not all(_token_matches_blob(k, cand_low) for k in char_keys):
+                return False
+
+    # Version/outfit agreement: every distinctive version word MUST appear in candidate
+    if ver_toks:
+        for vt in ver_toks:
+            if not _token_matches_blob(vt, cand_low):
+                return False
+    else:
+        # Target has no special ver. — reject candidates that carry an unrelated specific ver.
+        cand_ver = _extract_ver_tokens(cand_low)
+        if cand_ver and not any(w in name_low for w in cand_ver):
+            return False
+
+    return True
+
+
+def enrich_missing_images(fetcher: Fetcher, rows: list[dict[str, str]], today: date,
+                          max_lookups: int = 30, recheck_origin: bool = False) -> set[str]:
+    """Backfill real product photos for recent items still using site placeholders (noImage.png / now_printing.gif).
+
+    0. Optionally re-read HLJ origin pages (normal daily runs also do this in refresh_rows).
+    1. Zero-request backfill from existing rows in items.csv (exact JAN or same-maker prize Renewal/Reissue).
+    2. Exact manufacturer JAN lookup on Solaris Japan (robots-allowed Shopify suggest API) + NSFW tag sync.
+    3. Strict line+character+version title lookup on Solaris Japan and Ninoma (both robots-allowed Shopify stores).
+    """
+    targets = [
+        r for r in sorted(rows, key=lambda x: x["first_seen"], reverse=True)
+        if 0 <= age_days(r, today) <= 30
+        and (is_placeholder_img_url(r.get("image_url", "")) or not r.get("thumb"))
+    ]
+    if not targets:
+        return set()
+
+    redrawn: set[str] = set()
+
+    # Pass 0: Optional direct origin re-check (for --enrich-only; skips Sofmap to respect 15s/3-item cap)
+    if recheck_origin:
+        for row in targets:
+            if row["source"] != "HLJ" or not is_placeholder_img_url(row.get("image_url", "")):
+                continue
+            try:
+                it = Item(**{k: row.get(k, "") for k in CSV_FIELDS})
+                SOURCE_BY_KEY["HLJ"].parse_detail(fetcher.text(it.url), it)
+                if it.image_url and not is_placeholder_img_url(it.image_url):
+                    row["image_url"] = it.image_url
+                    row["gallery"] = it.gallery or it.image_url
+                    if save_thumb(fetcher, it, force=True):
+                        row["thumb"] = it.thumb
+                        redrawn.add(row["first_seen"])
+                        log(f"   origin-backfill {row['source']} {row['id']} {row['name'][:40]} -> {it.image_url.rsplit('/', 1)[-1]}")
+            except Blocked:
+                break
+            except Exception as exc:
+                log(f"   origin-backfill {row['source']} {row['id']}: {type(exc).__name__}: {exc}")
+
+    # Build zero-request donors from existing rows with real images
+    donors_by_jan: dict[str, dict[str, str]] = {}
+    prize_donors: list[dict[str, str]] = []
+    for r in rows:
+        u = r.get("image_url", "")
+        if is_placeholder_img_url(u) or is_censored_hpoi_row(r):
+            continue
+        if re.fullmatch(r"\d{12,14}", r.get("jan", "")):
+            donors_by_jan.setdefault(r["jan"], r)
+        if _extract_prize_line(f"{r.get('name', '')} {r.get('name_alt', '')}"):
+            prize_donors.append(r)
+
+    lookups = 0
+    for row in targets:
+        if not is_placeholder_img_url(row.get("image_url", "")) and row.get("thumb") and (ROOT / row["thumb"]).is_file():
+            continue
+
+        imgs: list[str] = []
+        is_nsfw = False
+        via = ""
+
+        # Pass 1a: exact JAN in local CSV
+        jan = row.get("jan", "")
+        if jan and jan in donors_by_jan:
+            d = donors_by_jan[jan]
+            imgs = [u for u in (d.get("gallery") or "").split("|") if u and not is_placeholder_img_url(u)]
+            if not imgs and d.get("image_url"):
+                imgs = [d["image_url"]]
+            if d.get("adult"):
+                is_nsfw = True
+            via = f"csv-jan({d['source']}:{d['id']})"
+
+        # Pass 1b: same-maker prize figure Renewal/Reissue in local CSV
+        if not imgs and _extract_prize_line(row.get("name", "")):
+            r_maker = (row.get("maker") or "").lower()
+            for d in prize_donors:
+                if r_maker and r_maker not in (d.get("maker") or "").lower():
+                    continue
+                d_blob = f"{d.get('name', '')} {d.get('name_alt', '')}"
+                if _match_prize_title(row, d_blob):
+                    cand = [u for u in (d.get("gallery") or "").split("|") if u and not is_placeholder_img_url(u)]
+                    if not cand and d.get("image_url"):
+                        cand = [d["image_url"]]
+                    if cand:
+                        imgs = cand
+                        via = f"csv-prize({d['source']}:{d['id']})"
+                        break
+
+        # Pass 2: exact manufacturer JAN lookup on Solaris Japan (exclude HLJ internal 220... prize barcodes)
+        if not imgs and re.fullmatch(r"\d{12,14}", jan) and not jan.startswith("220") and lookups < max_lookups:
+            lookups += 1
+            try:
+                data = json.loads(fetcher.text(f"https://solarisjapan.com/search/suggest.json?q={jan}&resources[type]=product&resources[limit]=3"))
+                prods = ((data.get("resources") or {}).get("results") or {}).get("products") or []
+                if prods and prods[0].get("handle"):
+                    cand, nsfw = _shopify_product_info(fetcher, "solarisjapan.com", prods[0]["handle"], row.get("maker", ""))
+                    if cand:
+                        imgs = cand
+                        is_nsfw = nsfw
+                        via = f"solaris-jan({jan})"
+            except Blocked:
+                pass
+            except Exception as exc:
+                log(f"   missing-solaris-jan {row['source']} {row['id']}: {type(exc).__name__}: {exc}")
+
+        # Pass 3: strict title lookup on Solaris Japan & Ninoma for prize figures / reissues
+        if not imgs and _extract_prize_line(row.get("name", "")) and lookups < max_lookups:
+            line = _extract_prize_line(row.get("name", ""))
+            ver_toks = _extract_ver_tokens(row.get("name", ""))
+            name_low = row.get("name", "").lower()
+            # Build a concise character + version (or line) query so JP-romanized stores (Solaris/Ninoma) still match
+            base = re.sub(r"[-~(（][^-~()（）]*ver\.?[-~)）]?", " ", name_low, flags=re.I)
+            for _, aliases in PRIZE_LINE_ALIASES:
+                for a in aliases:
+                    base = base.replace(a, " ")
+            if "sakura miku" in name_low:
+                q_parts = ["Sakura", "Miku"]
+            else:
+                q_parts = [
+                    w for w in re.findall(r"[a-z]{3,}", base)
+                    if w not in PRIZE_STOP_WORDS and w not in ver_toks
+                ][:3]
+            if ver_toks:
+                q_parts += ver_toks[:2]
+            else:
+                q_parts.append(line)
+            q_str = " ".join(dict.fromkeys(q_parts))
+            for host in ("solarisjapan.com", "ninoma.com"):
+                if imgs or lookups >= max_lookups:
+                    break
+                lookups += 1
+                try:
+                    raw = fetcher.text(
+                        f"https://{host}/search/suggest.json?q={quote(q_str)}&resources[type]=product&resources[limit]=5"
+                    )
+                    prods = ((json.loads(raw).get("resources") or {}).get("results") or {}).get("products") or []
+                    for p in prods:
+                        ptitle = clean(p.get("title") or "")
+                        pimg = norm_img_url(p.get("image") or (p.get("featured_image") or {}).get("url") or "")
+                        if not pimg or is_placeholder_img_url(pimg):
+                            continue
+                        if not _match_prize_title(row, ptitle):
+                            continue
+                        handle = clean(p.get("handle") or "")
+                        if not handle and p.get("url"):
+                            m_h = re.search(r"/products/([^/?#]+)", p["url"])
+                            handle = m_h.group(1) if m_h else ""
+                        if handle:
+                            cand, nsfw = _shopify_product_info(fetcher, host, handle, row.get("maker", ""))
+                            if cand:
+                                imgs = cand
+                                is_nsfw = nsfw
+                                via = f"{host}({ptitle[:32]})"
+                                break
+                        imgs = [pimg]
+                        via = f"{host}({ptitle[:32]})"
+                        break
+                except Blocked:
+                    continue
+                except Exception as exc:
+                    log(f"   missing-{host} {row['source']} {row['id']}: {type(exc).__name__}: {exc}")
+
+        if imgs:
+            row["image_url"] = imgs[0]
+            row["gallery"] = join_gallery(imgs, limit=6)
+            if is_nsfw and not row.get("adult"):
+                row["adult"] = "1"
+            it = Item(**{k: row.get(k, "") for k in CSV_FIELDS})
+            if save_thumb(fetcher, it, force=True):
+                row["thumb"] = it.thumb
+                redrawn.add(row["first_seen"])
+                log(f"   missing-backfill {row['source']} {row['id']} [{via}] -> {imgs[0].rsplit('/', 1)[-1]}")
+        elif is_placeholder_img_url(row.get("image_url", "")) and row.get("thumb"):
+            # Clear stale placeholder thumb ref so future runs know this row still needs a photo
+            row["thumb"] = ""
+
+    return redrawn
+
+
 def refresh_rows(fetcher: Fetcher, rows: list[dict[str, str]], pick: Callable[[dict[str, str]], bool],
                  today: date) -> tuple[int, set[str]]:
     """Read the detail page of each picked row again and keep what it now says."""
@@ -2733,9 +3068,11 @@ def refresh_rows(fetcher: Fetcher, rows: list[dict[str, str]], pick: Callable[[d
         if row["source"] == "HPOI":
             it.stats_date = today.isoformat()
         fresh = it.row()
-        # Preserve an already-enriched uncensored or full-body external image during stat refreshes.
+        # Preserve an already-enriched uncensored or full-body external image during stat refreshes,
+        # and never downgrade a real photo back to a store placeholder.
         if prev_img and (
             is_uncensored_img_url(prev_img)
+            or (not is_placeholder_img_url(prev_img) and is_placeholder_img_url(fresh.get("image_url", "")))
             or (row["source"] == "HPOI" and "/gk/cover/" not in prev_img and "/gk/cover/" in fresh.get("image_url", ""))
         ):
             fresh["image_url"] = prev_img
@@ -2920,7 +3257,8 @@ def main() -> int:
     if args.enrich_only:
         log("== full-body & uncensored enrich (enrich-only)")
         enriched_days = (
-            enrich_insight_official(fetcher, rows, today)
+            enrich_missing_images(fetcher, rows, today, recheck_origin=True)
+            | enrich_insight_official(fetcher, rows, today)
             | enrich_censored_hpoi(fetcher, rows, today)
             | enrich_adult_uncensored(fetcher, rows, today)
             | enrich_castoff_leads(fetcher, rows, today, max_age_days=30)
@@ -2960,7 +3298,7 @@ def main() -> int:
             return False
         if args.refresh_days:
             return 0 <= age_days(row, today) < args.refresh_days
-        if not row["thumb"] and not row["image_url"] and 0 <= age_days(row, today) <= 30:
+        if (not row["thumb"] or is_placeholder_img_url(row["image_url"])) and 0 <= age_days(row, today) <= 30:
             return True
         if row["source"] == "GoodSmile":
             # A rerun's page says when it ships. Rows without that month are read again during their
@@ -2976,7 +3314,8 @@ def main() -> int:
     log(f"   {refreshed} items re-read")
     log("== full-body enrich")
     enriched_days = (
-        enrich_insight_official(fetcher, rows, today)
+        enrich_missing_images(fetcher, rows, today)
+        | enrich_insight_official(fetcher, rows, today)
         | enrich_censored_hpoi(fetcher, rows, today)
         | enrich_adult_uncensored(fetcher, rows, today)
         | enrich_castoff_leads(fetcher, rows, today)

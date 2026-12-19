@@ -611,9 +611,12 @@ def product_of(members: list[dict[str, str]], aliases: Aliases, rate: float, tod
         biz["lead"] = lead
     item["biz"] = biz
 
+    def is_placeholder_img_url(u: str) -> bool:
+        low = (u or "").lower()
+        return any(p in low for p in ("noimage.png", "now_printing.gif", "no_image.", "coming_soon", "imagecomingsoon", "dummy_img"))
+
     def is_placeholder_img(m: dict[str, str]) -> bool:
-        u = (m.get("image_url") or "").lower()
-        return any(p in u for p in ("noimage.png", "now_printing.gif", "no_image.", "coming_soon"))
+        return is_placeholder_img_url(m.get("image_url") or "")
 
     def is_censored_hpoi(m: dict[str, str]) -> bool:
         return (
@@ -624,7 +627,7 @@ def product_of(members: list[dict[str, str]], aliases: Aliases, rate: float, tod
 
     def is_uncensored_source(m: dict[str, str]) -> bool:
         u = (m.get("image_url") or "").lower()
-        return "ape-insight.jp/" in u or "topgkstore.com/" in u
+        return "ape-insight.jp/" in u or "topgkstore.com/" in u or "native-store.net/" in u
 
     # Prefer official uncensored full-body photos first, then normal retail full-body, and
     # leave un-enriched HPOI face-crop covers or site placeholders as a last resort.
@@ -663,8 +666,8 @@ def product_of(members: list[dict[str, str]], aliases: Aliases, rate: float, tod
             if tier == 2 and (not censored or gal_urls):
                 continue
             if m.get("gallery"):
-                gal_urls.extend(u for u in m["gallery"].split("|") if u.startswith("https://"))
-            elif m.get("image_url", "").startswith("https://"):
+                gal_urls.extend(u for u in m["gallery"].split("|") if u.startswith("https://") and not is_placeholder_img_url(u))
+            elif m.get("image_url", "").startswith("https://") and not is_placeholder_img_url(m["image_url"]):
                 gal_urls.append(m["image_url"])
     gal_urls = uniq(gal_urls)[:6]
     if gal_urls:
