@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 18:05",
+  "updated": "2026-12-19 18:20",
   "cats": {
     "event": "展会公告",
     "official": "厂商官博",
@@ -25,7 +25,7 @@
       "name": "Hobby Japan Web",
       "cat": "media",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "note": ""
     },
     "WonderFestival": {
@@ -72,6 +72,40 @@
     }
   },
   "items": [
+    {
+      "id": "bc18fb52d1d9",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "ジャンフェス会場に「メガハウス」新作フィギュアが多数展示！【ワンピース、ナルト、ヒロアカ、銀魂、デジモンなど／ジャンプフェスタ2027】",
+      "summary": "ジャンプフェスタ2027フォトレポート！「メガハウス」ブースをご紹介 「ジャンプフェスタ2027」が幕張メッセで開幕！ 企業ブースの一部をフォトレポートでお届けいたします。 ジャンプフェスタ2027 会期／12月19日 […]",
+      "url": "https://hjweb.jp/article/2924966/",
+      "day": "2026-12-19",
+      "at": "2026-12-19 18:05",
+      "tags": [
+        "展会",
+        "测评"
+      ],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/megawjfes01-1024x683.jpg",
+      "thumb": "thumbs/news/bc18fb52d1d9.webp"
+    },
+    {
+      "id": "8d296b72f468",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "POP UP PARADE SP『鬼滅の刃』竈門炭治郎 無限城Ver.や 『家庭教師ヒットマンREBORN!』沢田綱吉&リボーン、『呪術廻戦』、『遊☆戯☆王デュエルモンスターズ』アイテムなどグッドスマイルカンパニーブースをピックアップ【ジャンプフェスタ2027】",
+      "summary": "ジャンプフェスタ2027フォトレポート！「グッドスマイルカンパニー」ブースをご紹介 「ジャンプフェスタ2027」が幕張メッセで開幕！ 企業ブースの一部をフォトレポートでお届けいたします。 ジャンプフェスタ2027 会期 […]",
+      "url": "https://hjweb.jp/article/2925013/",
+      "day": "2026-12-19",
+      "at": "2026-12-19 18:01",
+      "tags": [
+        "展会",
+        "测评"
+      ],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/ae46b1f460ee46f789c27b264a6cb421-8-1024x683.jpg",
+      "thumb": "thumbs/news/8d296b72f468.webp"
+    },
     {
       "id": "b3215b395221",
       "src": "Figsoku",
