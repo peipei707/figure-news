@@ -1,80 +1,80 @@
 {
-  "day": "2026-12-20",
-  "data_day": "2026-12-20",
-  "generated_at": "2026-12-20 05:39",
+  "day": "2026-12-21",
+  "data_day": "2026-12-21",
+  "generated_at": "2026-12-21 05:58",
   "mode": "rule",
   "model": "",
-  "headline": "12-20 手办雷达：27 件新品 · 66 件临期截订",
-  "overview": "2026-12-20 共收录新品 27 件（可预订 12 件），活跃厂商以 Platz(8)、Good Smile Company(6) 为主。热门作品集中在 Girls & Panzer(2)、蔚蓝档案(1)。需重点关注：23 件新品已现满订/紧俏，66 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 59 条手办与展会动态。",
+  "headline": "12-21 手办雷达：10 件新品 · 66 件临期截订",
+  "overview": "2026-12-21 共收录新品 10 件（可预订 2 件），活跃厂商以 FuRyu(4)、リーメント(2) 为主。热门作品集中在 星塔旅人(5)、神乐钵(1)。需重点关注：3 件新品已现满订/紧俏，66 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 49 条手办与展会动态。",
   "stats": {
-    "new_items": 27,
-    "preorder": 12,
-    "scarce": 23,
+    "new_items": 10,
+    "preorder": 2,
+    "scarce": 3,
     "closing_3d": 66,
-    "closing_7d": 66,
-    "alerts_today": 77,
-    "news_48h": 59
+    "closing_7d": 67,
+    "alerts_today": 79,
+    "news_48h": 49
   },
   "highlights": [
     {
-      "k": "Sofmap/102085818",
-      "day": "2026-12-20",
-      "title": "森倉円イラスト『サンタ・ガール』",
-      "maker": "Union Creative",
+      "k": "Sofmap/102234332",
+      "day": "2026-12-21",
+      "title": "SNOOPY Antique Diorama Collection（スヌーピー アンティークジオラマコレクション）2【単品】",
+      "maker": "リーメント",
       "scale": "",
-      "price": "24,000 日元（≈¥989）",
+      "price": "1,760 日元（≈¥73）",
       "badge": "1站满订",
       "tone": "due",
-      "meta": "Union Creative · 24,000 日元（≈¥989）",
+      "meta": "リーメント · 1,760 日元（≈¥73）",
       "reason": "1 站满订"
     },
     {
-      "k": "Sofmap/102220524",
-      "day": "2026-12-20",
-      "title": "ねんどろいど GUILTY GEAR -STRIVE-（ギルティギア ストライヴ） ラムレザル＝ヴァレンタイン",
-      "maker": "Good Smile Company",
+      "k": "Sofmap/102220472",
+      "day": "2026-12-21",
+      "title": "サンリオキャラクターズ ポチャッコのふんわりレシピ【単品】",
+      "maker": "リーメント",
       "scale": "",
-      "price": "9,500 日元（≈¥391）",
+      "price": "1,595 日元（≈¥66）",
       "badge": "1站满订",
       "tone": "due",
-      "meta": "Good Smile Company · 9,500 日元（≈¥391）",
+      "meta": "リーメント · 1,595 日元（≈¥66）",
       "reason": "1 站满订"
     },
     {
-      "k": "Sofmap/102038057",
-      "day": "2026-12-20",
-      "title": "B-style アズールレーン エムデン バニーVer.",
-      "maker": "FREEing",
-      "scale": "1/4",
-      "price": "44,000 日元（≈¥1,813）",
-      "badge": "1站满订",
-      "tone": "due",
-      "meta": "FREEing · 1/4 · 44,000 日元（≈¥1,813）",
-      "reason": "1 站满订"
-    },
-    {
-      "k": "Sofmap/102038073",
-      "day": "2026-12-20",
-      "title": "ヴァンパイア リリス",
-      "maker": "寿屋",
+      "k": "HobbyGenki/108703",
+      "day": "2026-12-21",
+      "title": "The Tyrant Swimsuit Ver. Stella Sora 1/7 Scale Figure [Design COCO]",
+      "maker": "Scale Figures / Statues",
       "scale": "1/7",
-      "price": "27,500 日元（≈¥1,133）",
-      "badge": "1站满订",
-      "tone": "due",
-      "meta": "寿屋 · 1/7 · 27,500 日元（≈¥1,133）",
-      "reason": "1 站满订"
+      "price": "21,815 日元（≈¥899）",
+      "badge": "余量紧俏",
+      "tone": "soon",
+      "meta": "Scale Figures / Statues · 1/7 · 21,815 日元（≈¥899）",
+      "reason": "余量紧俏 · 2 站同步 · 店价 -12%"
     },
     {
-      "k": "Sofmap/102078626",
-      "day": "2026-12-20",
-      "title": "軌跡シリーズ アリサ・ラインフォルト",
-      "maker": "寿屋",
-      "scale": "1/8",
-      "price": "24,750 日元（≈¥1,020）",
-      "badge": "1站满订",
-      "tone": "due",
-      "meta": "寿屋 · 1/8 · 24,750 日元（≈¥1,020）",
-      "reason": "1 站满订"
+      "k": "HPOI/141842",
+      "day": "2026-12-21",
+      "title": "S.H.Figuarts 博人传 -双蓝漩涡- 新品",
+      "maker": "万代",
+      "scale": "",
+      "price": "价格未定",
+      "badge": "关注 7",
+      "tone": "ok",
+      "meta": "万代 · 价格未定",
+      "reason": "HPOI 关注 7 / 想买 1"
+    },
+    {
+      "k": "HPOI/141847",
+      "day": "2026-12-21",
+      "title": "4.5chan 星塔旅人 魔王酱（兔女郎）",
+      "maker": "FuRyu",
+      "scale": "",
+      "price": "3,300 日元（≈¥136）",
+      "badge": "关注 5",
+      "tone": "ok",
+      "meta": "FuRyu · 3,300 日元（≈¥136）",
+      "reason": "HPOI 关注 5"
     }
   ],
   "alerts": [
@@ -84,9 +84,9 @@
       "severity": "high",
       "name": "アルティメットプレミアムマスターライン 『NINJA GAIDEN 4』 リュウ・ハヤブサ DX版",
       "badge": "临期截订",
-      "title": "即将截订：明天截订（12-21）",
+      "title": "即将截订：今天截订（12-21）",
       "detail": "Prime 1 Studio · 306,790 日元",
-      "text": "【临期截订】アルティメットプレミアムマスターライン 『NINJA GAIDEN 4』 リュウ・ハヤブサ DX版 — 即将截订：明天截订（12-21）"
+      "text": "【临期截订】アルティメットプレミアムマスターライン 『NINJA GAIDEN 4』 リュウ・ハヤブサ DX版 — 即将截订：今天截订（12-21）"
     },
     {
       "k": "GoodSmile/1141582",
@@ -94,42 +94,71 @@
       "severity": "med",
       "name": "POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver.",
       "badge": "临期截订",
-      "title": "即将截订：剩 3 天截订（12-23）",
+      "title": "即将截订：剩 2 天截订（12-23）",
       "detail": "Good Smile Company · 7,500 日元 · 满订 1 站",
-      "text": "【临期截订】POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver. — 即将截订：剩 3 天截订（12-23）"
+      "text": "【临期截订】POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver. — 即将截订：剩 2 天截订（12-23）"
     },
     {
-      "k": "HPOI/141707",
+      "k": "HPOI/141821",
+      "type": "heat_surge",
+      "severity": "high",
+      "name": "水无濑海",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+442)",
+      "detail": "关注 80→376 · 想买 19→83 · 预订 1→7",
+      "text": "【人气飙升】水无濑海 — HPOI 人气飙升 (+442)"
+    },
+    {
+      "k": "HPOI/141556",
       "type": "heat_surge",
       "severity": "med",
-      "name": "figma#717 新世纪福音战士新剧场版 绫波零 长发版",
+      "name": "粘土人#3224 酒鬼女神的酒诡 梵·醺儿",
       "badge": "人气飙升",
-      "title": "HPOI 人气飙升 (+57)",
-      "detail": "关注 85→98 · 想买 39→46 · 预订 11→21",
-      "text": "【人气飙升】figma#717 新世纪福音战士新剧场版 绫波零 长发版 — HPOI 人气飙升 (+57)"
+      "title": "HPOI 人气飙升 (+86)",
+      "detail": "关注 174→202 · 想买 66→69 · 预订 29→45",
+      "text": "【人气飙升】粘土人#3224 酒鬼女神的酒诡 梵·醺儿 — HPOI 人气飙升 (+86)"
     },
     {
-      "k": "HPOI/141448",
-      "type": "heat_surge",
+      "k": "HobbyGenki/108703",
+      "type": "low_stock",
       "severity": "med",
-      "name": "胜利女神：新的希望 娜由塔 白色之秋",
-      "badge": "人气飙升",
-      "title": "HPOI 人气飙升 (+51)",
-      "detail": "关注 156→197 · 想买 25→30",
-      "text": "【人气飙升】胜利女神：新的希望 娜由塔 白色之秋 — HPOI 人气飙升 (+51)"
-    },
-    {
-      "k": "Sofmap/102085818",
-      "type": "sold_out",
-      "severity": "med",
-      "name": "森倉円イラスト『サンタ・ガール』",
-      "badge": "新满订",
-      "title": "新品即满订（1/1 站）",
-      "detail": "Union Creative · 24,000 日元",
-      "text": "【新满订】森倉円イラスト『サンタ・ガール』 — 新品即满订（1/1 站）"
+      "name": "The Tyrant Swimsuit Ver. Stella Sora 1/7 Scale Figure [Design COCO]",
+      "badge": "余量紧俏",
+      "title": "新品余量紧俏（2 站收录）",
+      "detail": "Scale Figures / Statues · 21,815 日元",
+      "text": "【余量紧俏】The Tyrant Swimsuit Ver. Stella Sora 1/7 Scale Figure [Design COCO] — 新品余量紧俏（2 站收录）"
     }
   ],
   "news_picks": [
+    {
+      "id": "7d5bb63bce0f",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "展会",
+        "可动"
+      ],
+      "thumb": "thumbs/news/7d5bb63bce0f.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261220_1797757060358-200x150.jpg",
+      "title": "【ザ・ウルトラマン】FFAF「メロス ブルーVer.」可動フィギュアフィギュア【ワンフェス限定販売決定】",
+      "orig_title": "【ザ・ウルトラマン】FFAF「メロス ブルーVer.」可動フィギュアフィギュア【ワンフェス限定販売決定】",
+      "url": "https://figsoku.net/blog-entry-544168.html",
+      "note": "展会 · 可动"
+    },
+    {
+      "id": "3077e5dc9521",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/3077e5dc9521.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/341/001.jpg",
+      "title": "「ブルーアーカイブ」のプラモデル「30MP アリス（メイド）」のパッケージ画像初公開！12月26日発売予定",
+      "orig_title": "「ブルーアーカイブ」のプラモデル「30MP アリス（メイド）」のパッケージ画像初公開！12月26日発売予定",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166341.html",
+      "note": "原型"
+    },
     {
       "id": "825e10e11c9d",
       "src": "Hobby Watch",
@@ -186,48 +215,19 @@
       "orig_title": "【カグラバチ】S.H.Figuarts「双城厳一」可動フィギュア【商品化決定】",
       "url": "https://figsoku.net/blog-entry-544140.html",
       "note": "原型 · 可动"
-    },
-    {
-      "id": "13098f85c1cb",
-      "src": "Figsoku 速报",
-      "cat": "media",
-      "tags": [
-        "原型"
-      ],
-      "thumb": "thumbs/news/13098f85c1cb.webp",
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261219_1797682941295-200x150.jpg",
-      "title": "【初音ミク】ねんどろいど「レーシングミク 2027Ver.」商品化決定【原型公開】",
-      "orig_title": "【初音ミク】ねんどろいど「レーシングミク 2027Ver.」商品化決定【原型公開】",
-      "url": "https://figsoku.net/blog-entry-544138.html",
-      "note": "原型"
-    },
-    {
-      "id": "bc18fb52d1d9",
-      "src": "Hobby Japan Web",
-      "cat": "media",
-      "tags": [
-        "展会",
-        "测评"
-      ],
-      "thumb": "thumbs/news/bc18fb52d1d9.webp",
-      "img": "https://hjweb.jp/wp-content/uploads/2026/12/megawjfes01-1024x683.jpg",
-      "title": "ジャンフェス会場に「メガハウス」新作フィギュアが多数展示！【ワンピース、ナルト、ヒロアカ、銀魂、デジモンなど／ジャンプフェスタ2027】",
-      "orig_title": "ジャンフェス会場に「メガハウス」新作フィギュアが多数展示！【ワンピース、ナルト、ヒロアカ、銀魂、デジモンなど／ジャンプフェスタ2027】",
-      "url": "https://hjweb.jp/article/2924966/",
-      "note": "展会 · 测评"
     }
   ],
   "week": {
-    "range": "12-14 ~ 12-20",
-    "headline": "本周手办雷达（12-14 ~ 12-20）：345 件新品 · 66 件 7 日截订",
-    "overview": "近 7 天（12-14 ~ 12-20）共收录 345 件新品，活跃厂商：Good Smile Company(34)、万代(34)、FuRyu(14)；热门作品：漫威(21)、Original(11)、Original Character(10)。未来 7 天有 66 件商品截订，近 7 天同步捕获 73 条行业与展会动态。",
+    "range": "12-15 ~ 12-21",
+    "headline": "本周手办雷达（12-15 ~ 12-21）：305 件新品 · 67 件 7 日截订",
+    "overview": "近 7 天（12-15 ~ 12-21）共收录 305 件新品，活跃厂商：万代(35)、Good Smile Company(22)、FuRyu(17)；热门作品：漫威(20)、Original Character(10)、Original(9)。未来 7 天有 67 件商品截订，近 7 天同步捕获 85 条行业与展会动态。",
     "stats": {
-      "new_items": 345,
-      "preorder": 216,
-      "scarce": 199,
-      "closing_7d": 66,
-      "alerts_7d": 137,
-      "news_7d": 73
+      "new_items": 305,
+      "preorder": 176,
+      "scarce": 180,
+      "closing_7d": 67,
+      "alerts_7d": 148,
+      "news_7d": 85
     },
     "highlights": [
       {
@@ -243,16 +243,16 @@
         "reason": "余量紧俏 · 3 站同步 · HPOI 关注 341 / 想买 113 · 渠道折约 -11%"
       },
       {
-        "k": "HPOI/141556",
-        "day": "2026-12-14",
-        "title": "粘土人#3224 酒鬼女神的酒诡 梵·醺儿",
-        "maker": "良笑",
-        "scale": "无比例",
-        "price": "7,700 日元（≈¥317）",
-        "badge": "2站满订",
-        "tone": "due",
-        "meta": "良笑 · 无比例 · 7,700 日元（≈¥317）",
-        "reason": "2 站满订 · 8 站同步 · HPOI 关注 174 / 想买 66 · 店价 -14%"
+        "k": "HPOI/141821",
+        "day": "2026-12-19",
+        "title": "水无濑海",
+        "maker": "Union Creative",
+        "scale": "",
+        "price": "26,400 日元（≈¥1,093）",
+        "badge": "关注 376",
+        "tone": "ok",
+        "meta": "Union Creative · 26,400 日元（≈¥1,093）",
+        "reason": "HPOI 关注 376 / 想买 83"
       },
       {
         "k": "HPOI/141665",
@@ -273,10 +273,10 @@
         "maker": "B.R.Honey",
         "scale": "1/6",
         "price": "价格未定",
-        "badge": "关注 280",
+        "badge": "关注 343",
         "tone": "ok",
         "meta": "B.R.Honey · 1/6 · 价格未定",
-        "reason": "HPOI 关注 280 / 想买 34"
+        "reason": "HPOI 关注 343 / 想买 46"
       },
       {
         "k": "HPOI/141707",
@@ -298,9 +298,9 @@
         "severity": "high",
         "name": "アルティメットプレミアムマスターライン 『NINJA GAIDEN 4』 リュウ・ハヤブサ DX版",
         "badge": "临期截订",
-        "title": "即将截订：明天截订（12-21）",
+        "title": "即将截订：今天截订（12-21）",
         "detail": "Prime 1 Studio · 306,790 日元",
-        "text": "【临期截订】アルティメットプレミアムマスターライン 『NINJA GAIDEN 4』 リュウ・ハヤブサ DX版 — 即将截订：明天截订（12-21）"
+        "text": "【临期截订】アルティメットプレミアムマスターライン 『NINJA GAIDEN 4』 リュウ・ハヤブサ DX版 — 即将截订：今天截订（12-21）"
       },
       {
         "k": "GoodSmile/1141582",
@@ -308,42 +308,71 @@
         "severity": "med",
         "name": "POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver.",
         "badge": "临期截订",
-        "title": "即将截订：剩 3 天截订（12-23）",
+        "title": "即将截订：剩 2 天截订（12-23）",
         "detail": "Good Smile Company · 7,500 日元 · 满订 1 站",
-        "text": "【临期截订】POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver. — 即将截订：剩 3 天截订（12-23）"
+        "text": "【临期截订】POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver. — 即将截订：剩 2 天截订（12-23）"
       },
       {
-        "k": "HPOI/141707",
+        "k": "HPOI/141821",
+        "type": "heat_surge",
+        "severity": "high",
+        "name": "水无濑海",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+442)",
+        "detail": "关注 80→376 · 想买 19→83 · 预订 1→7",
+        "text": "【人气飙升】水无濑海 — HPOI 人气飙升 (+442)"
+      },
+      {
+        "k": "HPOI/141556",
         "type": "heat_surge",
         "severity": "med",
-        "name": "figma#717 新世纪福音战士新剧场版 绫波零 长发版",
+        "name": "粘土人#3224 酒鬼女神的酒诡 梵·醺儿",
         "badge": "人气飙升",
-        "title": "HPOI 人气飙升 (+57)",
-        "detail": "关注 85→98 · 想买 39→46 · 预订 11→21",
-        "text": "【人气飙升】figma#717 新世纪福音战士新剧场版 绫波零 长发版 — HPOI 人气飙升 (+57)"
+        "title": "HPOI 人气飙升 (+86)",
+        "detail": "关注 174→202 · 想买 66→69 · 预订 29→45",
+        "text": "【人气飙升】粘土人#3224 酒鬼女神的酒诡 梵·醺儿 — HPOI 人气飙升 (+86)"
       },
       {
-        "k": "HPOI/141448",
-        "type": "heat_surge",
+        "k": "HobbyGenki/108703",
+        "type": "low_stock",
         "severity": "med",
-        "name": "胜利女神：新的希望 娜由塔 白色之秋",
-        "badge": "人气飙升",
-        "title": "HPOI 人气飙升 (+51)",
-        "detail": "关注 156→197 · 想买 25→30",
-        "text": "【人气飙升】胜利女神：新的希望 娜由塔 白色之秋 — HPOI 人气飙升 (+51)"
-      },
-      {
-        "k": "Sofmap/102085818",
-        "type": "sold_out",
-        "severity": "med",
-        "name": "森倉円イラスト『サンタ・ガール』",
-        "badge": "新满订",
-        "title": "新品即满订（1/1 站）",
-        "detail": "Union Creative · 24,000 日元",
-        "text": "【新满订】森倉円イラスト『サンタ・ガール』 — 新品即满订（1/1 站）"
+        "name": "The Tyrant Swimsuit Ver. Stella Sora 1/7 Scale Figure [Design COCO]",
+        "badge": "余量紧俏",
+        "title": "新品余量紧俏（2 站收录）",
+        "detail": "Scale Figures / Statues · 21,815 日元",
+        "text": "【余量紧俏】The Tyrant Swimsuit Ver. Stella Sora 1/7 Scale Figure [Design COCO] — 新品余量紧俏（2 站收录）"
       }
     ],
     "news_picks": [
+      {
+        "id": "7d5bb63bce0f",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "展会",
+          "可动"
+        ],
+        "thumb": "thumbs/news/7d5bb63bce0f.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261220_1797757060358-200x150.jpg",
+        "title": "【ザ・ウルトラマン】FFAF「メロス ブルーVer.」可動フィギュアフィギュア【ワンフェス限定販売決定】",
+        "orig_title": "【ザ・ウルトラマン】FFAF「メロス ブルーVer.」可動フィギュアフィギュア【ワンフェス限定販売決定】",
+        "url": "https://figsoku.net/blog-entry-544168.html",
+        "note": "展会 · 可动"
+      },
+      {
+        "id": "3077e5dc9521",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/3077e5dc9521.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/341/001.jpg",
+        "title": "「ブルーアーカイブ」のプラモデル「30MP アリス（メイド）」のパッケージ画像初公開！12月26日発売予定",
+        "orig_title": "「ブルーアーカイブ」のプラモデル「30MP アリス（メイド）」のパッケージ画像初公開！12月26日発売予定",
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2166341.html",
+        "note": "原型"
+      },
       {
         "id": "825e10e11c9d",
         "src": "Hobby Watch",
@@ -400,39 +429,10 @@
         "orig_title": "【カグラバチ】S.H.Figuarts「双城厳一」可動フィギュア【商品化決定】",
         "url": "https://figsoku.net/blog-entry-544140.html",
         "note": "原型 · 可动"
-      },
-      {
-        "id": "13098f85c1cb",
-        "src": "Figsoku 速报",
-        "cat": "media",
-        "tags": [
-          "原型"
-        ],
-        "thumb": "thumbs/news/13098f85c1cb.webp",
-        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261219_1797682941295-200x150.jpg",
-        "title": "【初音ミク】ねんどろいど「レーシングミク 2027Ver.」商品化決定【原型公開】",
-        "orig_title": "【初音ミク】ねんどろいど「レーシングミク 2027Ver.」商品化決定【原型公開】",
-        "url": "https://figsoku.net/blog-entry-544138.html",
-        "note": "原型"
-      },
-      {
-        "id": "bc18fb52d1d9",
-        "src": "Hobby Japan Web",
-        "cat": "media",
-        "tags": [
-          "展会",
-          "测评"
-        ],
-        "thumb": "thumbs/news/bc18fb52d1d9.webp",
-        "img": "https://hjweb.jp/wp-content/uploads/2026/12/megawjfes01-1024x683.jpg",
-        "title": "ジャンフェス会場に「メガハウス」新作フィギュアが多数展示！【ワンピース、ナルト、ヒロアカ、銀魂、デジモンなど／ジャンプフェスタ2027】",
-        "orig_title": "ジャンフェス会場に「メガハウス」新作フィギュアが多数展示！【ワンピース、ナルト、ヒロアカ、銀魂、デジモンなど／ジャンプフェスタ2027】",
-        "url": "https://hjweb.jp/article/2924966/",
-        "note": "展会 · 测评"
       }
     ]
   },
   "tips": [
-    "未来 7 天共 66 件商品截订，建议优先核对「预订」与「异动」视图。"
+    "未来 7 天共 67 件商品截订，建议优先核对「预订」与「异动」视图。"
   ]
 }

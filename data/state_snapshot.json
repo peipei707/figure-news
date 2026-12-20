@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-20",
-  "updated": "2026-12-20 05:39",
+  "day": "2026-12-21",
+  "updated": "2026-12-21 05:58",
   "rows": {
     "HPOI/139055": {
       "source": "HPOI",
@@ -43506,11 +43506,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 246,
+      "follows": 247,
       "wants": 46,
       "preorders": 5,
       "owned": 1,
-      "stats_date": "2026-12-20"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141073": {
       "source": "HPOI",
@@ -43525,11 +43525,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 212,
+      "follows": 213,
       "wants": 42,
       "preorders": 6,
       "owned": 0,
-      "stats_date": "2026-12-20"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141072": {
       "source": "HPOI",
@@ -45900,11 +45900,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 654,
-      "wants": 128,
+      "follows": 659,
+      "wants": 130,
       "preorders": 36,
       "owned": 0,
-      "stats_date": "2026-12-20"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141282": {
       "source": "HPOI",
@@ -46071,11 +46071,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027年",
-      "follows": 107,
+      "follows": 108,
       "wants": 23,
       "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-20"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141245": {
       "source": "HPOI",
@@ -52250,7 +52250,7 @@
       "wants": 0,
       "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-16"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141575": {
       "source": "HPOI",
@@ -52268,8 +52268,8 @@
       "follows": 10,
       "wants": 0,
       "preorders": 1,
-      "owned": 1,
-      "stats_date": "2026-12-16"
+      "owned": 2,
+      "stats_date": "2026-12-21"
     },
     "HPOI/141574": {
       "source": "HPOI",
@@ -52287,8 +52287,8 @@
       "follows": 8,
       "wants": 0,
       "preorders": 1,
-      "owned": 0,
-      "stats_date": "2026-12-16"
+      "owned": 1,
+      "stats_date": "2026-12-21"
     },
     "HPOI/141573": {
       "source": "HPOI",
@@ -52307,7 +52307,7 @@
       "wants": 0,
       "preorders": 2,
       "owned": 0,
-      "stats_date": "2026-12-16"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141572": {
       "source": "HPOI",
@@ -52326,7 +52326,7 @@
       "wants": 0,
       "preorders": 3,
       "owned": 0,
-      "stats_date": "2026-12-16"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141571": {
       "source": "HPOI",
@@ -52343,9 +52343,9 @@
       "release": "2027-01",
       "follows": 2,
       "wants": 0,
-      "preorders": 3,
+      "preorders": 4,
       "owned": 0,
-      "stats_date": "2026-12-16"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141570": {
       "source": "HPOI",
@@ -52361,10 +52361,10 @@
       "preorder_end": "",
       "release": "2027-01",
       "follows": 2,
-      "wants": 0,
+      "wants": 1,
       "preorders": 1,
       "owned": 2,
-      "stats_date": "2026-12-16"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141569": {
       "source": "HPOI",
@@ -52380,10 +52380,10 @@
       "preorder_end": "",
       "release": "2027-01",
       "follows": 0,
-      "wants": 0,
+      "wants": 1,
       "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-16"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141566": {
       "source": "HPOI",
@@ -52417,11 +52417,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-06",
-      "follows": 7,
-      "wants": 2,
+      "follows": 8,
+      "wants": 4,
       "preorders": 2,
       "owned": 0,
-      "stats_date": "2026-12-16"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141557": {
       "source": "HPOI",
@@ -52436,11 +52436,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-06",
-      "follows": 24,
-      "wants": 9,
-      "preorders": 3,
-      "owned": 0,
-      "stats_date": "2026-12-16"
+      "follows": 26,
+      "wants": 13,
+      "preorders": 5,
+      "owned": 2,
+      "stats_date": "2026-12-21"
     },
     "HPOI/141556": {
       "source": "HPOI",
@@ -52455,11 +52455,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-08",
-      "follows": 174,
-      "wants": 66,
-      "preorders": 29,
-      "owned": 2,
-      "stats_date": "2026-12-16"
+      "follows": 202,
+      "wants": 69,
+      "preorders": 45,
+      "owned": 4,
+      "stats_date": "2026-12-21"
     },
     "HPOI/141555": {
       "source": "HPOI",
@@ -52474,11 +52474,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 44,
-      "wants": 6,
+      "follows": 45,
+      "wants": 8,
       "preorders": 1,
       "owned": 1,
-      "stats_date": "2026-12-16"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141554": {
       "source": "HPOI",
@@ -52493,11 +52493,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 137,
-      "wants": 19,
-      "preorders": 2,
+      "follows": 158,
+      "wants": 26,
+      "preorders": 3,
       "owned": 0,
-      "stats_date": "2026-12-16"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141552": {
       "source": "HPOI",
@@ -52512,11 +52512,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 5,
+      "follows": 8,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-16"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141551": {
       "source": "HPOI",
@@ -52535,7 +52535,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-16"
+      "stats_date": "2026-12-21"
     },
     "GoodSmile/1145338": {
       "source": "GoodSmile",
@@ -58573,11 +58573,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 23,
-      "wants": 3,
+      "follows": 59,
+      "wants": 10,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141792": {
       "source": "HPOI",
@@ -58592,11 +58592,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 25,
-      "wants": 4,
+      "follows": 64,
+      "wants": 11,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141790": {
       "source": "HPOI",
@@ -58611,11 +58611,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 280,
-      "wants": 34,
-      "preorders": 4,
+      "follows": 343,
+      "wants": 46,
+      "preorders": 6,
       "owned": 0,
-      "stats_date": "2026-12-20"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141789": {
       "source": "HPOI",
@@ -58634,7 +58634,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141788": {
       "source": "HPOI",
@@ -58649,11 +58649,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2026-12",
-      "follows": 8,
-      "wants": 3,
+      "follows": 12,
+      "wants": 6,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141787": {
       "source": "HPOI",
@@ -58706,11 +58706,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-07",
-      "follows": 1,
+      "follows": 3,
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141782": {
       "source": "HPOI",
@@ -58725,11 +58725,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027年",
-      "follows": 55,
-      "wants": 7,
-      "preorders": 0,
+      "follows": 98,
+      "wants": 15,
+      "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141781": {
       "source": "HPOI",
@@ -58744,11 +58744,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027年",
-      "follows": 42,
-      "wants": 3,
+      "follows": 75,
+      "wants": 8,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141780": {
       "source": "HPOI",
@@ -58763,11 +58763,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027年",
-      "follows": 53,
-      "wants": 12,
+      "follows": 93,
+      "wants": 21,
       "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141779": {
       "source": "HPOI",
@@ -58782,11 +58782,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027年",
-      "follows": 42,
-      "wants": 6,
-      "preorders": 2,
+      "follows": 89,
+      "wants": 11,
+      "preorders": 3,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141777": {
       "source": "HPOI",
@@ -58801,11 +58801,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-09",
-      "follows": 20,
-      "wants": 8,
+      "follows": 34,
+      "wants": 14,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141776": {
       "source": "HPOI",
@@ -58824,7 +58824,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141774": {
       "source": "HPOI",
@@ -58839,11 +58839,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-01",
-      "follows": 1,
+      "follows": 2,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141773": {
       "source": "HPOI",
@@ -58858,11 +58858,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027年",
-      "follows": 53,
-      "wants": 12,
+      "follows": 103,
+      "wants": 22,
       "preorders": 2,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141770": {
       "source": "HPOI",
@@ -58877,11 +58877,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 3,
+      "follows": 6,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141767": {
       "source": "HPOI",
@@ -58897,10 +58897,10 @@
       "preorder_end": "",
       "release": "2027-05",
       "follows": 2,
-      "wants": 1,
+      "wants": 2,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141766": {
       "source": "HPOI",
@@ -58919,7 +58919,7 @@
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141765": {
       "source": "HPOI",
@@ -58935,10 +58935,10 @@
       "preorder_end": "",
       "release": "2027-05",
       "follows": 1,
-      "wants": 1,
+      "wants": 2,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141764": {
       "source": "HPOI",
@@ -58957,7 +58957,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141763": {
       "source": "HPOI",
@@ -58973,10 +58973,10 @@
       "preorder_end": "",
       "release": "2027-05",
       "follows": 1,
-      "wants": 0,
+      "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141762": {
       "source": "HPOI",
@@ -58995,7 +58995,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141761": {
       "source": "HPOI",
@@ -59011,10 +59011,10 @@
       "preorder_end": "",
       "release": "2027-05",
       "follows": 1,
-      "wants": 0,
-      "preorders": 0,
+      "wants": 1,
+      "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141760": {
       "source": "HPOI",
@@ -59029,11 +59029,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-01",
-      "follows": 16,
+      "follows": 24,
       "wants": 0,
       "preorders": 2,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141759": {
       "source": "HPOI",
@@ -59048,11 +59048,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-08",
-      "follows": 2,
+      "follows": 4,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141758": {
       "source": "HPOI",
@@ -59067,11 +59067,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-03",
-      "follows": 40,
-      "wants": 6,
+      "follows": 64,
+      "wants": 11,
       "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141757": {
       "source": "HPOI",
@@ -59087,10 +59087,10 @@
       "preorder_end": "",
       "release": "2026-12",
       "follows": 0,
-      "wants": 0,
+      "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141755": {
       "source": "HPOI",
@@ -59105,11 +59105,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-08",
-      "follows": 0,
+      "follows": 2,
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141754": {
       "source": "HPOI",
@@ -59124,11 +59124,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 62,
-      "wants": 18,
+      "follows": 77,
+      "wants": 20,
       "preorders": 2,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141753": {
       "source": "HPOI",
@@ -59143,11 +59143,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-05",
-      "follows": 1,
+      "follows": 2,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141751": {
       "source": "HPOI",
@@ -59162,11 +59162,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2028-02",
-      "follows": 36,
-      "wants": 14,
+      "follows": 51,
+      "wants": 17,
       "preorders": 2,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141736": {
       "source": "HPOI",
@@ -59181,11 +59181,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-09",
-      "follows": 2,
-      "wants": 0,
+      "follows": 3,
+      "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "GoodSmile/1144349": {
       "source": "GoodSmile",
@@ -61556,11 +61556,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2028-04",
-      "follows": 80,
-      "wants": 19,
-      "preorders": 1,
+      "follows": 376,
+      "wants": 83,
+      "preorders": 7,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141820": {
       "source": "HPOI",
@@ -61575,11 +61575,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 7,
-      "wants": 2,
+      "follows": 20,
+      "wants": 5,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141819": {
       "source": "HPOI",
@@ -61594,11 +61594,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 1,
+      "follows": 2,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141818": {
       "source": "HPOI",
@@ -61617,7 +61617,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141817": {
       "source": "HPOI",
@@ -61636,7 +61636,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141816": {
       "source": "HPOI",
@@ -61651,11 +61651,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 1,
+      "follows": 3,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141815": {
       "source": "HPOI",
@@ -61670,11 +61670,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 4,
+      "follows": 6,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141814": {
       "source": "HPOI",
@@ -61689,11 +61689,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 3,
+      "follows": 5,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141813": {
       "source": "HPOI",
@@ -61708,11 +61708,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 1,
+      "follows": 3,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141812": {
       "source": "HPOI",
@@ -61727,11 +61727,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 4,
+      "follows": 7,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141811": {
       "source": "HPOI",
@@ -61746,11 +61746,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 8,
-      "wants": 0,
+      "follows": 14,
+      "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141810": {
       "source": "HPOI",
@@ -61765,11 +61765,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 9,
-      "wants": 1,
+      "follows": 16,
+      "wants": 2,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141809": {
       "source": "HPOI",
@@ -61784,11 +61784,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 2,
-      "wants": 0,
-      "preorders": 0,
+      "follows": 7,
+      "wants": 1,
+      "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141808": {
       "source": "HPOI",
@@ -61803,11 +61803,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 9,
-      "wants": 1,
+      "follows": 16,
+      "wants": 2,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141807": {
       "source": "HPOI",
@@ -61822,11 +61822,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 11,
-      "wants": 1,
+      "follows": 17,
+      "wants": 2,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141806": {
       "source": "HPOI",
@@ -61841,11 +61841,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 3,
+      "follows": 5,
       "wants": 0,
-      "preorders": 0,
+      "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141805": {
       "source": "HPOI",
@@ -61860,11 +61860,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027年第二季度",
-      "follows": 9,
+      "follows": 24,
       "wants": 0,
       "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141825": {
       "source": "HPOI",
@@ -61917,11 +61917,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-06",
-      "follows": 0,
+      "follows": 5,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141827": {
       "source": "HPOI",
@@ -61940,7 +61940,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-19"
+      "stats_date": "2026-12-21"
     },
     "HPOI/141841": {
       "source": "HPOI",
@@ -62085,9 +62085,9 @@
       "price": "24000",
       "currency": "JPY",
       "status": "预订已满 · 再贩",
-      "stock_note": "",
+      "stock_note": "预订已满",
       "preorder_end": "",
-      "release": "",
+      "release": "2026-12",
       "follows": 0,
       "wants": 0,
       "preorders": 0,
@@ -62454,9 +62454,379 @@
       "preorders": 0,
       "owned": 0,
       "stats_date": ""
+    },
+    "HPOI/141847": {
+      "source": "HPOI",
+      "id": "141847",
+      "first_seen": "2026-12-21",
+      "name": "4.5chan 星塔旅人 魔王酱（兔女郎）",
+      "maker": "FuRyu",
+      "series": "星塔旅人",
+      "price": "3300",
+      "currency": "JPY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-10",
+      "follows": 5,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-21"
+    },
+    "HPOI/141846": {
+      "source": "HPOI",
+      "id": "141846",
+      "first_seen": "2026-12-21",
+      "name": "4.5chan 星塔旅人 ﻿珀尔娜（兔女郎）",
+      "maker": "FuRyu",
+      "series": "星塔旅人",
+      "price": "3300",
+      "currency": "JPY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-21"
+    },
+    "HPOI/141845": {
+      "source": "HPOI",
+      "id": "141845",
+      "first_seen": "2026-12-21",
+      "name": "4.5chan 星塔旅人 维嘉尔（兔女郎）",
+      "maker": "FuRyu",
+      "series": "星塔旅人",
+      "price": "3300",
+      "currency": "JPY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-08",
+      "follows": 1,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-21"
+    },
+    "HPOI/141844": {
+      "source": "HPOI",
+      "id": "141844",
+      "first_seen": "2026-12-21",
+      "name": "4.5chan 星塔旅人 魔王酱",
+      "maker": "FuRyu",
+      "series": "星塔旅人",
+      "price": "3300",
+      "currency": "JPY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-07",
+      "follows": 2,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-21"
+    },
+    "HPOI/141843": {
+      "source": "HPOI",
+      "id": "141843",
+      "first_seen": "2026-12-21",
+      "name": "STRAVENTO 神乐钵 双城严一",
+      "maker": "CyberGoods",
+      "series": "神乐钵",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 1,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-21"
+    },
+    "HPOI/141842": {
+      "source": "HPOI",
+      "id": "141842",
+      "first_seen": "2026-12-21",
+      "name": "S.H.Figuarts 博人传 -双蓝漩涡- 新品",
+      "maker": "BANDAI SPIRITS",
+      "series": "博人传 -双蓝漩涡-",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "未知",
+      "follows": 7,
+      "wants": 1,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-21"
+    },
+    "Sofmap/102234332": {
+      "source": "Sofmap",
+      "id": "102234332",
+      "first_seen": "2026-12-21",
+      "name": "SNOOPY Antique Diorama Collection（スヌーピー アンティークジオラマコレクション）2【単品】",
+      "maker": "リーメント",
+      "series": "",
+      "price": "1760",
+      "currency": "JPY",
+      "status": "预订已满",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Sofmap/102220472": {
+      "source": "Sofmap",
+      "id": "102220472",
+      "first_seen": "2026-12-21",
+      "name": "サンリオキャラクターズ ポチャッコのふんわりレシピ【単品】",
+      "maker": "リーメント",
+      "series": "",
+      "price": "1595",
+      "currency": "JPY",
+      "status": "预订已满",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "HobbyGenki/108703": {
+      "source": "HobbyGenki",
+      "id": "108703",
+      "first_seen": "2026-12-21",
+      "name": "The Tyrant Swimsuit Ver. Stella Sora 1/7 Scale Figure [Design COCO]",
+      "maker": "Scale Figures / Statues",
+      "series": "",
+      "price": "21815",
+      "currency": "JPY",
+      "status": "预订中",
+      "stock_note": "店价 -12%",
+      "preorder_end": "",
+      "release": "2028-01",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "HobbyGenki/108692": {
+      "source": "HobbyGenki",
+      "id": "108692",
+      "first_seen": "2026-12-21",
+      "name": "SV-001/I Metal Slug 1/12 Big Size Soft Vinyl Figure",
+      "maker": "Scale Figures / Statues",
+      "series": "",
+      "price": "24200",
+      "currency": "JPY",
+      "status": "预订中",
+      "stock_note": "店价 -12%",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/276058": {
+      "source": "NinNinGame",
+      "id": "276058",
+      "first_seen": "2026-12-21",
+      "name": "Stella Sora: Tyrant 1/7 - Swimsuit Ver. [Design Coco]",
+      "maker": "Design COCO",
+      "series": "Stella Sora",
+      "price": "140",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2028-01",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
     }
   },
   "products": {
+    "Sofmap/102234332": {
+      "k": "Sofmap/102234332",
+      "keys": [
+        "Sofmap/102234332"
+      ],
+      "day": "2026-12-21",
+      "name": "SNOOPY Antique Diorama Collection（スヌーピー アンティークジオラマコレクション）2【単品】",
+      "cny": 73,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 45
+    },
+    "Sofmap/102220472": {
+      "k": "Sofmap/102220472",
+      "keys": [
+        "Sofmap/102220472"
+      ],
+      "day": "2026-12-21",
+      "name": "サンリオキャラクターズ ポチャッコのふんわりレシピ【単品】",
+      "cny": 66,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 45
+    },
+    "HobbyGenki/108703": {
+      "k": "HobbyGenki/108703",
+      "keys": [
+        "HobbyGenki/108703",
+        "NinNinGame/276058"
+      ],
+      "day": "2026-12-21",
+      "name": "The Tyrant Swimsuit Ver. Stella Sora 1/7 Scale Figure [Design COCO]",
+      "cny": 899,
+      "pe": "",
+      "rel": "2028-01",
+      "cov": 2,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 43
+    },
+    "HobbyGenki/108692": {
+      "k": "HobbyGenki/108692",
+      "keys": [
+        "HobbyGenki/108692"
+      ],
+      "day": "2026-12-21",
+      "name": "SV-001/I Metal Slug 1/12 Big Size Soft Vinyl Figure",
+      "cny": 997,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/141847": {
+      "k": "HPOI/141847",
+      "keys": [
+        "HPOI/141847"
+      ],
+      "day": "2026-12-21",
+      "name": "4.5chan 星塔旅人 魔王酱（兔女郎）",
+      "cny": 136,
+      "pe": "",
+      "rel": "2027-10",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 5,
+      "buzz": 5
+    },
+    "HPOI/141846": {
+      "k": "HPOI/141846",
+      "keys": [
+        "HPOI/141846"
+      ],
+      "day": "2026-12-21",
+      "name": "4.5chan 星塔旅人 ﻿珀尔娜（兔女郎）",
+      "cny": 136,
+      "pe": "",
+      "rel": "2027-09",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/141845": {
+      "k": "HPOI/141845",
+      "keys": [
+        "HPOI/141845"
+      ],
+      "day": "2026-12-21",
+      "name": "4.5chan 星塔旅人 维嘉尔（兔女郎）",
+      "cny": 136,
+      "pe": "",
+      "rel": "2027-08",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 1,
+      "buzz": 1
+    },
+    "HPOI/141844": {
+      "k": "HPOI/141844",
+      "keys": [
+        "HPOI/141844"
+      ],
+      "day": "2026-12-21",
+      "name": "4.5chan 星塔旅人 魔王酱",
+      "cny": 136,
+      "pe": "",
+      "rel": "2027-07",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 2,
+      "buzz": 2
+    },
+    "HPOI/141843": {
+      "k": "HPOI/141843",
+      "keys": [
+        "HPOI/141843"
+      ],
+      "day": "2026-12-21",
+      "name": "STRAVENTO 神乐钵 双城严一",
+      "cny": null,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 1,
+      "buzz": 1
+    },
+    "HPOI/141842": {
+      "k": "HPOI/141842",
+      "keys": [
+        "HPOI/141842"
+      ],
+      "day": "2026-12-21",
+      "name": "S.H.Figuarts 博人传 -双蓝漩涡- 新品",
+      "cny": null,
+      "pe": "",
+      "rel": "",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 9,
+      "buzz": 9
+    },
     "Sofmap/102220524": {
       "k": "Sofmap/102220524",
       "keys": [
@@ -62530,7 +62900,7 @@
       "name": "森倉円イラスト『サンタ・ガール』",
       "cny": 989,
       "pe": "",
-      "rel": "",
+      "rel": "2026-12",
       "cov": 1,
       "sold": 1,
       "low": 0,
@@ -63340,8 +63710,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 0,
-      "buzz": 0
+      "heat": 5,
+      "buzz": 5
     },
     "HPOI/141825": {
       "k": "HPOI/141825",
@@ -63382,14 +63752,14 @@
       ],
       "day": "2026-12-19",
       "name": "水无濑海",
-      "cny": 1095,
+      "cny": 1093,
       "pe": "",
       "rel": "2028-04",
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 121,
-      "buzz": 121
+      "heat": 563,
+      "buzz": 563
     },
     "HPOI/141820": {
       "k": "HPOI/141820",
@@ -63404,8 +63774,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 11,
-      "buzz": 11
+      "heat": 30,
+      "buzz": 30
     },
     "HPOI/141819": {
       "k": "HPOI/141819",
@@ -63420,8 +63790,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 1
+      "heat": 2,
+      "buzz": 2
     },
     "HPOI/141818": {
       "k": "HPOI/141818",
@@ -63468,8 +63838,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 1
+      "heat": 3,
+      "buzz": 3
     },
     "HPOI/141815": {
       "k": "HPOI/141815",
@@ -63484,8 +63854,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 4,
-      "buzz": 4
+      "heat": 6,
+      "buzz": 6
     },
     "HPOI/141814": {
       "k": "HPOI/141814",
@@ -63500,8 +63870,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 3,
-      "buzz": 3
+      "heat": 5,
+      "buzz": 5
     },
     "HPOI/141813": {
       "k": "HPOI/141813",
@@ -63516,8 +63886,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 1
+      "heat": 3,
+      "buzz": 3
     },
     "HPOI/141812": {
       "k": "HPOI/141812",
@@ -63532,8 +63902,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 4,
-      "buzz": 4
+      "heat": 7,
+      "buzz": 7
     },
     "HPOI/141811": {
       "k": "HPOI/141811",
@@ -63548,8 +63918,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 8,
-      "buzz": 8
+      "heat": 16,
+      "buzz": 16
     },
     "HPOI/141810": {
       "k": "HPOI/141810",
@@ -63564,8 +63934,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 11,
-      "buzz": 11
+      "heat": 20,
+      "buzz": 20
     },
     "HPOI/141809": {
       "k": "HPOI/141809",
@@ -63580,8 +63950,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 2,
-      "buzz": 2
+      "heat": 12,
+      "buzz": 12
     },
     "HPOI/141808": {
       "k": "HPOI/141808",
@@ -63596,8 +63966,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 11,
-      "buzz": 11
+      "heat": 20,
+      "buzz": 20
     },
     "HPOI/141807": {
       "k": "HPOI/141807",
@@ -63612,8 +63982,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 13,
-      "buzz": 13
+      "heat": 21,
+      "buzz": 21
     },
     "HPOI/141806": {
       "k": "HPOI/141806",
@@ -63628,8 +63998,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 3,
-      "buzz": 3
+      "heat": 8,
+      "buzz": 8
     },
     "HPOI/141805": {
       "k": "HPOI/141805",
@@ -63644,8 +64014,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 12,
-      "buzz": 12
+      "heat": 27,
+      "buzz": 27
     },
     "HPOI/141793": {
       "k": "HPOI/141793",
@@ -63660,8 +64030,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 29,
-      "buzz": 29
+      "heat": 79,
+      "buzz": 79
     },
     "HPOI/141792": {
       "k": "HPOI/141792",
@@ -63676,8 +64046,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 33,
-      "buzz": 33
+      "heat": 86,
+      "buzz": 86
     },
     "HPOI/141790": {
       "k": "HPOI/141790",
@@ -63692,8 +64062,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 360,
-      "buzz": 360
+      "heat": 453,
+      "buzz": 453
     },
     "HPOI/141789": {
       "k": "HPOI/141789",
@@ -63724,8 +64094,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 14,
-      "buzz": 14
+      "heat": 24,
+      "buzz": 24
     },
     "HPOI/141787": {
       "k": "HPOI/141787",
@@ -63766,14 +64136,14 @@
       ],
       "day": "2026-12-19",
       "name": "赛马娘 迷你角色系列04",
-      "cny": 317,
+      "cny": 316,
       "pe": "",
       "rel": "2027-07",
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 3,
-      "buzz": 3
+      "heat": 5,
+      "buzz": 5
     },
     "HPOI/141782": {
       "k": "HPOI/141782",
@@ -63788,8 +64158,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 69,
-      "buzz": 69
+      "heat": 131,
+      "buzz": 131
     },
     "HPOI/141781": {
       "k": "HPOI/141781",
@@ -63804,8 +64174,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 48,
-      "buzz": 48
+      "heat": 91,
+      "buzz": 91
     },
     "HPOI/141780": {
       "k": "HPOI/141780",
@@ -63820,8 +64190,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 80,
-      "buzz": 80
+      "heat": 138,
+      "buzz": 138
     },
     "HPOI/141779": {
       "k": "HPOI/141779",
@@ -63836,8 +64206,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 60,
-      "buzz": 60
+      "heat": 120,
+      "buzz": 120
     },
     "HPOI/141777": {
       "k": "HPOI/141777",
@@ -63852,8 +64222,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 36,
-      "buzz": 36
+      "heat": 62,
+      "buzz": 62
     },
     "HPOI/141776": {
       "k": "HPOI/141776",
@@ -63884,8 +64254,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 1
+      "heat": 2,
+      "buzz": 2
     },
     "HPOI/141773": {
       "k": "HPOI/141773",
@@ -63900,8 +64270,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 83,
-      "buzz": 83
+      "heat": 153,
+      "buzz": 153
     },
     "HPOI/141770": {
       "k": "HPOI/141770",
@@ -63916,8 +64286,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 3,
-      "buzz": 3
+      "heat": 6,
+      "buzz": 6
     },
     "HPOI/141767": {
       "k": "HPOI/141767",
@@ -63932,8 +64302,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 4,
-      "buzz": 4
+      "heat": 6,
+      "buzz": 6
     },
     "HPOI/141766": {
       "k": "HPOI/141766",
@@ -63964,8 +64334,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 3,
-      "buzz": 3
+      "heat": 5,
+      "buzz": 5
     },
     "HPOI/141764": {
       "k": "HPOI/141764",
@@ -63996,8 +64366,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 1
+      "heat": 3,
+      "buzz": 3
     },
     "HPOI/141762": {
       "k": "HPOI/141762",
@@ -64028,8 +64398,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 1
+      "heat": 6,
+      "buzz": 6
     },
     "HPOI/141760": {
       "k": "HPOI/141760",
@@ -64044,8 +64414,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 22,
-      "buzz": 22
+      "heat": 30,
+      "buzz": 30
     },
     "HPOI/141759": {
       "k": "HPOI/141759",
@@ -64060,8 +64430,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 2,
-      "buzz": 2
+      "heat": 4,
+      "buzz": 4
     },
     "HPOI/141758": {
       "k": "HPOI/141758",
@@ -64076,8 +64446,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 55,
-      "buzz": 55
+      "heat": 89,
+      "buzz": 89
     },
     "HPOI/141757": {
       "k": "HPOI/141757",
@@ -64092,8 +64462,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 0,
-      "buzz": 0
+      "heat": 2,
+      "buzz": 2
     },
     "HPOI/141755": {
       "k": "HPOI/141755",
@@ -64109,8 +64479,8 @@
       "cov": 2,
       "sold": 0,
       "low": 0,
-      "heat": 2,
-      "buzz": 20
+      "heat": 4,
+      "buzz": 22
     },
     "HPOI/141754": {
       "k": "HPOI/141754",
@@ -64125,8 +64495,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 104,
-      "buzz": 104
+      "heat": 123,
+      "buzz": 123
     },
     "HPOI/141753": {
       "k": "HPOI/141753",
@@ -64143,8 +64513,8 @@
       "cov": 3,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 37
+      "heat": 2,
+      "buzz": 38
     },
     "HPOI/141751": {
       "k": "HPOI/141751",
@@ -64162,8 +64532,8 @@
       "cov": 4,
       "sold": 1,
       "low": 0,
-      "heat": 70,
-      "buzz": 169
+      "heat": 91,
+      "buzz": 190
     },
     "HLJ/PRS12645": {
       "k": "HLJ/PRS12645",
@@ -65108,14 +65478,14 @@
       ],
       "day": "2026-12-18",
       "name": "女神异闻录４ Revival 小熊",
-      "cny": 821,
+      "cny": 820,
       "pe": "",
       "rel": "2027-09",
       "cov": 3,
       "sold": 1,
       "low": 1,
-      "heat": 2,
-      "buzz": 108
+      "heat": 5,
+      "buzz": 111
     },
     "HPOI/141727": {
       "k": "HPOI/141727",
@@ -67826,8 +68196,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 15,
-      "buzz": 15
+      "heat": 17,
+      "buzz": 17
     },
     "HPOI/141574": {
       "k": "HPOI/141574",
@@ -67842,8 +68212,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 11,
-      "buzz": 11
+      "heat": 13,
+      "buzz": 13
     },
     "HPOI/141573": {
       "k": "HPOI/141573",
@@ -67890,8 +68260,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 11,
-      "buzz": 11
+      "heat": 14,
+      "buzz": 14
     },
     "HPOI/141570": {
       "k": "HPOI/141570",
@@ -67906,8 +68276,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 9,
-      "buzz": 9
+      "heat": 11,
+      "buzz": 11
     },
     "HPOI/141569": {
       "k": "HPOI/141569",
@@ -67922,8 +68292,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 3,
-      "buzz": 3
+      "heat": 5,
+      "buzz": 5
     },
     "HPOI/141566": {
       "k": "HPOI/141566",
@@ -67960,8 +68330,8 @@
       "cov": 7,
       "sold": 2,
       "low": 1,
-      "heat": 17,
-      "buzz": 240
+      "heat": 22,
+      "buzz": 245
     },
     "HPOI/141557": {
       "k": "HPOI/141557",
@@ -67982,8 +68352,8 @@
       "cov": 7,
       "sold": 2,
       "low": 1,
-      "heat": 51,
-      "buzz": 274
+      "heat": 71,
+      "buzz": 294
     },
     "HPOI/141556": {
       "k": "HPOI/141556",
@@ -68005,8 +68375,8 @@
       "cov": 8,
       "sold": 2,
       "low": 1,
-      "heat": 397,
-      "buzz": 638
+      "heat": 483,
+      "buzz": 724
     },
     "HPOI/141555": {
       "k": "HPOI/141555",
@@ -68021,8 +68391,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 61,
-      "buzz": 61
+      "heat": 66,
+      "buzz": 66
     },
     "HPOI/141554": {
       "k": "HPOI/141554",
@@ -68037,8 +68407,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 181,
-      "buzz": 181
+      "heat": 219,
+      "buzz": 219
     },
     "HPOI/141552": {
       "k": "HPOI/141552",
@@ -68053,8 +68423,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 5,
-      "buzz": 5
+      "heat": 8,
+      "buzz": 8
     },
     "HPOI/141551": {
       "k": "HPOI/141551",
@@ -70732,8 +71102,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1018,
-      "buzz": 1018
+      "heat": 1027,
+      "buzz": 1027
     },
     "HPOI/141278": {
       "k": "HPOI/141278",
@@ -70862,8 +71232,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 156,
-      "buzz": 156
+      "heat": 157,
+      "buzz": 157
     },
     "HPOI/141245": {
       "k": "HPOI/141245",
@@ -72764,8 +73134,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 355,
-      "buzz": 355
+      "heat": 356,
+      "buzz": 356
     },
     "HPOI/141073": {
       "k": "HPOI/141073",
@@ -72780,8 +73150,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 314,
-      "buzz": 314
+      "heat": 315,
+      "buzz": 315
     },
     "HPOI/141072": {
       "k": "HPOI/141072",
@@ -87900,302 +88270,6 @@
       "heat": 4,
       "buzz": 4
     },
-    "Solaris/15541184331819": {
-      "k": "Solaris/15541184331819",
-      "keys": [
-        "Solaris/15541184331819"
-      ],
-      "day": "2026-11-21",
-      "name": "Original - Fuyukaze Reina - 1/8 - Miko Ver.",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15539491143723": {
-      "k": "Solaris/15539491143723",
-      "keys": [
-        "Solaris/15539491143723"
-      ],
-      "day": "2026-11-21",
-      "name": "Dragon Ball Z - Son Goku SSJ - Dragon Ball Chou Senshi Seal Wafer - 10th Rare, 10th Anniversary",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15539484950571": {
-      "k": "Solaris/15539484950571",
-      "keys": [
-        "Solaris/15539484950571"
-      ],
-      "day": "2026-11-21",
-      "name": "Bombergirl Rainbow - Pine - Desk Put - Konami Prize Collection",
-      "cny": 163,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15539481182251": {
-      "k": "Solaris/15539481182251",
-      "keys": [
-        "Solaris/15539481182251"
-      ],
-      "day": "2026-11-21",
-      "name": "Bombergirl Rainbow - Shiroe - Desk Put - Konami Prize Collection",
-      "cny": 206,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15539472171051": {
-      "k": "Solaris/15539472171051",
-      "keys": [
-        "Solaris/15539472171051"
-      ],
-      "day": "2026-11-21",
-      "name": "Kingdom - Kyou",
-      "cny": 298,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15539462078507": {
-      "k": "Solaris/15539462078507",
-      "keys": [
-        "Solaris/15539462078507"
-      ],
-      "day": "2026-11-21",
-      "name": "One Piece - Roronoa Zoro - Cross Posing",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15539457097771": {
-      "k": "Solaris/15539457097771",
-      "keys": [
-        "Solaris/15539457097771"
-      ],
-      "day": "2026-11-21",
-      "name": "One Piece - Monkey D. Luffy - Cross Posing - Ⅱ",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15539450183723": {
-      "k": "Solaris/15539450183723",
-      "keys": [
-        "Solaris/15539450183723"
-      ],
-      "day": "2026-11-21",
-      "name": "Tensei Shitara Slime Datta Ken - Rimuru Tempest - Espresto - Phantom Effect, Ver.2",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15539441106987": {
-      "k": "Solaris/15539441106987",
-      "keys": [
-        "Solaris/15539441106987"
-      ],
-      "day": "2026-11-21",
-      "name": "Gekijouban Chainsaw Man: Reze Hen - Reze - Glitter & Glamours - Cafe Nido Ver.",
-      "cny": 327,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15539431505963": {
-      "k": "Solaris/15539431505963",
-      "keys": [
-        "Solaris/15539431505963"
-      ],
-      "day": "2026-11-21",
-      "name": "Hololive - Juufuutei Raden - Relax Time",
-      "cny": 298,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15539425378347": {
-      "k": "Solaris/15539425378347",
-      "keys": [
-        "Solaris/15539425378347"
-      ],
-      "day": "2026-11-21",
-      "name": "Ranma 1/2 - Shampoo - Glitter & Glamours - IV",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Sofmap/102452479": {
-      "k": "Sofmap/102452479",
-      "keys": [
-        "Sofmap/102452479",
-        "HLJ/IRA82013",
-        "Solaris/15541130592299"
-      ],
-      "day": "2026-11-21",
-      "name": "魔都精兵のスレイブ2 山城恋 着替えVer.",
-      "cny": 861,
-      "pe": "",
-      "rel": "2027-11",
-      "cov": 3,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 36
-    },
-    "Sofmap/102451348": {
-      "k": "Sofmap/102451348",
-      "keys": [
-        "Sofmap/102451348",
-        "HLJ/ALT20819",
-        "Solaris/15558716391467"
-      ],
-      "day": "2026-11-21",
-      "name": "アズールレーン ポーラ＆ザラ",
-      "cny": 1722,
-      "pe": "",
-      "rel": "2027-11",
-      "cov": 3,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 36
-    },
-    "Sofmap/102449326": {
-      "k": "Sofmap/102449326",
-      "keys": [
-        "Sofmap/102449326",
-        "HLJ/FRUAMU-FNX1298",
-        "Solaris/15553508081707"
-      ],
-      "day": "2026-11-21",
-      "name": "涼宮ハルヒの憂鬱 涼宮ハルヒ",
-      "cny": 816,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 3,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 36
-    },
-    "Sofmap/102449298": {
-      "k": "Sofmap/102449298",
-      "keys": [
-        "Sofmap/102449298",
-        "HLJ/FRUAMU-FNX1217",
-        "Solaris/15553510539307"
-      ],
-      "day": "2026-11-21",
-      "name": "魔女の旅々 イレイナ ブルームver.",
-      "cny": 1042,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 3,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 36
-    },
-    "Sofmap/102220460": {
-      "k": "Sofmap/102220460",
-      "keys": [
-        "Sofmap/102220460"
-      ],
-      "day": "2026-11-21",
-      "name": "ジョジョの奇妙な冒険 StyleShop GOLDEN WIND（スタイルショップ ゴールデンウィンド）【単品】",
-      "cny": 52,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 45
-    },
-    "HPOI/139883": {
-      "k": "HPOI/139883",
-      "keys": [
-        "HPOI/139883"
-      ],
-      "day": "2026-11-21",
-      "name": "爱丽丝",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 307,
-      "buzz": 307
-    },
-    "HPOI/139876": {
-      "k": "HPOI/139876",
-      "keys": [
-        "HPOI/139876"
-      ],
-      "day": "2026-11-21",
-      "name": "影刺",
-      "cny": 348,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 4,
-      "buzz": 4
-    },
     "HPOI/139875": {
       "k": "HPOI/139875",
       "keys": [
@@ -88212,506 +88286,6 @@
       "low": 0,
       "heat": 2,
       "buzz": 20
-    },
-    "HPOI/139873": {
-      "k": "HPOI/139873",
-      "keys": [
-        "HPOI/139873"
-      ],
-      "day": "2026-11-21",
-      "name": "发烧中的浅子老师",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 925,
-      "buzz": 925
-    },
-    "HPOI/139871": {
-      "k": "HPOI/139871",
-      "keys": [
-        "HPOI/139871"
-      ],
-      "day": "2026-11-21",
-      "name": "粘土人#3215 英雄联盟 阿卡丽 K/DA FIRESTARTER",
-      "cny": 329,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 17,
-      "buzz": 17
-    },
-    "HPOI/139870": {
-      "k": "HPOI/139870",
-      "keys": [
-        "HPOI/139870"
-      ],
-      "day": "2026-11-21",
-      "name": "粘土人配件系列 魔法少女小圆 Magia Exedra 圣麻美 滑膛枪零件套组",
-      "cny": 83,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 13,
-      "buzz": 13
-    },
-    "HPOI/139868": {
-      "k": "HPOI/139868",
-      "keys": [
-        "HPOI/139868"
-      ],
-      "day": "2026-11-21",
-      "name": "CMS037 《绝对蝙蝠侠》 贝恩",
-      "cny": 2480,
-      "pe": "",
-      "rel": "2028-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 10,
-      "buzz": 10
-    },
-    "HPOI/139867": {
-      "k": "HPOI/139867",
-      "keys": [
-        "HPOI/139867"
-      ],
-      "day": "2026-11-21",
-      "name": "超级弹丸论破 2×2 超高校级的游戏玩家 七海千秋",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 107,
-      "buzz": 107
-    },
-    "HPOI/139866": {
-      "k": "HPOI/139866",
-      "keys": [
-        "HPOI/139866"
-      ],
-      "day": "2026-11-21",
-      "name": "超级弹丸论破 2×2 超高校级的幸运 狛枝凪斗",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 47,
-      "buzz": 47
-    },
-    "HPOI/139865": {
-      "k": "HPOI/139865",
-      "keys": [
-        "HPOI/139865"
-      ],
-      "day": "2026-11-21",
-      "name": "一番赏 圣斗士星矢 40周年 ANNIVERSARY 最终奖 射手座星矢 MASTERLISE",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 1,
-      "buzz": 1
-    },
-    "HPOI/139862": {
-      "k": "HPOI/139862",
-      "keys": [
-        "HPOI/139862"
-      ],
-      "day": "2026-11-21",
-      "name": "一番赏 圣斗士星矢 40周年 ANNIVERSARY B奖 双子座撒加 MASTERLISE",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 1,
-      "buzz": 1
-    },
-    "HPOI/139861": {
-      "k": "HPOI/139861",
-      "keys": [
-        "HPOI/139861"
-      ],
-      "day": "2026-11-21",
-      "name": "一番赏 圣斗士星矢 40周年 ANNIVERSARY A奖 射手座艾俄洛斯 MASTERLISE",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 1,
-      "buzz": 1
-    },
-    "HPOI/139859": {
-      "k": "HPOI/139859",
-      "keys": [
-        "HPOI/139859"
-      ],
-      "day": "2026-11-21",
-      "name": "苍白骑士 蝙蝠侠",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 3,
-      "buzz": 3
-    },
-    "HPOI/139858": {
-      "k": "HPOI/139858",
-      "keys": [
-        "HPOI/139858"
-      ],
-      "day": "2026-11-21",
-      "name": "正义 超人",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/139857": {
-      "k": "HPOI/139857",
-      "keys": [
-        "HPOI/139857"
-      ],
-      "day": "2026-11-21",
-      "name": "蝙蝠侠大战超人 蝙蝠侠",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 11,
-      "buzz": 11
-    },
-    "HPOI/139855": {
-      "k": "HPOI/139855",
-      "keys": [
-        "HPOI/139855"
-      ],
-      "day": "2026-11-21",
-      "name": "格斗少女 影姬",
-      "cny": 318,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 6,
-      "buzz": 6
-    },
-    "HPOI/139854": {
-      "k": "HPOI/139854",
-      "keys": [
-        "HPOI/139854"
-      ],
-      "day": "2026-11-21",
-      "name": "格斗少女 烈华",
-      "cny": 318,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 5,
-      "buzz": 5
-    },
-    "HPOI/139853": {
-      "k": "HPOI/139853",
-      "keys": [
-        "HPOI/139853"
-      ],
-      "day": "2026-11-21",
-      "name": "格斗少女 李清函",
-      "cny": 310,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 5,
-      "buzz": 5
-    },
-    "HPOI/139852": {
-      "k": "HPOI/139852",
-      "keys": [
-        "HPOI/139852"
-      ],
-      "day": "2026-11-21",
-      "name": "黑莲",
-      "cny": 328,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 29,
-      "buzz": 29
-    },
-    "HPOI/139848": {
-      "k": "HPOI/139848",
-      "keys": [
-        "HPOI/139848"
-      ],
-      "day": "2026-11-21",
-      "name": "粘土人#3214 英雄联盟 阿狸 K/DA FIRESTARTER",
-      "cny": 329,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 22,
-      "buzz": 22
-    },
-    "HPOI/139844": {
-      "k": "HPOI/139844",
-      "keys": [
-        "HPOI/139844"
-      ],
-      "day": "2026-11-21",
-      "name": "子弹皇后",
-      "cny": 298,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 24,
-      "buzz": 24
-    },
-    "HPOI/139842": {
-      "k": "HPOI/139842",
-      "keys": [
-        "HPOI/139842"
-      ],
-      "day": "2026-11-21",
-      "name": "天逸荷",
-      "cny": 3288,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 5,
-      "buzz": 5
-    },
-    "HPOI/139841": {
-      "k": "HPOI/139841",
-      "keys": [
-        "HPOI/139841"
-      ],
-      "day": "2026-11-21",
-      "name": "鬼刀 救赎",
-      "cny": 7880,
-      "pe": "",
-      "rel": "2023-09",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 3,
-      "buzz": 3
-    },
-    "HPOI/139839": {
-      "k": "HPOI/139839",
-      "keys": [
-        "HPOI/139839"
-      ],
-      "day": "2026-11-21",
-      "name": "POP UP PARADE SP 卡比的驭天飞行者 星之卡比 与 龙骑兵",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 14,
-      "buzz": 14
-    },
-    "HPOI/139838": {
-      "k": "HPOI/139838",
-      "keys": [
-        "HPOI/139838"
-      ],
-      "day": "2026-11-21",
-      "name": "魔法使之夜 苍崎青子",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 171,
-      "buzz": 171
-    },
-    "HPOI/139837": {
-      "k": "HPOI/139837",
-      "keys": [
-        "HPOI/139837"
-      ],
-      "day": "2026-11-21",
-      "name": "一番赏 雪未来 ～SNOW MIKU～3 Last奖 雪未来 〜2025〜 Last版",
-      "cny": null,
-      "pe": "",
-      "rel": "2025-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 5,
-      "buzz": 5
-    },
-    "HPOI/139836": {
-      "k": "HPOI/139836",
-      "keys": [
-        "HPOI/139836"
-      ],
-      "day": "2026-11-21",
-      "name": "鬼刀·蝶舞 《宝藏》",
-      "cny": 4880,
-      "pe": "",
-      "rel": "2024-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 6,
-      "buzz": 6
-    },
-    "HPOI/139835": {
-      "k": "HPOI/139835",
-      "keys": [
-        "HPOI/139835"
-      ],
-      "day": "2026-11-21",
-      "name": "泡面压 胜利女神：新的希望 拉毗:小红帽 挚爱之红",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 119,
-      "buzz": 119
-    },
-    "HPOI/139834": {
-      "k": "HPOI/139834",
-      "keys": [
-        "HPOI/139834"
-      ],
-      "day": "2026-11-21",
-      "name": "奇界·人鱼公主",
-      "cny": 3980,
-      "pe": "",
-      "rel": "2022-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 1,
-      "buzz": 1
-    },
-    "HPOI/139833": {
-      "k": "HPOI/139833",
-      "keys": [
-        "HPOI/139833"
-      ],
-      "day": "2026-11-21",
-      "name": "PalVerse 钢之炼金术师 FULLMETAL ALCHEMIST",
-      "cny": 299,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 8,
-      "buzz": 8
-    },
-    "HLJ/MGI77275": {
-      "k": "HLJ/MGI77275",
-      "keys": [
-        "HLJ/MGI77275",
-        "Solaris/15541139865643"
-      ],
-      "day": "2026-11-21",
-      "name": "Steins;Gate: Mayuri Shiina 15th Anniversary Illustration Ver. Regular Edition",
-      "cny": 906,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 2,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 18
-    },
-    "HLJ/MGI77274": {
-      "k": "HLJ/MGI77274",
-      "keys": [
-        "HLJ/MGI77274",
-        "Solaris/15541153103915"
-      ],
-      "day": "2026-11-21",
-      "name": "Steins;Gate: Mayuri Shiina 15th Anniversary Illustration Ver. Deluxe Edition",
-      "cny": 927,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 2,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 18
-    },
-    "HLJ/ENX28457": {
-      "k": "HLJ/ENX28457",
-      "keys": [
-        "HLJ/ENX28457",
-        "Solaris/15541196849195"
-      ],
-      "day": "2026-11-21",
-      "name": "Final Fantasy X: Adorable Arts Yuna",
-      "cny": 330,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 2,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 18
-    },
-    "HLJ/ENX28456": {
-      "k": "HLJ/ENX28456",
-      "keys": [
-        "HLJ/ENX28456",
-        "Solaris/15541205237803"
-      ],
-      "day": "2026-11-21",
-      "name": "Final Fantasy X: Adorable Arts Tidus",
-      "cny": 330,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 2,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 18
     },
     "GoodSmile/11554": {
       "k": "GoodSmile/11554",
