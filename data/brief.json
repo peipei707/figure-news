@@ -1,80 +1,80 @@
 {
-  "day": "2026-12-22",
-  "data_day": "2026-12-22",
-  "generated_at": "2026-12-22 09:08",
+  "day": "2026-12-23",
+  "data_day": "2026-12-23",
+  "generated_at": "2026-12-23 07:38",
   "mode": "rule",
   "model": "",
-  "headline": "12-22 手办雷达：68 件新品 · 64 件临期截订",
-  "overview": "2026-12-22 共收录新品 68 件（可预订 39 件），活跃厂商以 万代(20)、Good Smile Company(18) 为主。热门作品集中在 排球少年!!(11)、海贼王(5)。需重点关注：12 件新品已现满订/紧俏，64 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 50 条手办与展会动态。",
+  "headline": "12-23 手办雷达：74 件新品 · 64 件临期截订",
+  "overview": "2026-12-23 共收录新品 74 件（可预订 35 件），活跃厂商以 万代(16)、Max Factory(7) 为主。热门作品集中在 电锯人(5)、Kusuriya no Hitorigoto(3)。需重点关注：39 件新品已现满订/紧俏，64 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 65 条手办与展会动态。",
   "stats": {
-    "new_items": 68,
-    "preorder": 39,
-    "scarce": 12,
+    "new_items": 74,
+    "preorder": 35,
+    "scarce": 39,
     "closing_3d": 64,
     "closing_7d": 67,
-    "alerts_today": 84,
-    "news_48h": 50
+    "alerts_today": 92,
+    "news_48h": 65
   },
   "highlights": [
     {
-      "k": "HPOI/141904",
-      "day": "2026-12-22",
-      "title": "肉感少女 磁吸 千春 上半身/下半身",
-      "maker": "Insight",
-      "scale": "1/5",
-      "price": "10,780 日元（≈¥444）",
-      "badge": "关注 91",
-      "tone": "ok",
-      "meta": "Insight · 1/5 · 10,780 日元（≈¥444）",
-      "reason": "HPOI 关注 91 / 想买 20"
-    },
-    {
-      "k": "HPOI/141870",
-      "day": "2026-12-22",
-      "title": "Huggy Boom 崩坏3 爱莉希雅 真我·人之律者",
-      "maker": "良笑塑美",
-      "scale": "",
-      "price": "5,000 日元（≈¥206）",
-      "badge": "1站满订",
-      "tone": "due",
-      "meta": "良笑塑美 · 5,000 日元（≈¥206）",
-      "reason": "1 站满订 · 4 站同步 · HPOI 关注 5 / 想买 3 · 店价 -19%"
-    },
-    {
-      "k": "HLJ/AUA19038",
-      "day": "2026-12-22",
-      "title": "Rinta chan",
-      "maker": "AuraFrame",
-      "scale": "1/6",
-      "price": "12,000 日元（≈¥494）",
-      "badge": "1站满订",
-      "tone": "due",
-      "meta": "AuraFrame · 1/6 · 12,000 日元（≈¥494）",
-      "reason": "1 站满订 · 3 站同步"
-    },
-    {
-      "k": "HPOI/141868",
-      "day": "2026-12-22",
-      "title": "figma#718 雪未来 Sweet Snow",
-      "maker": "良笑",
+      "k": "GoodSmile/1143943",
+      "day": "2026-12-23",
+      "title": "ねんどろいど ベルベット",
+      "maker": "Good Smile Company",
       "scale": "无比例",
-      "price": "13,800 日元（≈¥569）",
-      "badge": "3站同步",
-      "tone": "ok",
-      "meta": "良笑 · 无比例 · 13,800 日元（≈¥569）",
-      "reason": "3 站同步 · HPOI 关注 23 / 想买 20 · 渠道折约 -14%"
-    },
-    {
-      "k": "HLJ/WHI63078",
-      "day": "2026-12-22",
-      "title": "FACELESS Starry Love Set of Two",
-      "maker": "WHIMSY WONDER",
-      "scale": "",
-      "price": "36,400 日元（≈¥1,500）",
+      "price": "7,900 日元（≈¥325）",
       "badge": "1站满订",
       "tone": "due",
-      "meta": "WHIMSY WONDER · 36,400 日元（≈¥1,500）",
-      "reason": "1 站满订 · 2 站同步"
+      "meta": "Good Smile Company · 无比例 · 7,900 日元（≈¥325）",
+      "reason": "1 站满订 · 6 站同步 · 店价 -14%"
+    },
+    {
+      "k": "GoodSmile/1144513",
+      "day": "2026-12-23",
+      "title": "G.S.Collection シロコ ブルアカみゅーじっく♪ 3D LIVE Ver.",
+      "maker": "Good Smile Company",
+      "scale": "1/7",
+      "price": "22,800 日元（≈¥939）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "Good Smile Company · 1/7 · 22,800 日元（≈¥939）",
+      "reason": "1 站满订 · 5 站同步 · 店价 -4%"
+    },
+    {
+      "k": "HPOI/141994",
+      "day": "2026-12-23",
+      "title": "喵琳 微醺巧克力",
+      "maker": "大漫匠AniMester",
+      "scale": "1/4",
+      "price": "价格未定",
+      "badge": "关注 92",
+      "tone": "ok",
+      "meta": "大漫匠AniMester · 1/4 · 价格未定",
+      "reason": "HPOI 关注 92 / 想买 21"
+    },
+    {
+      "k": "GoodSmile/1143949",
+      "day": "2026-12-23",
+      "title": "ねんどろいどもあ かすたむヘアスタイル",
+      "maker": "Good Smile Company",
+      "scale": "",
+      "price": "2,500 日元（≈¥103）",
+      "badge": "余量紧俏",
+      "tone": "soon",
+      "meta": "Good Smile Company · 2,500 日元（≈¥103）",
+      "reason": "余量紧俏 · 3 站同步 · 店价 -14%"
+    },
+    {
+      "k": "HPOI/141976",
+      "day": "2026-12-23",
+      "title": "PLAMAX minimum factory MF-106 Rider’s portrait 本田 ZOOK 柠檬黄／海洋绿／苏打蓝",
+      "maker": "Max Factory",
+      "scale": "1/20",
+      "price": "2,000 日元（≈¥82）",
+      "badge": "余量紧俏",
+      "tone": "soon",
+      "meta": "Max Factory · 1/20 · 2,000 日元（≈¥82）",
+      "reason": "余量紧俏 · 3 站同步"
     }
   ],
   "alerts": [
@@ -84,9 +84,9 @@
       "severity": "high",
       "name": "POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver.",
       "badge": "临期截订",
-      "title": "即将截订：明天截订（12-23）",
+      "title": "即将截订：今天截订（12-23）",
       "detail": "Good Smile Company · 7,500 日元 · 满订 1 站",
-      "text": "【临期截订】POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver. — 即将截订：明天截订（12-23）"
+      "text": "【临期截订】POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver. — 即将截订：今天截订（12-23）"
     },
     {
       "k": "GoodSmile/1138207",
@@ -94,42 +94,98 @@
       "severity": "high",
       "name": "モダニア-セカンド・アフェクション",
       "badge": "临期截订",
-      "title": "即将截订：明天截订（12-23）",
+      "title": "即将截订：今天截订（12-23）",
       "detail": "良笑塑美 · 26,800 日元",
-      "text": "【临期截订】モダニア-セカンド・アフェクション — 即将截订：明天截订（12-23）"
+      "text": "【临期截订】モダニア-セカンド・アフェクション — 即将截订：今天截订（12-23）"
     },
     {
-      "k": "HPOI/141586",
+      "k": "HPOI/141790",
       "type": "heat_surge",
-      "severity": "high",
-      "name": "女帝 薇格纳莉娅 奶牛装",
+      "severity": "med",
+      "name": "藤本幸乃",
       "badge": "人气飙升",
-      "title": "HPOI 人气飙升 (+188)",
-      "detail": "关注 341→433 · 想买 113→128 · 预订 21→43",
-      "text": "【人气飙升】女帝 薇格纳莉娅 奶牛装 — HPOI 人气飙升 (+188)"
+      "title": "HPOI 人气飙升 (+48)",
+      "detail": "关注 395→421 · 想买 55→63 · 预订 7→9",
+      "text": "【人气飙升】藤本幸乃 — HPOI 人气飙升 (+48)"
     },
     {
-      "k": "HPOI/141841",
+      "k": "HPOI/141650",
       "type": "heat_surge",
-      "severity": "high",
-      "name": "学生会也有洞！ 古都吹寿子",
+      "severity": "med",
+      "name": "肉感少女 邻家姐姐是暴露狂？ 环",
       "badge": "人气飙升",
-      "title": "HPOI 人气飙升 (+198)",
-      "detail": "关注 8→156 · 想买 1→23 · 预订 0→2",
-      "text": "【人气飙升】学生会也有洞！ 古都吹寿子 — HPOI 人气飙升 (+198)"
+      "title": "HPOI 人气飙升 (+134)",
+      "detail": "关注 100→182 · 想买 20→40 · 预订 2→6",
+      "text": "【人气飙升】肉感少女 邻家姐姐是暴露狂？ 环 — HPOI 人气飙升 (+134)"
     },
     {
-      "k": "HLJ/DSC12179",
+      "k": "GoodSmile/1143943",
       "type": "sold_out",
       "severity": "high",
-      "name": "Stella Sora: The Tyrant (Swimsuit)",
+      "name": "ねんどろいど ベルベット",
       "badge": "新满订",
-      "title": "满订站数增至 1 站",
-      "detail": "全网 4 站收录，较前次新增满订渠道",
-      "text": "【新满订】Stella Sora: The Tyrant (Swimsuit) — 满订站数增至 1 站"
+      "title": "新品即满订（1/6 站）",
+      "detail": "Good Smile Company · 7,900 日元",
+      "text": "【新满订】ねんどろいど ベルベット — 新品即满订（1/6 站）"
     }
   ],
   "news_picks": [
+    {
+      "id": "062783032e0f",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/062783032e0f.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2164/201/12.jpg",
+      "title": "「パンダの穴 DELIVERY ZOO2」テディベアの箱からグリズリー!?箱から動物が飛び出すフィギュア第2弾【ガチャ撮り下ろし】",
+      "orig_title": "「パンダの穴 DELIVERY ZOO2」テディベアの箱からグリズリー!?箱から動物が飛び出すフィギュア第2弾【ガチャ撮り下ろし】",
+      "url": "https://hobby.watch.impress.co.jp/docs/special/2164201.html",
+      "note": "展会"
+    },
+    {
+      "id": "5c9988a5d51b",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/5c9988a5d51b.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/971/main.jpg",
+      "title": "「TAMASHII NATIONS STORE TOKYO」にて「METAL BUILD マルチプルアサルトストライカー Completion Option Set」が追加展示中",
+      "orig_title": "「TAMASHII NATIONS STORE TOKYO」にて「METAL BUILD マルチプルアサルトストライカー Completion Option Set」が追加展示中",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166971.html",
+      "note": "展会"
+    },
+    {
+      "id": "bdf6a84a3d7f",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/bdf6a84a3d7f.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/584/sub1.jpg",
+      "title": "TVアニメ『のあ先輩はともだち。』など目を引く新作美少女プライズフィギュアが多数展示【#AMEXPO2026】",
+      "orig_title": "TVアニメ『のあ先輩はともだち。』など目を引く新作美少女プライズフィギュアが多数展示【#AMEXPO2026】",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166584.html",
+      "note": "展会"
+    },
+    {
+      "id": "6c738ce007b7",
+      "src": "Hobby Japan Web",
+      "cat": "media",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/6c738ce007b7.webp",
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/344_Img14496-1024x1024.jpg",
+      "title": "【ボークス】ドルフィードリームに『薬屋のひとりごと』より猫猫が登場！『ガルパン』水着の西住しほ、島田千代や『F.S.S.』ブーレイ T-232スプートニクのレジンキットも",
+      "orig_title": "【ボークス】ドルフィードリームに『薬屋のひとりごと』より猫猫が登場！『ガルパン』水着の西住しほ、島田千代や『F.S.S.』ブーレイ T-232スプートニクのレジンキットも",
+      "url": "https://hjweb.jp/article/2915725/",
+      "note": "原型"
+    },
     {
       "id": "525e9014ff6c",
       "src": "Figsoku 速报",
@@ -157,79 +213,33 @@
       "orig_title": "Hasbro Reveals Harry Potter HBO Series Figures and Magical Wands",
       "url": "https://www.toyark.com/2026/12/21/hasbro-reveals-harry-potter-hbo-series-figures-and-magical-wands-604036",
       "note": "原型"
-    },
-    {
-      "id": "941a3e78cc8a",
-      "src": "Hobby Watch",
-      "cat": "media",
-      "tags": [
-        "原型"
-      ],
-      "thumb": "thumbs/news/941a3e78cc8a.webp",
-      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/681/001.jpg",
-      "title": "「雪ミク」×「AMP＋」大型企画より第7弾「雪ミク 2018ver.」と第8弾「雪ミク 2019ver.」の彩色原型公開！オサム氏とおにねこ氏が描いた雪ミクを立体化",
-      "orig_title": "「雪ミク」×「AMP＋」大型企画より第7弾「雪ミク 2018ver.」と第8弾「雪ミク 2019ver.」の彩色原型公開！オサム氏とおにねこ氏が描いた雪ミクを立体化",
-      "url": "https://hobby.watch.impress.co.jp/docs/news/2166681.html",
-      "note": "原型"
-    },
-    {
-      "id": "1467e1ff9a0c",
-      "src": "Figsoku 速报",
-      "cat": "media",
-      "tags": [
-        "原型"
-      ],
-      "thumb": "thumbs/news/1467e1ff9a0c.webp",
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261221_1797846382288-200x150.jpg",
-      "title": "【初音ミク】AMP+シリーズ「雪ミク 2019ver.」プライズフィギュア【彩色原型公開】",
-      "orig_title": "【初音ミク】AMP+シリーズ「雪ミク 2019ver.」プライズフィギュア【彩色原型公開】",
-      "url": "https://figsoku.net/blog-entry-544334.html",
-      "note": "原型"
-    },
-    {
-      "id": "60955a781ae6",
-      "src": "Hobby Japan Web",
-      "cat": "media",
-      "tags": [
-        "原型",
-        "测评"
-      ],
-      "thumb": "thumbs/news/60955a781ae6.webp",
-      "img": "https://hjweb.jp/wp-content/uploads/2026/12/346_10_sofvi_anraku_ansaku_godzilla_2016_1-732x1024.jpg",
-      "title": "「ゴジラ (2016) 熱線放射 Ver.」、東映レトロソフビコレクション「仮面ライダー1号」などのメディコム・トイの店頭やオンライン販売の新製品を紹介！",
-      "orig_title": "「ゴジラ (2016) 熱線放射 Ver.」、東映レトロソフビコレクション「仮面ライダー1号」などのメディコム・トイの店頭やオンライン販売の新製品を紹介！",
-      "url": "https://hjweb.jp/article/2920319/",
-      "note": "原型 · 测评"
-    },
-    {
-      "id": "7d5bb63bce0f",
-      "src": "Figsoku 速报",
-      "cat": "media",
-      "tags": [
-        "展会",
-        "可动"
-      ],
-      "thumb": "thumbs/news/7d5bb63bce0f.webp",
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261220_1797757060358-200x150.jpg",
-      "title": "【ザ・ウルトラマン】FFAF「メロス ブルーVer.」可動フィギュアフィギュア【ワンフェス限定販売決定】",
-      "orig_title": "【ザ・ウルトラマン】FFAF「メロス ブルーVer.」可動フィギュアフィギュア【ワンフェス限定販売決定】",
-      "url": "https://figsoku.net/blog-entry-544168.html",
-      "note": "展会 · 可动"
     }
   ],
   "week": {
-    "range": "12-16 ~ 12-22",
-    "headline": "本周手办雷达（12-16 ~ 12-22）：293 件新品 · 67 件 7 日截订",
-    "overview": "近 7 天（12-16 ~ 12-22）共收录 293 件新品，活跃厂商：万代(47)、Good Smile Company(38)、FuRyu(17)；热门作品：漫威(18)、排球少年!!(11)、Original Character(11)。未来 7 天有 67 件商品截订，近 7 天同步捕获 117 条行业与展会动态。",
+    "range": "12-17 ~ 12-23",
+    "headline": "本周手办雷达（12-17 ~ 12-23）：351 件新品 · 67 件 7 日截订",
+    "overview": "近 7 天（12-17 ~ 12-23）共收录 351 件新品，活跃厂商：万代(63)、Good Smile Company(41)、FuRyu(20)；热门作品：漫威(14)、电锯人(13)、排球少年!!(11)。未来 7 天有 67 件商品截订，近 7 天同步捕获 140 条行业与展会动态。",
     "stats": {
-      "new_items": 293,
-      "preorder": 160,
-      "scarce": 141,
+      "new_items": 351,
+      "preorder": 182,
+      "scarce": 176,
       "closing_7d": 67,
-      "alerts_7d": 163,
-      "news_7d": 117
+      "alerts_7d": 189,
+      "news_7d": 140
     },
     "highlights": [
+      {
+        "k": "HPOI/141790",
+        "day": "2026-12-19",
+        "title": "藤本幸乃",
+        "maker": "B.R.Honey",
+        "scale": "1/6",
+        "price": "价格未定",
+        "badge": "关注 421",
+        "tone": "ok",
+        "meta": "B.R.Honey · 1/6 · 价格未定",
+        "reason": "HPOI 关注 421 / 想买 63"
+      },
       {
         "k": "HPOI/141821",
         "day": "2026-12-19",
@@ -253,18 +263,6 @@
         "tone": "ok",
         "meta": "Hobby Rangers · 价格未定",
         "reason": "HPOI 关注 394 / 想买 66"
-      },
-      {
-        "k": "HPOI/141790",
-        "day": "2026-12-19",
-        "title": "藤本幸乃",
-        "maker": "B.R.Honey",
-        "scale": "1/6",
-        "price": "价格未定",
-        "badge": "关注 395",
-        "tone": "ok",
-        "meta": "B.R.Honey · 1/6 · 价格未定",
-        "reason": "HPOI 关注 395 / 想买 55"
       },
       {
         "k": "HPOI/141707",
@@ -298,9 +296,9 @@
         "severity": "high",
         "name": "POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver.",
         "badge": "临期截订",
-        "title": "即将截订：明天截订（12-23）",
+        "title": "即将截订：今天截订（12-23）",
         "detail": "Good Smile Company · 7,500 日元 · 满订 1 站",
-        "text": "【临期截订】POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver. — 即将截订：明天截订（12-23）"
+        "text": "【临期截订】POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver. — 即将截订：今天截订（12-23）"
       },
       {
         "k": "GoodSmile/1138207",
@@ -308,42 +306,98 @@
         "severity": "high",
         "name": "モダニア-セカンド・アフェクション",
         "badge": "临期截订",
-        "title": "即将截订：明天截订（12-23）",
+        "title": "即将截订：今天截订（12-23）",
         "detail": "良笑塑美 · 26,800 日元",
-        "text": "【临期截订】モダニア-セカンド・アフェクション — 即将截订：明天截订（12-23）"
+        "text": "【临期截订】モダニア-セカンド・アフェクション — 即将截订：今天截订（12-23）"
       },
       {
-        "k": "HPOI/141586",
+        "k": "HPOI/141790",
         "type": "heat_surge",
-        "severity": "high",
-        "name": "女帝 薇格纳莉娅 奶牛装",
+        "severity": "med",
+        "name": "藤本幸乃",
         "badge": "人气飙升",
-        "title": "HPOI 人气飙升 (+188)",
-        "detail": "关注 341→433 · 想买 113→128 · 预订 21→43",
-        "text": "【人气飙升】女帝 薇格纳莉娅 奶牛装 — HPOI 人气飙升 (+188)"
+        "title": "HPOI 人气飙升 (+48)",
+        "detail": "关注 395→421 · 想买 55→63 · 预订 7→9",
+        "text": "【人气飙升】藤本幸乃 — HPOI 人气飙升 (+48)"
       },
       {
-        "k": "HPOI/141841",
+        "k": "HPOI/141650",
         "type": "heat_surge",
-        "severity": "high",
-        "name": "学生会也有洞！ 古都吹寿子",
+        "severity": "med",
+        "name": "肉感少女 邻家姐姐是暴露狂？ 环",
         "badge": "人气飙升",
-        "title": "HPOI 人气飙升 (+198)",
-        "detail": "关注 8→156 · 想买 1→23 · 预订 0→2",
-        "text": "【人气飙升】学生会也有洞！ 古都吹寿子 — HPOI 人气飙升 (+198)"
+        "title": "HPOI 人气飙升 (+134)",
+        "detail": "关注 100→182 · 想买 20→40 · 预订 2→6",
+        "text": "【人气飙升】肉感少女 邻家姐姐是暴露狂？ 环 — HPOI 人气飙升 (+134)"
       },
       {
-        "k": "HLJ/DSC12179",
+        "k": "GoodSmile/1143943",
         "type": "sold_out",
         "severity": "high",
-        "name": "Stella Sora: The Tyrant (Swimsuit)",
+        "name": "ねんどろいど ベルベット",
         "badge": "新满订",
-        "title": "满订站数增至 1 站",
-        "detail": "全网 4 站收录，较前次新增满订渠道",
-        "text": "【新满订】Stella Sora: The Tyrant (Swimsuit) — 满订站数增至 1 站"
+        "title": "新品即满订（1/6 站）",
+        "detail": "Good Smile Company · 7,900 日元",
+        "text": "【新满订】ねんどろいど ベルベット — 新品即满订（1/6 站）"
       }
     ],
     "news_picks": [
+      {
+        "id": "062783032e0f",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/062783032e0f.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2164/201/12.jpg",
+        "title": "「パンダの穴 DELIVERY ZOO2」テディベアの箱からグリズリー!?箱から動物が飛び出すフィギュア第2弾【ガチャ撮り下ろし】",
+        "orig_title": "「パンダの穴 DELIVERY ZOO2」テディベアの箱からグリズリー!?箱から動物が飛び出すフィギュア第2弾【ガチャ撮り下ろし】",
+        "url": "https://hobby.watch.impress.co.jp/docs/special/2164201.html",
+        "note": "展会"
+      },
+      {
+        "id": "5c9988a5d51b",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/5c9988a5d51b.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/971/main.jpg",
+        "title": "「TAMASHII NATIONS STORE TOKYO」にて「METAL BUILD マルチプルアサルトストライカー Completion Option Set」が追加展示中",
+        "orig_title": "「TAMASHII NATIONS STORE TOKYO」にて「METAL BUILD マルチプルアサルトストライカー Completion Option Set」が追加展示中",
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2166971.html",
+        "note": "展会"
+      },
+      {
+        "id": "bdf6a84a3d7f",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/bdf6a84a3d7f.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/584/sub1.jpg",
+        "title": "TVアニメ『のあ先輩はともだち。』など目を引く新作美少女プライズフィギュアが多数展示【#AMEXPO2026】",
+        "orig_title": "TVアニメ『のあ先輩はともだち。』など目を引く新作美少女プライズフィギュアが多数展示【#AMEXPO2026】",
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2166584.html",
+        "note": "展会"
+      },
+      {
+        "id": "6c738ce007b7",
+        "src": "Hobby Japan Web",
+        "cat": "media",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/6c738ce007b7.webp",
+        "img": "https://hjweb.jp/wp-content/uploads/2026/12/344_Img14496-1024x1024.jpg",
+        "title": "【ボークス】ドルフィードリームに『薬屋のひとりごと』より猫猫が登場！『ガルパン』水着の西住しほ、島田千代や『F.S.S.』ブーレイ T-232スプートニクのレジンキットも",
+        "orig_title": "【ボークス】ドルフィードリームに『薬屋のひとりごと』より猫猫が登場！『ガルパン』水着の西住しほ、島田千代や『F.S.S.』ブーレイ T-232スプートニクのレジンキットも",
+        "url": "https://hjweb.jp/article/2915725/",
+        "note": "原型"
+      },
       {
         "id": "525e9014ff6c",
         "src": "Figsoku 速报",
@@ -371,64 +425,6 @@
         "orig_title": "Hasbro Reveals Harry Potter HBO Series Figures and Magical Wands",
         "url": "https://www.toyark.com/2026/12/21/hasbro-reveals-harry-potter-hbo-series-figures-and-magical-wands-604036",
         "note": "原型"
-      },
-      {
-        "id": "941a3e78cc8a",
-        "src": "Hobby Watch",
-        "cat": "media",
-        "tags": [
-          "原型"
-        ],
-        "thumb": "thumbs/news/941a3e78cc8a.webp",
-        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/681/001.jpg",
-        "title": "「雪ミク」×「AMP＋」大型企画より第7弾「雪ミク 2018ver.」と第8弾「雪ミク 2019ver.」の彩色原型公開！オサム氏とおにねこ氏が描いた雪ミクを立体化",
-        "orig_title": "「雪ミク」×「AMP＋」大型企画より第7弾「雪ミク 2018ver.」と第8弾「雪ミク 2019ver.」の彩色原型公開！オサム氏とおにねこ氏が描いた雪ミクを立体化",
-        "url": "https://hobby.watch.impress.co.jp/docs/news/2166681.html",
-        "note": "原型"
-      },
-      {
-        "id": "1467e1ff9a0c",
-        "src": "Figsoku 速报",
-        "cat": "media",
-        "tags": [
-          "原型"
-        ],
-        "thumb": "thumbs/news/1467e1ff9a0c.webp",
-        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261221_1797846382288-200x150.jpg",
-        "title": "【初音ミク】AMP+シリーズ「雪ミク 2019ver.」プライズフィギュア【彩色原型公開】",
-        "orig_title": "【初音ミク】AMP+シリーズ「雪ミク 2019ver.」プライズフィギュア【彩色原型公開】",
-        "url": "https://figsoku.net/blog-entry-544334.html",
-        "note": "原型"
-      },
-      {
-        "id": "60955a781ae6",
-        "src": "Hobby Japan Web",
-        "cat": "media",
-        "tags": [
-          "原型",
-          "测评"
-        ],
-        "thumb": "thumbs/news/60955a781ae6.webp",
-        "img": "https://hjweb.jp/wp-content/uploads/2026/12/346_10_sofvi_anraku_ansaku_godzilla_2016_1-732x1024.jpg",
-        "title": "「ゴジラ (2016) 熱線放射 Ver.」、東映レトロソフビコレクション「仮面ライダー1号」などのメディコム・トイの店頭やオンライン販売の新製品を紹介！",
-        "orig_title": "「ゴジラ (2016) 熱線放射 Ver.」、東映レトロソフビコレクション「仮面ライダー1号」などのメディコム・トイの店頭やオンライン販売の新製品を紹介！",
-        "url": "https://hjweb.jp/article/2920319/",
-        "note": "原型 · 测评"
-      },
-      {
-        "id": "7d5bb63bce0f",
-        "src": "Figsoku 速报",
-        "cat": "media",
-        "tags": [
-          "展会",
-          "可动"
-        ],
-        "thumb": "thumbs/news/7d5bb63bce0f.webp",
-        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261220_1797757060358-200x150.jpg",
-        "title": "【ザ・ウルトラマン】FFAF「メロス ブルーVer.」可動フィギュアフィギュア【ワンフェス限定販売決定】",
-        "orig_title": "【ザ・ウルトラマン】FFAF「メロス ブルーVer.」可動フィギュアフィギュア【ワンフェス限定販売決定】",
-        "url": "https://figsoku.net/blog-entry-544168.html",
-        "note": "展会 · 可动"
       }
     ]
   },
