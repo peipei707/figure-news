@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 05:58",
+  "updated": "2026-12-22 09:08",
   "cats": {
     "event": "展会公告",
     "official": "厂商官博",
@@ -46,7 +46,7 @@
       "name": "MaxFactory / figma",
       "cat": "official",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "note": ""
     },
     "NativeBlog": {
@@ -72,6 +72,514 @@
     }
   },
   "items": [
+    {
+      "id": "bfd3eb96c204",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "ガンプラ「RE/100」の「デナン・ゾン」「デナン・ゲー」が再販！12月22日11時予約開始「ガンダムF91」に登場したクロスボーン・バンガードの主力量産機",
+      "summary": "BANDAI SPIRITSは、プラモデル「RE/100 1/100 デナン・ゾン」（3次 再販分）、「RE/100 1/100 デナン・ゲー」（再販分）の予約受付を12月22日11時から「プレミアムバンダイ」にて開始する。価格は各3,300円。それぞれ2027年5月発送予定となっている。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166734.html",
+      "day": "2026-12-22",
+      "at": "2026-12-22 08:56",
+      "tags": [
+        "开订",
+        "再贩"
+      ],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/734/019.jpg",
+      "thumb": "thumbs/news/bfd3eb96c204.webp"
+    },
+    {
+      "id": "f31c5f2c3b5b",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【ガンプラ再販】HG「クロスボーン・ガンダムX-0フルクロス」ほか【11時予約開始】",
+      "summary": "2026年12月22日 11時予約開始 ※コメント禁止記事です ■ガンプラ再販、11時予約開始 HG 1/144 クロスボーン・ガンダムX-0フルクロス(再販) 「プレミアムバンダイ」で見る RE/100 1/100 […]",
+      "url": "https://figsoku.net/blog-entry-544371.html",
+      "day": "2026-12-22",
+      "at": "2026-12-22 07:03",
+      "tags": [
+        "开订",
+        "再贩"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261222_1797894041141-200x150.jpg",
+      "thumb": "thumbs/news/f31c5f2c3b5b.webp"
+    },
+    {
+      "id": "2079f4320cb1",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【絶対純白魔法少女】ホビーサクラ「佐々木琴音」フィギュア【明日発売】",
+      "summary": "■【明日発売】 「DMM」で見る 「ホビーサーチ」で見る 「あみあみ」で見る 「アニメイト」で見る 「Neowing」で見る 「駿河屋」で見る 「楽天ブックス」で見る 「Amazon」で見る 「ホビーリンク」で見る […]",
+      "url": "https://figsoku.net/blog-entry-492755.html",
+      "day": "2026-12-22",
+      "at": "2026-12-22 06:03",
+      "tags": [],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20260205_1770257319138-200x150.jpg",
+      "thumb": "thumbs/news/2079f4320cb1.webp"
+    },
+    {
+      "id": "de78dfbb9c34",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【宇宙戦艦ヤマト】ヤマトガールズコレクション「森雪デザリアムスーツVer.」フィギュア【本日発売】",
+      "summary": "■【本日発売】 「Amazon」で見る 「あみあみ」で見る 「駿河屋」で見る 「DMM」で見る 「ホビーサーチ」で見る 「でじたみん」で見る 「アニメイト」で見る 「楽天ブックス」で見る 「でじたみん楽天」で見る 「 […]",
+      "url": "https://figsoku.net/blog-entry-509314.html",
+      "day": "2026-12-22",
+      "at": "2026-12-22 05:03",
+      "tags": [],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20260701_1782869438152-200x150.jpg",
+      "thumb": "thumbs/news/de78dfbb9c34.webp"
+    },
+    {
+      "id": "184a05327705",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【フレームアームズ】「LX-00 レイファルクス:RE2」プラモデル【再販・本日発売】",
+      "summary": "■【再販・本日発売】 「ホビーサーチ」で見る 「でじたみんヤフー」で見る 「楽天」で見る 「ヤフー」で見る フレームアームズ LX-00 レイファルクス:RE2 1/100 価格11,000円（税込） 2026年12 […]",
+      "url": "https://figsoku.net/blog-entry-528942.html",
+      "day": "2026-12-22",
+      "at": "2026-12-22 03:07",
+      "tags": [
+        "再贩"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261006_1791256080002-200x150.jpg",
+      "thumb": "thumbs/news/184a05327705.webp"
+    },
+    {
+      "id": "525e9014ff6c",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【チェンソーマン レゼ篇】COLLEKAZARO「デンジ」「マキマ」「早川アキ」「パワー」「ポチタ」【商品化決定】",
+      "summary": "商品化決定 ■チェンソーマン レゼ篇 COLLEKAZARO「デンジ」「マキマ」「早川アキ」「パワー」「ポチタ」商品化決定 メーカー タカラトミー x.com/tspark_official/status/213496 […]",
+      "url": "https://figsoku.net/blog-entry-544354.html",
+      "day": "2026-12-22",
+      "at": "2026-12-22 01:07",
+      "tags": [
+        "原型"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261221_1797851223032-200x150.jpg",
+      "thumb": "thumbs/news/525e9014ff6c.webp"
+    },
+    {
+      "id": "ab99f577a8a2",
+      "src": "Toyark",
+      "src_name": "Toyark 欧美可动",
+      "cat": "west",
+      "title": "Hasbro Reveals Harry Potter HBO Series Figures and Magical Wands",
+      "summary": "Hasbro and Warner Bros. Global Consumer Products have unveiled their first toys based on the upcoming HBO Original Series, Harry Potter and the Philo…",
+      "url": "https://www.toyark.com/2026/12/21/hasbro-reveals-harry-potter-hbo-series-figures-and-magical-wands-604036",
+      "day": "2026-12-22",
+      "at": "2026-12-22 00:57",
+      "tags": [
+        "原型"
+      ],
+      "img": "https://www.toyark.com/wp-content/uploads/2026/12/Harry-Potter-Launch-2026.webp",
+      "thumb": "thumbs/news/ab99f577a8a2.webp"
+    },
+    {
+      "id": "ed65786a267b",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "ハセガワ、レジンキット「12リアルフィギュア コレクション No.48 “ガールズライダー Vol.4”」本日出荷開始！",
+      "summary": "ハセガワは、レジンキット「12リアルフィギュア コレクション No.48 “ガールズライダー Vol.4”」を12月22日に出荷開始する。価格は5,720円。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166358.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 23:00",
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/358/001.jpg",
+      "thumb": "thumbs/news/ed65786a267b.webp"
+    },
+    {
+      "id": "ba4a4ec46fb7",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "「アルカナディア」5周年！ 個性豊かなディアーズたちのプラモデルを振り返り！",
+      "summary": "コトブキヤが展開する「SF×ファンタジー」をテーマとするプラモデルシリーズ「アルカナディア」は、本日12月22日にプラモデル第1弾「ルミティア」の発売から5周年を迎えた。",
+      "url": "https://hobby.watch.impress.co.jp/docs/special/2164361.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 23:00",
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2164/361/main.jpg",
+      "thumb": "thumbs/news/ba4a4ec46fb7.webp"
+    },
+    {
+      "id": "9ca0564398e1",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "ハセガワ、レジンキット「『キューティーハニー』 ハリケーンハニー」本日出荷開始！",
+      "summary": "ハセガワは、レジンキット「『キューティーハニー』 ハリケーンハニー」を12月22日に出荷開始する。価格は6,490円。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166359.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 23:00",
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/359/001.jpg",
+      "thumb": "thumbs/news/9ca0564398e1.webp"
+    },
+    {
+      "id": "bf2cbf563990",
+      "src": "Toyark",
+      "src_name": "Toyark 欧美可动",
+      "cat": "west",
+      "title": "NECA 12 Days of Downloads 2026 Days 1-8",
+      "summary": "New visual guides have been released by NECA as part of their annual “12 Days of Downloads”. Each guide showcases a specific license, theme, or style…",
+      "url": "https://www.toyark.com/2026/12/21/neca-12-days-of-downloads-2026-days-1-8-604025",
+      "day": "2026-12-21",
+      "at": "2026-12-21 21:25",
+      "tags": [],
+      "img": "https://www.toyark.com/wp-content/uploads/2026/12/NECA-12-Days-of-Downloads-2026-Day-2.jpg",
+      "thumb": "thumbs/news/bf2cbf563990.webp"
+    },
+    {
+      "id": "ab7699da8a3a",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【オリジナル美少女可動フィギュア】SUNPOP GIRL「顧雨澄」【明日発売】",
+      "summary": "【明日発売】 ■【明日発売】 「あみあみ」で見る 「駿河屋」で見る 「DMM」で見る 「ホビーサーチ」で見る 「アニメイト」で見る 「ホビーストック」で見る 「ホビーリンク」で見る 「楽天ブックス」で見る 「イエサブ」 […]",
+      "url": "https://figsoku.net/blog-entry-509197.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 20:40",
+      "tags": [
+        "可动"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20260630_1782790048849-200x150.jpg",
+      "thumb": "thumbs/news/ab7699da8a3a.webp"
+    },
+    {
+      "id": "dd308565e197",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【オリジナルロボ】SNAA「IRON SICKLE–KAY(鋼鎌–ケイ)」プラモデル【近日予約開始】",
+      "summary": "■オリジナルロボ 円卓の騎士シリーズ「SC-007 IRON SICKLE–KAY(鋼鎌–ケイ)」1/100スケールプラモデル 試作公開、近日予約開始 メーカー SNAA weibo.com/7688595696/R […]",
+      "url": "https://figsoku.net/blog-entry-544356.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 20:18",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261221_1797855414315-200x150.jpg",
+      "thumb": "thumbs/news/dd308565e197.webp"
+    },
+    {
+      "id": "e9405a70ab46",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "「HG 1/144 ガンダムヘリックス」は2027年1月16日発売！ BANDAI SPIRITS「2027年1月発売スケジュール」公開「FULL MECHANICS グレイズアイン」は2027年1月30日発売予定",
+      "summary": "BANDAI SPIRITSは、2027年1月に発売するプラモデル商品のスケジュールを公開した。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166693.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 20:05",
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/693/011.jpg",
+      "thumb": "thumbs/news/e9405a70ab46.webp"
+    },
+    {
+      "id": "dc63f8c4cd11",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【初音ミク】eStream「初音ミク-Crystal Dress Ver.-」フィギュア【出荷日更新・12月23日頃発売】",
+      "summary": "■【出荷日更新・12月23日頃発売】 「あみあみ」で見る 「渋谷スクランブルフィギュア」で見る 「アニメイト」で見る 「駿河屋」で見る 「ホビーサーチ」で見る 「楽天ブックス」で見る 「Amazon」で見る 「DMM […]",
+      "url": "https://figsoku.net/blog-entry-471302.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 19:04",
+      "tags": [],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20250801_1754018550572-200x150.jpg",
+      "thumb": "thumbs/news/dc63f8c4cd11.webp"
+    },
+    {
+      "id": "ee88b380da8b",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【ガンプラ福袋】ガンダムベース「お楽しみ袋2027」【販売決定】",
+      "summary": "販売 ■ガンプラほか福袋 ガンダムベース「お楽しみ袋2027」販売決定 ※各店舗ごとに販売方法が異なります。 ガンプラや雑貨などがたくさん詰まったお楽しみ袋 各店ごとに販売方法が異なります 一部店舗のみで取扱 www. […]",
+      "url": "https://figsoku.net/blog-entry-544347.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 18:43",
+      "tags": [],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261221_1797849789925-200x150.jpg",
+      "thumb": "thumbs/news/ee88b380da8b.webp"
+    },
+    {
+      "id": "941a3e78cc8a",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "「雪ミク」×「AMP＋」大型企画より第7弾「雪ミク 2018ver.」と第8弾「雪ミク 2019ver.」の彩色原型公開！オサム氏とおにねこ氏が描いた雪ミクを立体化",
+      "summary": "タイトーは、プライズ「雪ミク AMP＋ SNOW MIKU ALL STARS フィギュア～2018ver. / 2019ver.～」の彩色原型を公開した。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166681.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 18:43",
+      "tags": [
+        "原型"
+      ],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/681/001.jpg",
+      "thumb": "thumbs/news/941a3e78cc8a.webp"
+    },
+    {
+      "id": "6e434bb9ee07",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "『ガールズ&パンツァー』より家元の2人「西住しほ」と「島田千代」がリゾート水着姿で「キャラグミン」に登場！12月26日より全国のボークス店舗とWEBにて販売予定",
+      "summary": "ボークスは、カラーレジン製組み立てフィギュア「キャラグミン 1/7 西住しほ (水着ver.)」と「キャラグミン 1/7 島田千代 (水着ver.)」を、12月26日より期間限定で販売することを発表した。販売期間は2027年1月11日まで。価格は各14,300円。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166649.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 17:48",
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/649/001.jpg",
+      "thumb": "thumbs/news/6e434bb9ee07.webp"
+    },
+    {
+      "id": "1467e1ff9a0c",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【初音ミク】AMP+シリーズ「雪ミク 2019ver.」プライズフィギュア【彩色原型公開】",
+      "summary": "彩色原型公開 ■初音ミク AMP＋シリーズ「雪ミク 2019ver.」プライズフィギュア 彩色原型公開 メーカー タイトー おにねこさん描き下ろし 「北海道の雪をイメージした『プリンセス』」をテーマに、可憐なドレス姿を […]",
+      "url": "https://figsoku.net/blog-entry-544334.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 17:46",
+      "tags": [
+        "原型"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261221_1797846382288-200x150.jpg",
+      "thumb": "thumbs/news/1467e1ff9a0c.webp"
+    },
+    {
+      "id": "60955a781ae6",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "「ゴジラ (2016) 熱線放射 Ver.」、東映レトロソフビコレクション「仮面ライダー1号」などのメディコム・トイの店頭やオンライン販売の新製品を紹介！",
+      "summary": "［ メディコム・トイ］NEWITEM ●発売元／メディコム・トイ ※監修中のサンプルを撮影しております。発売商品とは一部異なる場合がございます。 ゴジラ (2016) 熱線放射 Ver. ●27500円、2027年4月発 […]",
+      "url": "https://hjweb.jp/article/2920319/",
+      "day": "2026-12-21",
+      "at": "2026-12-21 16:59",
+      "tags": [
+        "原型",
+        "测评"
+      ],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/346_10_sofvi_anraku_ansaku_godzilla_2016_1-732x1024.jpg",
+      "thumb": "thumbs/news/60955a781ae6.webp"
+    },
+    {
+      "id": "2c60b098cddd",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "「一番くじ THE ONE PIECE -ROMANCE DAWN-」のフィギュアが公開。ルフィをはじめ、バギー、クロ、シャンクスが登場",
+      "summary": "BANDAI SPIRITSは、キャラクターくじ「一番くじ THE ONE PIECE -ROMANCE DAWN-」のフィギュア情報を公開した。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166613.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 16:33",
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/613/main.jpg",
+      "thumb": "thumbs/news/2c60b098cddd.webp"
+    },
+    {
+      "id": "c30fb7347663",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "初のプラキット化となる「ウェーブ 1/20 ドーラ」を特集！“通好み”なスーツといえるドーラの魅力に迫る！【Ma.K in SF3D】",
+      "summary": "初プラキット化！ ドーラ登場 今回はプラキット化初のウェーブ1/20ドーラを特集。ドーラはグスタフの派生型でH型エンジンを搭載し腕の位置が前進した装甲スーツだ。横山宏はシュトラール軍スーツではあまり見られないカラーリン […]",
+      "url": "https://hjweb.jp/article/2905314/",
+      "day": "2026-12-21",
+      "at": "2026-12-21 16:00",
+      "tags": [],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/HJ_27_01_254-258_2-794x1024.jpg",
+      "thumb": "thumbs/news/c30fb7347663.webp"
+    },
+    {
+      "id": "7255bd72aef9",
+      "src": "GSC_Kahotan",
+      "src_name": "GSC Kahotan 官博",
+      "cat": "official",
+      "title": "【教育番組】「ねんどろいど タマ」をご紹介",
+      "summary": "本日の ブログの主役 は・・・！？ みなさまごきげんよう。 グッドスマイルカンパニー企画部のカホタンです。 ということで本日は、ご予約受付中の 「 ねんどろいど タマ 」 をご紹介いたします！ げんだいしゃかいに もまれていきる うちきで ネガティブな アザラシ。 プライドだけが いじょうに たか…",
+      "url": "https://ameblo.jp/gsc-mikatan/entry-12983397251.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 16:00",
+      "tags": [
+        "开订",
+        "测评"
+      ],
+      "img": "https://stat.ameba.jp/user_images/20261102/17/gsc-kahotan-e/2f/a3/j/o0800089215837726911.jpg",
+      "thumb": "thumbs/news/7255bd72aef9.webp"
+    },
+    {
+      "id": "2ed39ba1387c",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "「一番くじ アイシールド21」のページが公開。デビルバットゴーストを再現したフィギュアが登場",
+      "summary": "BANDAI SPIRITSは、キャラクターくじ「一番くじ アイシールド21」のページを公開した。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166602.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 15:39",
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/602/main.jpg",
+      "thumb": "thumbs/news/2ed39ba1387c.webp"
+    },
+    {
+      "id": "6f7c231e28a3",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "バンダイ二代目社長・山科誠氏の自伝「ガンプラの父」が2027年2月24日に発売ガンプラ、たまごっちなど、数々の世界的ヒット商品の誕生などを語る",
+      "summary": "ボイジャーは、書籍「ガンプラの父」を2027年2月24日に発売する。価格は書籍版が2,750円、電子版が1,980円。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166580.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 15:06",
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/580/main.jpg",
+      "thumb": "thumbs/news/6f7c231e28a3.webp"
+    },
+    {
+      "id": "f9ae01be0c1b",
+      "src": "InsightBlog",
+      "src_name": "Insight 官网",
+      "cat": "official",
+      "title": "肉感少女 壁尻マグネット「千春 上半身Ver. / 下半身ver.」1/5スケールフィギュア 予約受付開始！",
+      "summary": "アダルトフィギュアブランド インサイトから新商品のお知らせです。 肉感少女 壁尻マグネット「「千春」 上半身Ver. / 下半身ver.1/5スケール 肉感少女シリーズより、壁尻マグネット「千春」上半身ver.が、好きな […]",
+      "url": "https://ape-insight.jp/new-item_chiharu_1-5/",
+      "day": "2026-12-21",
+      "at": "2026-12-21 15:00",
+      "tags": [
+        "开订",
+        "公告"
+      ],
+      "img": "https://ape-insight.jp/wp-content/uploads/2026/12/blog-14-1024x576.jpg",
+      "thumb": "thumbs/news/f9ae01be0c1b.webp"
+    },
+    {
+      "id": "54f24119b735",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "「ブルーアーカイブ」よりシッテムの箱の管理者「アロナ」と「プラナ」の1/7スケールフィギュアが2027年6月～7月再販",
+      "summary": "サウザンドのフィギュアブランド「ゴールデンヘッドプラス」は、フィギュア「1/7スケールフィギュア ブルーアーカイブ『アロナ』」と「1/7スケールフィギュア ブルーアーカイブ『プラナ』」を、それぞれ2027年6月と7月に再販する。価格は「アロナ」が23,100円、「プラナ」が23,650円。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166572.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 14:50",
+      "tags": [
+        "再贩"
+      ],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/572/002.jpg",
+      "thumb": "thumbs/news/54f24119b735.webp"
+    },
+    {
+      "id": "5238e707c32e",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "プレバンにてガンプラ「HG 1/144 ムラサメ改(初期生産型)」の抽選販売実施！応募期限は12月25日15時まで",
+      "summary": "BANDAI SPIRITSは、ガンプラ「HG 1/144 ムラサメ改(初期生産型)」の抽選販売を実施している。抽選期間は12月25日15時まで。当選発表は12月下旬に行なわれる。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166559.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 14:28",
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/559/011.jpg",
+      "thumb": "thumbs/news/5238e707c32e.webp"
+    },
+    {
+      "id": "911a5158bebb",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "「しあわせパティスリー」をテーマにcold_air氏が描いた雪ミクがfigmaになって登場",
+      "summary": "グッドスマイルカンパニーは、可動フィギュア「figma 雪ミク Sweet Snow ver.」を2027年11月に発売する。価格は13,800円。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166476.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 11:59",
+      "tags": [
+        "可动"
+      ]
+    },
+    {
+      "id": "fbd01c596b68",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "開発中アイテム紹介など「メガミデバイス10周年トークライブ」が12月25日18時30分より生配信決定",
+      "summary": "コトブキヤは、配信番組「メガミデバイス10周年トークライブ」をコトブキヤ公式YouTubeチャンネルにて12月25日18時30分より生配信を実施する。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166463.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 11:24",
+      "tags": [
+        "测评"
+      ]
+    },
+    {
+      "id": "742b9c79413e",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "『映像研には手を出すな！』カイリー号や『暴太郎戦隊ドンブラザーズ』ドンオニタイジンがプラキット化！",
+      "summary": "［ベルファイン］NEWITEM 汎用有人飛行ポッド カイリー号 ●発売元／ベルファイン●4730円、2027年2月予定●1/72、約17cm●プラキット●設計／ブレイン、ベルファイン ［バンダイ キャンディ事業部］NEW […]",
+      "url": "https://hjweb.jp/article/2915635/",
+      "day": "2026-12-21",
+      "at": "2026-12-21 11:01",
+      "tags": [],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/346_4573347240348.01_pass.jpg",
+      "thumb": "thumbs/news/742b9c79413e.webp"
+    },
+    {
+      "id": "8500a3e9b424",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "アニメ「お兄ちゃんはおしまい！」より「緒山みはり」が「Re▼Dress」でフィギュア化布製てんさいTシャツ姿を再現。Tシャツは着脱可能で下着姿も楽しめる",
+      "summary": "メディコス・エンタテインメントは、美少女フィギュアブランド「Re▼Dress」より「Re▼Dress 緒山みはり 1/4 てんさいTシャツVer.～大人な下着に挑戦！～」を2027年8月に発売する。価格は26,950円。12月21日12時より、同社通販サイト「MEDICOS ONLINE SHOP…",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2165642.html",
+      "day": "2026-12-21",
+      "at": "2026-12-21 11:00",
+      "tags": []
+    },
+    {
+      "id": "2a6692d0aa5a",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "冬季塗装など4種のマーキングを再現できる「III号突撃砲 G型 第281突撃砲旅団」、対ドローン装甲を精密に再現した「ロシア主力戦車T-72B3M（Mod.2022）」や「アメリカ 突撃戦車 M4A3E2 ジャンボ」など新作スケールモデルをチェック！",
+      "summary": "MILITARY MODELS III号突撃砲 G型 第281突撃砲旅団 III号突撃砲 G型 第281突撃砲旅団 ●発売元／ミニアート、販売元／GSIクレオス●9900円、2027年1月予定●1/35●プラキット RS […]",
+      "url": "https://hjweb.jp/article/2915417/",
+      "day": "2026-12-21",
+      "at": "2026-12-21 11:00",
+      "tags": [],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/p295_06-1024x637.jpg",
+      "thumb": "thumbs/news/2a6692d0aa5a.webp"
+    },
+    {
+      "id": "cb2d1b3a431b",
+      "src": "InsightBlog",
+      "src_name": "Insight 官网",
+      "cat": "official",
+      "title": "【2026年12月】出荷商品のお知らせ",
+      "summary": "インサイトの商品の出荷予定をお知らせいたします。 ※販売店様への商品着荷日は地域によって異なります。また、天候不順などにより出荷日が変更になる場合もございます。※発表時現在の情報です。諸般の事情により、変更・延期・中止と […]",
+      "url": "https://ape-insight.jp/shipping-info_2026-12/",
+      "day": "2026-12-21",
+      "at": "2026-12-21 09:48",
+      "tags": [
+        "延期",
+        "公告"
+      ],
+      "img": "https://ape-insight.jp/wp-content/uploads/2025/10/blog-13-1024x576.jpg",
+      "thumb": "thumbs/news/cb2d1b3a431b.webp"
+    },
     {
       "id": "855eb7283c44",
       "src": "Figsoku",
@@ -1621,41 +2129,6 @@
       ],
       "img": "https://ape-insight.jp/wp-content/uploads/2026/12/blog-4-1024x576.jpg",
       "thumb": "thumbs/news/d12aa834f862.webp"
-    },
-    {
-      "id": "03ff39be1888",
-      "src": "MaxFactory",
-      "src_name": "MaxFactory / figma",
-      "cat": "official",
-      "title": "バニーガーデン２からアクションフィギュア第二弾！figma 英梨紗 明日受注開始！",
-      "summary": "お紳士の皆様こんばんは！今宵もバニーガーデン、通ってますか？イリ通信兵でございます。 もういくつ寝ると待望のパッケージ版が発売されることにお紳士様方もわくわくが止まらない日々を過ごされていることでしょう。 今回ご紹介するのは！お待たせしましたこちらのfigma！ figmaバニーガーデン2シリーズ…",
-      "url": "https://ameblo.jp/figma/entry-12977358309.html",
-      "day": "2026-12-07",
-      "at": "2026-12-07 17:00",
-      "tags": [
-        "开订",
-        "可动",
-        "测评"
-      ],
-      "img": "https://stat.ameba.jp/user_images/20261023/17/figma/2e/b6/j/o1333200015834547874.jpg",
-      "thumb": "thumbs/news/03ff39be1888.webp"
-    },
-    {
-      "id": "0cdb6faa9cbb",
-      "src": "GSC_Kahotan",
-      "src_name": "GSC Kahotan 官博",
-      "cat": "official",
-      "title": "「G.S.Collection 初音ミク チアリーディングVer.」をご紹介",
-      "summary": "本日の ブログの主役 は・・・！？ みなさまごきげんよう。 グッドスマイルカンパニー企画部のカホタンです。 ということで本日は、ご予約受付中の 「 G.S.Collection 初音ミク チアリーディングVer. 」 をご紹介いたします♪ G.S.Collection 初音ミク チアリーディングV…",
-      "url": "https://ameblo.jp/gsc-mikatan/entry-12981665632.html",
-      "day": "2026-12-07",
-      "at": "2026-12-07 16:00",
-      "tags": [
-        "开订",
-        "测评"
-      ],
-      "img": "https://stat.ameba.jp/user_images/20261015/18/gsc-kahotan-e/76/1d/j/o0800077015831971748.jpg",
-      "thumb": "thumbs/news/0cdb6faa9cbb.webp"
     },
     {
       "id": "86c8397fbd9a",

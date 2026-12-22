@@ -1,14 +1,14 @@
 {
-  "time": "2026-12-21 05:47",
+  "time": "2026-12-22 08:51",
   "sources": {
     "HPOI": {
       "status": "ok",
-      "new": 6,
+      "new": 34,
       "note": ""
     },
     "GoodSmile": {
       "status": "ok",
-      "new": 0,
+      "new": 23,
       "note": ""
     },
     "Native": {
@@ -33,32 +33,32 @@
     },
     "HLJ": {
       "status": "ok",
-      "new": 0,
+      "new": 6,
       "note": ""
     },
     "Sofmap": {
       "status": "ok",
-      "new": 2,
+      "new": 1,
       "note": ""
     },
     "HobbyGenki": {
       "status": "ok",
-      "new": 2,
+      "new": 18,
       "note": ""
     },
     "NinNinGame": {
-      "status": "ok",
-      "new": 1,
-      "note": ""
+      "status": "blocked",
+      "new": 9,
+      "note": "robots.txt 不允许抓取 https://www.nin-nin-game.com/en/modeling-tools/276302-modeling-tools-precision-micro-tweezers-f90-mineshima-.html"
     },
     "Solaris": {
       "status": "ok",
-      "new": 0,
+      "new": 14,
       "note": ""
     },
     "Figuya": {
       "status": "ok",
-      "new": 0,
+      "new": 1,
       "note": ""
     }
   }
