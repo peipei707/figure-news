@@ -1,0 +1,436 @@
+{
+  "day": "2026-12-24",
+  "data_day": "2026-12-24",
+  "generated_at": "2026-12-24 07:31",
+  "mode": "rule",
+  "model": "",
+  "headline": "12-24 手办雷达：30 件新品 · 0 件临期截订",
+  "overview": "2026-12-24 共收录新品 30 件（可预订 22 件），活跃厂商以 MEDICOM TOY(6)、万代(2) 为主。热门作品集中在 Hajime no Ippo(6)、Original(2)。需重点关注：16 件新品已现满订/紧俏，0 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 70 条手办与展会动态。",
+  "stats": {
+    "new_items": 30,
+    "preorder": 22,
+    "scarce": 16,
+    "closing_3d": 0,
+    "closing_7d": 3,
+    "alerts_today": 22,
+    "news_48h": 70
+  },
+  "highlights": [
+    {
+      "k": "HPOI/142032",
+      "day": "2026-12-24",
+      "title": "黄金少女缇特菈",
+      "maker": "WeArtDoing",
+      "scale": "",
+      "price": "价格未定",
+      "badge": "关注 45",
+      "tone": "ok",
+      "meta": "WeArtDoing · 价格未定",
+      "reason": "HPOI 关注 45 / 想买 9"
+    },
+    {
+      "k": "HLJ/XPS02757",
+      "day": "2026-12-24",
+      "title": "THE KING OF FIGHTERS XV: Shermie",
+      "maker": "X-PLUS",
+      "scale": "1/6",
+      "price": "49,000 日元（≈¥2,019）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "X-PLUS · 1/6 · 49,000 日元（≈¥2,019）",
+      "reason": "1 站满订 · 2 站同步 · 店价 -17%"
+    },
+    {
+      "k": "HLJ/MEDUDF-048",
+      "day": "2026-12-24",
+      "title": "UDF Hajime no Ippo Coach Genji Kamogawa (Mitt)",
+      "maker": "MEDICOM TOY",
+      "scale": "",
+      "price": "2,160 日元（≈¥89）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "MEDICOM TOY · 2,160 日元（≈¥89）",
+      "reason": "1 站满订 · 2 站同步 · 店价 -29%"
+    },
+    {
+      "k": "HobbyGenki/109193",
+      "day": "2026-12-24",
+      "title": "Creature Maid 1/6 Scale Figure Event Limited Color Ver.",
+      "maker": "Scale Figures / Statues",
+      "scale": "1/6",
+      "price": "26,598 日元（≈¥1,096）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "Scale Figures / Statues · 1/6 · 26,598 日元（≈¥1,096）",
+      "reason": "1 站满订 · 店价 -7%"
+    },
+    {
+      "k": "HobbyGenki/109121",
+      "day": "2026-12-24",
+      "title": "Genesis Climber MOSPEADA Legioss Zeta Armo-Soldier 1/72 Plastic Model",
+      "maker": "Plastic Models",
+      "scale": "1/72",
+      "price": "3,812 日元（≈¥157）",
+      "badge": "余量紧俏",
+      "tone": "soon",
+      "meta": "Plastic Models · 1/72 · 3,812 日元（≈¥157）",
+      "reason": "余量紧俏 · 2 站同步 · 店价 -23%"
+    }
+  ],
+  "alerts": [
+    {
+      "k": "HPOI/141665",
+      "type": "heat_surge",
+      "severity": "med",
+      "name": "保健室的失格医生 新品",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+118)",
+      "detail": "关注 394→475 · 想买 66→83 · 预订 4→5",
+      "text": "【人气飙升】保健室的失格医生 新品 — HPOI 人气飙升 (+118)"
+    },
+    {
+      "k": "HPOI/141904",
+      "type": "heat_surge",
+      "severity": "med",
+      "name": "肉感少女 磁吸 千春 上半身/下半身",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+73)",
+      "detail": "关注 91→136 · 想买 20→34",
+      "text": "【人气飙升】肉感少女 磁吸 千春 上半身/下半身 — HPOI 人气飙升 (+73)"
+    },
+    {
+      "k": "HLJ/XPS02757",
+      "type": "sold_out",
+      "severity": "med",
+      "name": "THE KING OF FIGHTERS XV: Shermie",
+      "badge": "新满订",
+      "title": "新品即满订（1/2 站）",
+      "detail": "X-PLUS · 49,000 日元",
+      "text": "【新满订】THE KING OF FIGHTERS XV: Shermie — 新品即满订（1/2 站）"
+    },
+    {
+      "k": "HLJ/MEDUDF-048",
+      "type": "sold_out",
+      "severity": "med",
+      "name": "UDF Hajime no Ippo Coach Genji Kamogawa (Mitt)",
+      "badge": "新满订",
+      "title": "新品即满订（1/2 站）",
+      "detail": "MEDICOM TOY · 2,160 日元",
+      "text": "【新满订】UDF Hajime no Ippo Coach Genji Kamogawa (Mitt) — 新品即满订（1/2 站）"
+    },
+    {
+      "k": "HPOI/141879",
+      "type": "low_stock",
+      "severity": "med",
+      "name": "离家出走的保健医生 普通版",
+      "badge": "余量紧俏",
+      "title": "新出现余量紧俏信号",
+      "detail": "全网 2 站收录",
+      "text": "【余量紧俏】离家出走的保健医生 普通版 — 新出现余量紧俏信号"
+    }
+  ],
+  "news_picks": [
+    {
+      "id": "a2a0bee7c827",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "展会",
+        "开订"
+      ],
+      "thumb": "thumbs/news/a2a0bee7c827.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261223_1798029571286-200x150.jpg",
+      "title": "【プロジェクトセカイ】PalVerse「プロジェクトセカイ カラフルステージ! feat. 初音ミク vol.1」トレフィグ【1月15日予約開始】",
+      "orig_title": "【プロジェクトセカイ】PalVerse「プロジェクトセカイ カラフルステージ! feat. 初音ミク vol.1」トレフィグ【1月15日予約開始】",
+      "url": "https://figsoku.net/blog-entry-544615.html",
+      "note": "展会 · 开订"
+    },
+    {
+      "id": "71393bd841bc",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/71393bd841bc.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2164/214/1.jpg",
+      "title": "「ふんばり～ぬ4」ふんばる姿がなんともかわいらしい！人気のわんちゃんフィギュア第4弾はサモエドやポメラニアン、マルプーなど登場！【ガチャ撮り下ろし】",
+      "orig_title": "「ふんばり～ぬ4」ふんばる姿がなんともかわいらしい！人気のわんちゃんフィギュア第4弾はサモエドやポメラニアン、マルプーなど登場！【ガチャ撮り下ろし】",
+      "url": "https://hobby.watch.impress.co.jp/docs/special/2164214.html",
+      "note": "展会"
+    },
+    {
+      "id": "ed63d433d6e9",
+      "src": "Hobby Japan Web",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/ed63d433d6e9.webp",
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/DSC08186-1024x681.jpg",
+      "title": "KWARG Art Galleryにて、韮沢靖展覧会「NIRA 11 KAIKI展」 -生きているニライズム- 開催中！",
+      "orig_title": "KWARG Art Galleryにて、韮沢靖展覧会「NIRA 11 KAIKI展」 -生きているニライズム- 開催中！",
+      "url": "https://hjweb.jp/article/2931498/",
+      "note": "展会"
+    },
+    {
+      "id": "062783032e0f",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/062783032e0f.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2164/201/12.jpg",
+      "title": "「パンダの穴 DELIVERY ZOO2」テディベアの箱からグリズリー!?箱から動物が飛び出すフィギュア第2弾【ガチャ撮り下ろし】",
+      "orig_title": "「パンダの穴 DELIVERY ZOO2」テディベアの箱からグリズリー!?箱から動物が飛び出すフィギュア第2弾【ガチャ撮り下ろし】",
+      "url": "https://hobby.watch.impress.co.jp/docs/special/2164201.html",
+      "note": "展会"
+    },
+    {
+      "id": "5c9988a5d51b",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/5c9988a5d51b.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/971/main.jpg",
+      "title": "「TAMASHII NATIONS STORE TOKYO」にて「METAL BUILD マルチプルアサルトストライカー Completion Option Set」が追加展示中",
+      "orig_title": "「TAMASHII NATIONS STORE TOKYO」にて「METAL BUILD マルチプルアサルトストライカー Completion Option Set」が追加展示中",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166971.html",
+      "note": "展会"
+    },
+    {
+      "id": "bdf6a84a3d7f",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/bdf6a84a3d7f.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/584/sub1.jpg",
+      "title": "TVアニメ『のあ先輩はともだち。』など目を引く新作美少女プライズフィギュアが多数展示【#AMEXPO2026】",
+      "orig_title": "TVアニメ『のあ先輩はともだち。』など目を引く新作美少女プライズフィギュアが多数展示【#AMEXPO2026】",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166584.html",
+      "note": "展会"
+    }
+  ],
+  "week": {
+    "range": "12-18 ~ 12-24",
+    "headline": "本周手办雷达（12-18 ~ 12-24）：361 件新品 · 3 件 7 日截订",
+    "overview": "近 7 天（12-18 ~ 12-24）共收录 361 件新品，活跃厂商：万代(64)、Good Smile Company(39)、FuRyu(21)；热门作品：漫威(15)、电锯人(13)、海贼王(11)。未来 7 天有 3 件商品截订，近 7 天同步捕获 170 条行业与展会动态。",
+    "stats": {
+      "new_items": 361,
+      "preorder": 191,
+      "scarce": 178,
+      "closing_7d": 3,
+      "alerts_7d": 147,
+      "news_7d": 170
+    },
+    "highlights": [
+      {
+        "k": "HPOI/141790",
+        "day": "2026-12-19",
+        "title": "藤本幸乃",
+        "maker": "B.R.Honey",
+        "scale": "1/6",
+        "price": "价格未定",
+        "badge": "关注 435",
+        "tone": "ok",
+        "meta": "B.R.Honey · 1/6 · 价格未定",
+        "reason": "HPOI 关注 435 / 想买 66"
+      },
+      {
+        "k": "HPOI/141821",
+        "day": "2026-12-19",
+        "title": "水无濑海",
+        "maker": "Union Creative",
+        "scale": "",
+        "price": "26,400 日元（≈¥1,093）",
+        "badge": "关注 376",
+        "tone": "ok",
+        "meta": "Union Creative · 26,400 日元（≈¥1,093）",
+        "reason": "HPOI 关注 376 / 想买 83"
+      },
+      {
+        "k": "HPOI/141707",
+        "day": "2026-12-18",
+        "title": "figma#717 新世纪福音战士新剧场版 绫波零 长发版",
+        "maker": "良笑",
+        "scale": "无比例",
+        "price": "11,000 日元（≈¥453）",
+        "badge": "余量紧俏",
+        "tone": "soon",
+        "meta": "良笑 · 无比例 · 11,000 日元（≈¥453）",
+        "reason": "余量紧俏 · 4 站同步 · HPOI 关注 98 / 想买 46 · 渠道折约 -12%"
+      },
+      {
+        "k": "HPOI/141904",
+        "day": "2026-12-22",
+        "title": "肉感少女 磁吸 千春 上半身/下半身",
+        "maker": "Insight",
+        "scale": "1/5",
+        "price": "10,780 日元（≈¥444）",
+        "badge": "余量紧俏",
+        "tone": "soon",
+        "meta": "Insight · 1/5 · 10,780 日元（≈¥444）",
+        "reason": "余量紧俏 · 3 站同步 · HPOI 关注 136 / 想买 34"
+      },
+      {
+        "k": "HPOI/141841",
+        "day": "2026-12-20",
+        "title": "学生会也有洞！ 古都吹寿子",
+        "maker": "Phat!",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 156",
+        "tone": "ok",
+        "meta": "Phat! · 价格未定",
+        "reason": "HPOI 关注 156 / 想买 23"
+      }
+    ],
+    "alerts": [
+      {
+        "k": "HPOI/141665",
+        "type": "heat_surge",
+        "severity": "med",
+        "name": "保健室的失格医生 新品",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+118)",
+        "detail": "关注 394→475 · 想买 66→83 · 预订 4→5",
+        "text": "【人气飙升】保健室的失格医生 新品 — HPOI 人气飙升 (+118)"
+      },
+      {
+        "k": "HPOI/141904",
+        "type": "heat_surge",
+        "severity": "med",
+        "name": "肉感少女 磁吸 千春 上半身/下半身",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+73)",
+        "detail": "关注 91→136 · 想买 20→34",
+        "text": "【人气飙升】肉感少女 磁吸 千春 上半身/下半身 — HPOI 人气飙升 (+73)"
+      },
+      {
+        "k": "HLJ/XPS02757",
+        "type": "sold_out",
+        "severity": "med",
+        "name": "THE KING OF FIGHTERS XV: Shermie",
+        "badge": "新满订",
+        "title": "新品即满订（1/2 站）",
+        "detail": "X-PLUS · 49,000 日元",
+        "text": "【新满订】THE KING OF FIGHTERS XV: Shermie — 新品即满订（1/2 站）"
+      },
+      {
+        "k": "HLJ/MEDUDF-048",
+        "type": "sold_out",
+        "severity": "med",
+        "name": "UDF Hajime no Ippo Coach Genji Kamogawa (Mitt)",
+        "badge": "新满订",
+        "title": "新品即满订（1/2 站）",
+        "detail": "MEDICOM TOY · 2,160 日元",
+        "text": "【新满订】UDF Hajime no Ippo Coach Genji Kamogawa (Mitt) — 新品即满订（1/2 站）"
+      },
+      {
+        "k": "HPOI/141879",
+        "type": "low_stock",
+        "severity": "med",
+        "name": "离家出走的保健医生 普通版",
+        "badge": "余量紧俏",
+        "title": "新出现余量紧俏信号",
+        "detail": "全网 2 站收录",
+        "text": "【余量紧俏】离家出走的保健医生 普通版 — 新出现余量紧俏信号"
+      }
+    ],
+    "news_picks": [
+      {
+        "id": "a2a0bee7c827",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "展会",
+          "开订"
+        ],
+        "thumb": "thumbs/news/a2a0bee7c827.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261223_1798029571286-200x150.jpg",
+        "title": "【プロジェクトセカイ】PalVerse「プロジェクトセカイ カラフルステージ! feat. 初音ミク vol.1」トレフィグ【1月15日予約開始】",
+        "orig_title": "【プロジェクトセカイ】PalVerse「プロジェクトセカイ カラフルステージ! feat. 初音ミク vol.1」トレフィグ【1月15日予約開始】",
+        "url": "https://figsoku.net/blog-entry-544615.html",
+        "note": "展会 · 开订"
+      },
+      {
+        "id": "71393bd841bc",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/71393bd841bc.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2164/214/1.jpg",
+        "title": "「ふんばり～ぬ4」ふんばる姿がなんともかわいらしい！人気のわんちゃんフィギュア第4弾はサモエドやポメラニアン、マルプーなど登場！【ガチャ撮り下ろし】",
+        "orig_title": "「ふんばり～ぬ4」ふんばる姿がなんともかわいらしい！人気のわんちゃんフィギュア第4弾はサモエドやポメラニアン、マルプーなど登場！【ガチャ撮り下ろし】",
+        "url": "https://hobby.watch.impress.co.jp/docs/special/2164214.html",
+        "note": "展会"
+      },
+      {
+        "id": "ed63d433d6e9",
+        "src": "Hobby Japan Web",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/ed63d433d6e9.webp",
+        "img": "https://hjweb.jp/wp-content/uploads/2026/12/DSC08186-1024x681.jpg",
+        "title": "KWARG Art Galleryにて、韮沢靖展覧会「NIRA 11 KAIKI展」 -生きているニライズム- 開催中！",
+        "orig_title": "KWARG Art Galleryにて、韮沢靖展覧会「NIRA 11 KAIKI展」 -生きているニライズム- 開催中！",
+        "url": "https://hjweb.jp/article/2931498/",
+        "note": "展会"
+      },
+      {
+        "id": "062783032e0f",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/062783032e0f.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2164/201/12.jpg",
+        "title": "「パンダの穴 DELIVERY ZOO2」テディベアの箱からグリズリー!?箱から動物が飛び出すフィギュア第2弾【ガチャ撮り下ろし】",
+        "orig_title": "「パンダの穴 DELIVERY ZOO2」テディベアの箱からグリズリー!?箱から動物が飛び出すフィギュア第2弾【ガチャ撮り下ろし】",
+        "url": "https://hobby.watch.impress.co.jp/docs/special/2164201.html",
+        "note": "展会"
+      },
+      {
+        "id": "5c9988a5d51b",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/5c9988a5d51b.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/971/main.jpg",
+        "title": "「TAMASHII NATIONS STORE TOKYO」にて「METAL BUILD マルチプルアサルトストライカー Completion Option Set」が追加展示中",
+        "orig_title": "「TAMASHII NATIONS STORE TOKYO」にて「METAL BUILD マルチプルアサルトストライカー Completion Option Set」が追加展示中",
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2166971.html",
+        "note": "展会"
+      },
+      {
+        "id": "bdf6a84a3d7f",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/bdf6a84a3d7f.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/584/sub1.jpg",
+        "title": "TVアニメ『のあ先輩はともだち。』など目を引く新作美少女プライズフィギュアが多数展示【#AMEXPO2026】",
+        "orig_title": "TVアニメ『のあ先輩はともだち。』など目を引く新作美少女プライズフィギュアが多数展示【#AMEXPO2026】",
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2166584.html",
+        "note": "展会"
+      }
+    ]
+  },
+  "tips": [
+    "未来 7 天共 3 件商品截订，建议优先核对「预订」与「异动」视图。"
+  ]
+}
