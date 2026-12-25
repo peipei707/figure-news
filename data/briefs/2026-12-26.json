@@ -1,0 +1,434 @@
+{
+  "day": "2026-12-26",
+  "data_day": "2026-12-26",
+  "generated_at": "2026-12-26 07:27",
+  "mode": "rule",
+  "model": "",
+  "headline": "12-26 手办雷达：74 件新品 · 3 件临期截订",
+  "overview": "2026-12-26 共收录新品 74 件（可预订 52 件），活跃厂商以 良笑(10)、世嘉(6) 为主。热门作品集中在 电锯人(6)、Original Character(5)。需重点关注：40 件新品已现满订/紧俏，3 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 76 条手办与展会动态。",
+  "stats": {
+    "new_items": 74,
+    "preorder": 52,
+    "scarce": 40,
+    "closing_3d": 3,
+    "closing_7d": 3,
+    "alerts_today": 59,
+    "news_48h": 76
+  },
+  "highlights": [
+    {
+      "k": "HPOI/142199",
+      "day": "2026-12-26",
+      "title": "想紧紧抱住的宠物 Azalea",
+      "maker": "Animeone",
+      "scale": "",
+      "price": "价格未定",
+      "badge": "关注 156",
+      "tone": "ok",
+      "meta": "Animeone · 价格未定",
+      "reason": "HPOI 关注 156 / 想买 34"
+    },
+    {
+      "k": "HPOI/142163",
+      "day": "2026-12-26",
+      "title": "POP UP PARADE 元气少女缘结神◎ 巴卫 L尺寸",
+      "maker": "良笑",
+      "scale": "无比例",
+      "price": "8,800 日元（≈¥363）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "良笑 · 无比例 · 8,800 日元（≈¥363）",
+      "reason": "1 站满订 · 4 站同步 · HPOI 关注 7 / 想买 3 · 渠道折约 -8%"
+    },
+    {
+      "k": "HPOI/142181",
+      "day": "2026-12-26",
+      "title": "Huggy Good Smile 胜利女神：新的希望 灰姑娘",
+      "maker": "良笑塑美",
+      "scale": "",
+      "price": "1,800 日元（≈¥74）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "良笑塑美 · 1,800 日元（≈¥74）",
+      "reason": "1 站满订 · 4 站同步 · HPOI 关注 7 / 想买 1"
+    },
+    {
+      "k": "HPOI/142184",
+      "day": "2026-12-26",
+      "title": "粘土人PLUS 新世纪福音战士新剧场版 绫波零 橡胶公仔挂件",
+      "maker": "良笑",
+      "scale": "",
+      "price": "1,650 日元（≈¥68）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "良笑 · 1,650 日元（≈¥68）",
+      "reason": "1 站满订 · 4 站同步 · HPOI 关注 3"
+    },
+    {
+      "k": "GoodSmile/1148093",
+      "day": "2026-12-26",
+      "title": "ウインバリアシオン",
+      "maker": "Phat!",
+      "scale": "1/7",
+      "price": "28,800 日元（≈¥1,187）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "Phat! · 1/7 · 28,800 日元（≈¥1,187）",
+      "reason": "1 站满订 · 3 站同步"
+    }
+  ],
+  "alerts": [
+    {
+      "k": "TokyoFigure/1769",
+      "type": "closing_soon",
+      "severity": "med",
+      "name": "リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版",
+      "badge": "临期截订",
+      "title": "即将截订：剩 3 天截订（12-29）",
+      "detail": "Prime 1 Studio · 238,590 日元 · 满订 1 站",
+      "text": "【临期截订】リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版 — 即将截订：剩 3 天截订（12-29）"
+    },
+    {
+      "k": "TokyoFigure/1767",
+      "type": "closing_soon",
+      "severity": "med",
+      "name": "コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\"",
+      "badge": "临期截订",
+      "title": "即将截订：剩 2 天截订（12-28）",
+      "detail": "Prime 1 Studio · 153,890 日元 · 满订 1 站",
+      "text": "【临期截订】コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\" — 即将截订：剩 2 天截订（12-28）"
+    },
+    {
+      "k": "HPOI/141828",
+      "type": "price_drop",
+      "severity": "high",
+      "name": "掌中神话 齐天大圣王座 虎 场景地台",
+      "badge": "降价变动",
+      "title": "HPOI 降价 32%",
+      "detail": "¥588 → ¥398",
+      "text": "【降价变动】掌中神话 齐天大圣王座 虎 场景地台 — HPOI 降价 32%"
+    },
+    {
+      "k": "HPOI/142121",
+      "type": "heat_surge",
+      "severity": "high",
+      "name": "伊芙 爱丽丝",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+683)",
+      "detail": "关注 356→656 · 想买 141→248 · 预订 28→81",
+      "text": "【人气飙升】伊芙 爱丽丝 — HPOI 人气飙升 (+683)"
+    },
+    {
+      "k": "HPOI/141821",
+      "type": "heat_surge",
+      "severity": "high",
+      "name": "水无濑海",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+296)",
+      "detail": "关注 376→575 · 想买 83→127 · 预订 7→8",
+      "text": "【人气飙升】水无濑海 — HPOI 人气飙升 (+296)"
+    }
+  ],
+  "news_picks": [
+    {
+      "id": "ba08eca04b07",
+      "src": "Insight 官网",
+      "cat": "official",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/ba08eca04b07.webp",
+      "img": "https://ape-insight.jp/wp-content/uploads/2026/12/gallery_2026_12-1024x576.jpg",
+      "title": "【2026年12月発売商品】量産品フォトギャラリー",
+      "orig_title": "【2026年12月発売商品】量産品フォトギャラリー",
+      "url": "https://ape-insight.jp/gallery_2026-12/",
+      "note": "原型"
+    },
+    {
+      "id": "98177581b31a",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/98177581b31a.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/189/01.jpg",
+      "title": "トリコロールと白のクリアパーツが美しい、「RG 1/144 ガンダムベース限定 RX-78-2 ガンダム Ver.2.0 [クリアカラー]」発売！【ガンダムベース撮り下ろし】",
+      "orig_title": "トリコロールと白のクリアパーツが美しい、「RG 1/144 ガンダムベース限定 RX-78-2 ガンダム Ver.2.0 [クリアカラー]」発売！【ガンダムベース撮り下ろし】",
+      "url": "https://hobby.watch.impress.co.jp/docs/special/2168189.html",
+      "note": "展会"
+    },
+    {
+      "id": "3d82ce2002c0",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/3d82ce2002c0.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/180/01.jpg",
+      "title": "「MG 1/100 ガンダムベース限定 ガンダムヴィダール [クリアカラー]」が発売。ブルーとスモークグレーを基調としたクリアカラーのキットに【ガンダムベース撮り下ろし】",
+      "orig_title": "「MG 1/100 ガンダムベース限定 ガンダムヴィダール [クリアカラー]」が発売。ブルーとスモークグレーを基調としたクリアカラーのキットに【ガンダムベース撮り下ろし】",
+      "url": "https://hobby.watch.impress.co.jp/docs/special/2168180.html",
+      "note": "展会"
+    },
+    {
+      "id": "9be238596eba",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/9be238596eba.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/312/001.jpg",
+      "title": "【#メガミデバイス】「Blade Kyrias」シリーズより「クリード（信条・教義）」などの原型が公開",
+      "orig_title": "【#メガミデバイス】「Blade Kyrias」シリーズより「クリード（信条・教義）」などの原型が公開",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2168312.html",
+      "note": "原型"
+    },
+    {
+      "id": "3d081cd7357a",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/3d081cd7357a.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/295/001.jpg",
+      "title": "【#メガミデバイス】「デザイアメイデン メディック」の2/1スケールフィギュア原型が公開コトコレ2027年にて原型公開予定",
+      "orig_title": "【#メガミデバイス】「デザイアメイデン メディック」の2/1スケールフィギュア原型が公開コトコレ2027年にて原型公開予定",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2168295.html",
+      "note": "原型"
+    },
+    {
+      "id": "a44d53a5f079",
+      "src": "Hobby Japan Web",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/a44d53a5f079.webp",
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/DSF5636.jpg",
+      "title": "【特集作例展示中】「RX-78GP01 ガンダム試作１号機（ゼフィランサス）」「RX-78GP02A ガンダム試作２号機（サイサリス）」など、月刊ホビージャパン2027年2月号の作例が大集結！【ヨドバシカメラ新宿西口本店 ゲーム館 2F】",
+      "orig_title": "【特集作例展示中】「RX-78GP01 ガンダム試作１号機（ゼフィランサス）」「RX-78GP02A ガンダム試作２号機（サイサリス）」など、月刊ホビージャパン2027年2月号の作例が大集結！【ヨドバシカメラ新宿西口本店 ゲーム館 2F】",
+      "url": "https://hjweb.jp/article/2931627/",
+      "note": "展会"
+    }
+  ],
+  "week": {
+    "range": "12-20 ~ 12-26",
+    "headline": "本周手办雷达（12-20 ~ 12-26）：355 件新品 · 3 件 7 日截订",
+    "overview": "近 7 天（12-20 ~ 12-26）共收录 355 件新品，活跃厂商：万代(45)、Good Smile Company(32)、FuRyu(14)；热门作品：电锯人(11)、漫威(11)、排球少年!!(11)。未来 7 天有 3 件商品截订，近 7 天同步捕获 180 条行业与展会动态。",
+    "stats": {
+      "new_items": 355,
+      "preorder": 207,
+      "scarce": 166,
+      "closing_7d": 3,
+      "alerts_7d": 184,
+      "news_7d": 180
+    },
+    "highlights": [
+      {
+        "k": "HPOI/142121",
+        "day": "2026-12-25",
+        "title": "伊芙 爱丽丝",
+        "maker": "Pink Charm",
+        "scale": "1/6",
+        "price": "29,800 日元（≈¥1,229）",
+        "badge": "关注 656",
+        "tone": "ok",
+        "meta": "Pink Charm · 1/6 · 29,800 日元（≈¥1,229）",
+        "reason": "HPOI 关注 656 / 想买 248"
+      },
+      {
+        "k": "HPOI/141994",
+        "day": "2026-12-23",
+        "title": "喵琳 微醺巧克力",
+        "maker": "大漫匠AniMester",
+        "scale": "1/4",
+        "price": "¥399",
+        "badge": "关注 337",
+        "tone": "ok",
+        "meta": "大漫匠AniMester · 1/4 · ¥399",
+        "reason": "HPOI 关注 337 / 想买 88"
+      },
+      {
+        "k": "HPOI/141904",
+        "day": "2026-12-22",
+        "title": "肉感少女 磁吸 千春 上半身/下半身",
+        "maker": "Insight",
+        "scale": "1/5",
+        "price": "10,780 日元（≈¥444）",
+        "badge": "余量紧俏",
+        "tone": "soon",
+        "meta": "Insight · 1/5 · 10,780 日元（≈¥444）",
+        "reason": "余量紧俏 · 3 站同步 · HPOI 关注 136 / 想买 34"
+      },
+      {
+        "k": "HPOI/141841",
+        "day": "2026-12-20",
+        "title": "学生会也有洞！ 古都吹寿子",
+        "maker": "Phat!",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 156",
+        "tone": "ok",
+        "meta": "Phat! · 价格未定",
+        "reason": "HPOI 关注 156 / 想买 23"
+      },
+      {
+        "k": "HPOI/142093",
+        "day": "2026-12-25",
+        "title": "出包王女DARKNESS 古手川唯 圣诞装",
+        "maker": "Union Creative",
+        "scale": "",
+        "price": "27,500 日元（≈¥1,134）",
+        "badge": "关注 120",
+        "tone": "ok",
+        "meta": "Union Creative · 27,500 日元（≈¥1,134）",
+        "reason": "HPOI 关注 120 / 想买 34"
+      }
+    ],
+    "alerts": [
+      {
+        "k": "TokyoFigure/1769",
+        "type": "closing_soon",
+        "severity": "med",
+        "name": "リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版",
+        "badge": "临期截订",
+        "title": "即将截订：剩 3 天截订（12-29）",
+        "detail": "Prime 1 Studio · 238,590 日元 · 满订 1 站",
+        "text": "【临期截订】リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版 — 即将截订：剩 3 天截订（12-29）"
+      },
+      {
+        "k": "TokyoFigure/1767",
+        "type": "closing_soon",
+        "severity": "med",
+        "name": "コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\"",
+        "badge": "临期截订",
+        "title": "即将截订：剩 2 天截订（12-28）",
+        "detail": "Prime 1 Studio · 153,890 日元 · 满订 1 站",
+        "text": "【临期截订】コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\" — 即将截订：剩 2 天截订（12-28）"
+      },
+      {
+        "k": "HPOI/141828",
+        "type": "price_drop",
+        "severity": "high",
+        "name": "掌中神话 齐天大圣王座 虎 场景地台",
+        "badge": "降价变动",
+        "title": "HPOI 降价 32%",
+        "detail": "¥588 → ¥398",
+        "text": "【降价变动】掌中神话 齐天大圣王座 虎 场景地台 — HPOI 降价 32%"
+      },
+      {
+        "k": "HPOI/142121",
+        "type": "heat_surge",
+        "severity": "high",
+        "name": "伊芙 爱丽丝",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+683)",
+        "detail": "关注 356→656 · 想买 141→248 · 预订 28→81",
+        "text": "【人气飙升】伊芙 爱丽丝 — HPOI 人气飙升 (+683)"
+      },
+      {
+        "k": "HPOI/141821",
+        "type": "heat_surge",
+        "severity": "high",
+        "name": "水无濑海",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+296)",
+        "detail": "关注 376→575 · 想买 83→127 · 预订 7→8",
+        "text": "【人气飙升】水无濑海 — HPOI 人气飙升 (+296)"
+      }
+    ],
+    "news_picks": [
+      {
+        "id": "ba08eca04b07",
+        "src": "Insight 官网",
+        "cat": "official",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/ba08eca04b07.webp",
+        "img": "https://ape-insight.jp/wp-content/uploads/2026/12/gallery_2026_12-1024x576.jpg",
+        "title": "【2026年12月発売商品】量産品フォトギャラリー",
+        "orig_title": "【2026年12月発売商品】量産品フォトギャラリー",
+        "url": "https://ape-insight.jp/gallery_2026-12/",
+        "note": "原型"
+      },
+      {
+        "id": "98177581b31a",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/98177581b31a.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/189/01.jpg",
+        "title": "トリコロールと白のクリアパーツが美しい、「RG 1/144 ガンダムベース限定 RX-78-2 ガンダム Ver.2.0 [クリアカラー]」発売！【ガンダムベース撮り下ろし】",
+        "orig_title": "トリコロールと白のクリアパーツが美しい、「RG 1/144 ガンダムベース限定 RX-78-2 ガンダム Ver.2.0 [クリアカラー]」発売！【ガンダムベース撮り下ろし】",
+        "url": "https://hobby.watch.impress.co.jp/docs/special/2168189.html",
+        "note": "展会"
+      },
+      {
+        "id": "3d82ce2002c0",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/3d82ce2002c0.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/180/01.jpg",
+        "title": "「MG 1/100 ガンダムベース限定 ガンダムヴィダール [クリアカラー]」が発売。ブルーとスモークグレーを基調としたクリアカラーのキットに【ガンダムベース撮り下ろし】",
+        "orig_title": "「MG 1/100 ガンダムベース限定 ガンダムヴィダール [クリアカラー]」が発売。ブルーとスモークグレーを基調としたクリアカラーのキットに【ガンダムベース撮り下ろし】",
+        "url": "https://hobby.watch.impress.co.jp/docs/special/2168180.html",
+        "note": "展会"
+      },
+      {
+        "id": "9be238596eba",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/9be238596eba.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/312/001.jpg",
+        "title": "【#メガミデバイス】「Blade Kyrias」シリーズより「クリード（信条・教義）」などの原型が公開",
+        "orig_title": "【#メガミデバイス】「Blade Kyrias」シリーズより「クリード（信条・教義）」などの原型が公開",
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2168312.html",
+        "note": "原型"
+      },
+      {
+        "id": "3d081cd7357a",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/3d081cd7357a.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/295/001.jpg",
+        "title": "【#メガミデバイス】「デザイアメイデン メディック」の2/1スケールフィギュア原型が公開コトコレ2027年にて原型公開予定",
+        "orig_title": "【#メガミデバイス】「デザイアメイデン メディック」の2/1スケールフィギュア原型が公開コトコレ2027年にて原型公開予定",
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2168295.html",
+        "note": "原型"
+      },
+      {
+        "id": "a44d53a5f079",
+        "src": "Hobby Japan Web",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/a44d53a5f079.webp",
+        "img": "https://hjweb.jp/wp-content/uploads/2026/12/DSF5636.jpg",
+        "title": "【特集作例展示中】「RX-78GP01 ガンダム試作１号機（ゼフィランサス）」「RX-78GP02A ガンダム試作２号機（サイサリス）」など、月刊ホビージャパン2027年2月号の作例が大集結！【ヨドバシカメラ新宿西口本店 ゲーム館 2F】",
+        "orig_title": "【特集作例展示中】「RX-78GP01 ガンダム試作１号機（ゼフィランサス）」「RX-78GP02A ガンダム試作２号機（サイサリス）」など、月刊ホビージャパン2027年2月号の作例が大集結！【ヨドバシカメラ新宿西口本店 ゲーム館 2F】",
+        "url": "https://hjweb.jp/article/2931627/",
+        "note": "展会"
+      }
+    ]
+  },
+  "tips": [
+    "未来 7 天共 3 件商品截订，建议优先核对「预订」与「异动」视图。"
+  ]
+}
