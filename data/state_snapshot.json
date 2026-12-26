@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-26",
-  "updated": "2026-12-26 07:26",
+  "day": "2026-12-27",
+  "updated": "2026-12-27 06:16",
   "rows": {
     "HPOI/139055": {
       "source": "HPOI",
@@ -58611,11 +58611,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 502,
-      "wants": 92,
-      "preorders": 10,
+      "follows": 518,
+      "wants": 96,
+      "preorders": 11,
       "owned": 1,
-      "stats_date": "2026-12-26"
+      "stats_date": "2026-12-27"
     },
     "HPOI/141789": {
       "source": "HPOI",
@@ -61955,11 +61955,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 156,
-      "wants": 23,
+      "follows": 227,
+      "wants": 31,
       "preorders": 2,
       "owned": 0,
-      "stats_date": "2026-12-22"
+      "stats_date": "2026-12-27"
     },
     "HPOI/141832": {
       "source": "HPOI",
@@ -61978,7 +61978,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-22"
+      "stats_date": "2026-12-27"
     },
     "HPOI/141831": {
       "source": "HPOI",
@@ -61993,11 +61993,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-05",
-      "follows": 0,
+      "follows": 1,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-22"
+      "stats_date": "2026-12-27"
     },
     "HPOI/141830": {
       "source": "HPOI",
@@ -62012,11 +62012,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 2,
+      "follows": 4,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-22"
+      "stats_date": "2026-12-27"
     },
     "Sofmap/102084349": {
       "source": "Sofmap",
@@ -68045,7 +68045,7 @@
       "source": "HPOI",
       "id": "142145",
       "first_seen": "2026-12-25",
-      "name": "《JOJO的奇妙冒险 星尘斗士》伊奇手机支架",
+      "name": "JOJO的奇妙冒险 星尘斗士 伊奇手机支架",
       "maker": "TAiTO",
       "series": "JOJO的奇妙冒险 星尘斗士",
       "price": "",
@@ -68054,17 +68054,17 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2026-12",
-      "follows": 1,
+      "follows": 10,
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142144": {
       "source": "HPOI",
       "id": "142144",
       "first_seen": "2026-12-25",
-      "name": "jojo的奇妙冒险 不灭钻石 安杰罗岩 可修复存钱罐",
+      "name": "JOJO的奇妙冒险 不灭钻石 安杰罗岩 可修复存钱罐",
       "maker": "TAiTO",
       "series": "JOJO的奇妙冒险 不灭钻石",
       "price": "",
@@ -68073,11 +68073,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2026-12",
-      "follows": 2,
+      "follows": 9,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142142": {
       "source": "HPOI",
@@ -68092,11 +68092,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-06",
-      "follows": 2,
+      "follows": 9,
       "wants": 0,
-      "preorders": 0,
+      "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142129": {
       "source": "HPOI",
@@ -68111,11 +68111,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2026-12",
-      "follows": 1,
-      "wants": 0,
+      "follows": 2,
+      "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142126": {
       "source": "HPOI",
@@ -68134,7 +68134,7 @@
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142125": {
       "source": "HPOI",
@@ -68149,11 +68149,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 16,
-      "wants": 0,
+      "follows": 40,
+      "wants": 3,
       "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142123": {
       "source": "HPOI",
@@ -68168,11 +68168,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 33,
-      "wants": 4,
-      "preorders": 0,
+      "follows": 64,
+      "wants": 10,
+      "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142121": {
       "source": "HPOI",
@@ -68187,11 +68187,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-09",
-      "follows": 656,
-      "wants": 248,
-      "preorders": 81,
+      "follows": 730,
+      "wants": 275,
+      "preorders": 98,
       "owned": 6,
-      "stats_date": "2026-12-26"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142120": {
       "source": "HPOI",
@@ -68210,7 +68210,7 @@
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142119": {
       "source": "HPOI",
@@ -68229,7 +68229,7 @@
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142118": {
       "source": "HPOI",
@@ -68244,11 +68244,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2028-06",
-      "follows": 12,
-      "wants": 2,
-      "preorders": 0,
+      "follows": 35,
+      "wants": 9,
+      "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142117": {
       "source": "HPOI",
@@ -68263,11 +68263,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2026-12",
-      "follows": 0,
+      "follows": 2,
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142116": {
       "source": "HPOI",
@@ -68286,7 +68286,7 @@
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142115": {
       "source": "HPOI",
@@ -68305,7 +68305,7 @@
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142114": {
       "source": "HPOI",
@@ -68320,11 +68320,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-06",
-      "follows": 59,
-      "wants": 15,
+      "follows": 82,
+      "wants": 23,
       "preorders": 0,
-      "owned": 0,
-      "stats_date": "2026-12-25"
+      "owned": 1,
+      "stats_date": "2026-12-27"
     },
     "HPOI/142113": {
       "source": "HPOI",
@@ -68339,11 +68339,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-05",
-      "follows": 11,
+      "follows": 13,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142112": {
       "source": "HPOI",
@@ -68396,17 +68396,17 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 0,
+      "follows": 1,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142108": {
       "source": "HPOI",
       "id": "142108",
       "first_seen": "2026-12-25",
-      "name": "圣血天使战团长 帝国暗面执政王 但丁",
+      "name": "圣血天使战团长 帝国暗面执政王 但丁 配备终焉之斧和毁灭地狱火手枪",
       "maker": "JOYTOY暗源",
       "series": "",
       "price": "",
@@ -68415,11 +68415,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 1,
+      "follows": 0,
       "wants": 0,
       "preorders": 0,
       "owned": 2,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142107": {
       "source": "HPOI",
@@ -68453,11 +68453,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 0,
+      "follows": 1,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142105": {
       "source": "HPOI",
@@ -68472,11 +68472,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 1,
+      "follows": 2,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142104": {
       "source": "HPOI",
@@ -68491,11 +68491,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 1,
-      "wants": 0,
+      "follows": 0,
+      "wants": 1,
       "preorders": 0,
-      "owned": 1,
-      "stats_date": "2026-12-25"
+      "owned": 3,
+      "stats_date": "2026-12-27"
     },
     "HPOI/142103": {
       "source": "HPOI",
@@ -68511,10 +68511,10 @@
       "preorder_end": "",
       "release": "未知",
       "follows": 1,
-      "wants": 0,
-      "preorders": 1,
-      "owned": 0,
-      "stats_date": "2026-12-25"
+      "wants": 1,
+      "preorders": 2,
+      "owned": 1,
+      "stats_date": "2026-12-27"
     },
     "HPOI/142102": {
       "source": "HPOI",
@@ -68529,11 +68529,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 0,
+      "follows": 1,
       "wants": 0,
-      "preorders": 0,
-      "owned": 0,
-      "stats_date": "2026-12-25"
+      "preorders": 1,
+      "owned": 1,
+      "stats_date": "2026-12-27"
     },
     "HPOI/142101": {
       "source": "HPOI",
@@ -68548,11 +68548,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 1,
-      "wants": 0,
+      "follows": 0,
+      "wants": 1,
       "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142100": {
       "source": "HPOI",
@@ -68571,7 +68571,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142099": {
       "source": "HPOI",
@@ -68590,7 +68590,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142097": {
       "source": "HPOI",
@@ -68605,11 +68605,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 0,
+      "follows": 1,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142096": {
       "source": "HPOI",
@@ -68643,11 +68643,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-10",
-      "follows": 25,
-      "wants": 2,
-      "preorders": 1,
+      "follows": 35,
+      "wants": 6,
+      "preorders": 3,
       "owned": 1,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142093": {
       "source": "HPOI",
@@ -68662,11 +68662,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-12",
-      "follows": 120,
-      "wants": 34,
-      "preorders": 3,
+      "follows": 165,
+      "wants": 42,
+      "preorders": 4,
       "owned": 1,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142089": {
       "source": "HPOI",
@@ -68681,11 +68681,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 103,
-      "wants": 17,
+      "follows": 128,
+      "wants": 25,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142087": {
       "source": "HPOI",
@@ -68700,11 +68700,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-05",
-      "follows": 0,
-      "wants": 0,
+      "follows": 1,
+      "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142086": {
       "source": "HPOI",
@@ -68723,7 +68723,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142085": {
       "source": "HPOI",
@@ -68738,11 +68738,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2028年第一季度",
-      "follows": 8,
+      "follows": 11,
       "wants": 7,
-      "preorders": 4,
+      "preorders": 7,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "HPOI/142084": {
       "source": "HPOI",
@@ -68757,11 +68757,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2028年第一季度",
-      "follows": 2,
-      "wants": 3,
-      "preorders": 3,
+      "follows": 5,
+      "wants": 5,
+      "preorders": 5,
       "owned": 0,
-      "stats_date": "2026-12-25"
+      "stats_date": "2026-12-27"
     },
     "GoodSmile/1144771": {
       "source": "GoodSmile",
@@ -73284,9 +73284,187 @@
       "preorders": 0,
       "owned": 0,
       "stats_date": ""
+    },
+    "HPOI/142228": {
+      "source": "HPOI",
+      "id": "142228",
+      "first_seen": "2026-12-27",
+      "name": "MINI系列 明日方舟 阿米娅 溶溶月",
+      "maker": "明日方舟朝陇山",
+      "series": "明日方舟",
+      "price": "198",
+      "currency": "CNY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-07",
+      "follows": 10,
+      "wants": 4,
+      "preorders": 5,
+      "owned": 0,
+      "stats_date": "2026-12-27"
+    },
+    "HPOI/142221": {
+      "source": "HPOI",
+      "id": "142221",
+      "first_seen": "2026-12-27",
+      "name": "黑客帝国2：重装上阵 崔妮蒂",
+      "maker": "INART",
+      "series": "黑客帝国",
+      "price": "1880",
+      "currency": "CNY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2028年第一季度",
+      "follows": 7,
+      "wants": 1,
+      "preorders": 0,
+      "owned": 1,
+      "stats_date": "2026-12-27"
+    },
+    "HPOI/142217": {
+      "source": "HPOI",
+      "id": "142217",
+      "first_seen": "2026-12-27",
+      "name": "航海王 伊姆大人 伊姆套娃",
+      "maker": "BANPRESTO",
+      "series": "航海王",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-06",
+      "follows": 4,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-27"
+    },
+    "Sofmap/102040628": {
+      "source": "Sofmap",
+      "id": "102040628",
+      "first_seen": "2026-12-27",
+      "name": "塗装済み完成品 1/7 アークナイツ：エンドフィールド イヴォンヌ 【sof001】",
+      "maker": "MYETHOS",
+      "series": "",
+      "price": "42350",
+      "currency": "JPY",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Sofmap/102473206": {
+      "source": "Sofmap",
+      "id": "102473206",
+      "first_seen": "2026-12-27",
+      "name": "薬屋のひとりごと シーズン3 ブラインドボックス【単品】",
+      "maker": "グッドスマイルカンパニー",
+      "series": "",
+      "price": "2156",
+      "currency": "JPY",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Sofmap/102473196": {
+      "source": "Sofmap",
+      "id": "102473196",
+      "first_seen": "2026-12-27",
+      "name": "超像可動 北斗の拳 シュウ",
+      "maker": "メディコスエンタテイメント",
+      "series": "",
+      "price": "10340",
+      "currency": "JPY",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
     }
   },
   "products": {
+    "Sofmap/102040628": {
+      "k": "Sofmap/102040628",
+      "keys": [
+        "Sofmap/102040628"
+      ],
+      "day": "2026-12-27",
+      "name": "アークナイツ：エンドフィールド イヴォンヌ 【sof001】",
+      "cny": 1745,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142228": {
+      "k": "HPOI/142228",
+      "keys": [
+        "HPOI/142228"
+      ],
+      "day": "2026-12-27",
+      "name": "MINI系列 明日方舟 阿米娅 溶溶月",
+      "cny": 198,
+      "pe": "",
+      "rel": "2027-07",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 33,
+      "buzz": 33
+    },
+    "HPOI/142221": {
+      "k": "HPOI/142221",
+      "keys": [
+        "HPOI/142221"
+      ],
+      "day": "2026-12-27",
+      "name": "黑客帝国2：重装上阵 崔妮蒂",
+      "cny": 1880,
+      "pe": "",
+      "rel": "2028-03",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 11,
+      "buzz": 11
+    },
+    "HPOI/142217": {
+      "k": "HPOI/142217",
+      "keys": [
+        "HPOI/142217"
+      ],
+      "day": "2026-12-27",
+      "name": "航海王 伊姆大人 伊姆套娃",
+      "cny": null,
+      "pe": "",
+      "rel": "2027-06",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 4,
+      "buzz": 4
+    },
     "Solaris/15718089850923": {
       "k": "Solaris/15718089850923",
       "keys": [
@@ -74548,23 +74726,6 @@
       "heat": 0,
       "buzz": 106
     },
-    "TokyoFigure/1801": {
-      "k": "TokyoFigure/1801",
-      "keys": [
-        "TokyoFigure/1801",
-        "NinNinGame/277275"
-      ],
-      "day": "2026-12-25",
-      "name": "ソフィア・F・シャーリング メカ逆バニーVer.",
-      "cny": 1314,
-      "pe": "2027-02-26",
-      "rel": "2028-06",
-      "cov": 2,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 43
-    },
     "Sofmap/102473214": {
       "k": "Sofmap/102473214",
       "keys": [
@@ -74913,15 +75074,15 @@
         "HPOI/142145"
       ],
       "day": "2026-12-25",
-      "name": "《JOJO的奇妙冒险 星尘斗士》伊奇手机支架",
+      "name": "JOJO的奇妙冒险 星尘斗士 伊奇手机支架",
       "cny": null,
       "pe": "",
       "rel": "2026-12",
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 3,
-      "buzz": 3
+      "heat": 12,
+      "buzz": 12
     },
     "HPOI/142144": {
       "k": "HPOI/142144",
@@ -74929,15 +75090,15 @@
         "HPOI/142144"
       ],
       "day": "2026-12-25",
-      "name": "jojo的奇妙冒险 不灭钻石 安杰罗岩 可修复存钱罐",
+      "name": "JOJO的奇妙冒险 不灭钻石 安杰罗岩 可修复存钱罐",
       "cny": null,
       "pe": "",
       "rel": "2026-12",
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 2,
-      "buzz": 2
+      "heat": 9,
+      "buzz": 9
     },
     "HPOI/142142": {
       "k": "HPOI/142142",
@@ -74952,8 +75113,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 2,
-      "buzz": 2
+      "heat": 12,
+      "buzz": 12
     },
     "HPOI/142129": {
       "k": "HPOI/142129",
@@ -74968,8 +75129,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 1
+      "heat": 4,
+      "buzz": 4
     },
     "HPOI/142126": {
       "k": "HPOI/142126",
@@ -75000,8 +75161,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 19,
-      "buzz": 19
+      "heat": 49,
+      "buzz": 49
     },
     "HPOI/142123": {
       "k": "HPOI/142123",
@@ -75016,8 +75177,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 41,
-      "buzz": 41
+      "heat": 87,
+      "buzz": 87
     },
     "HPOI/142121": {
       "k": "HPOI/142121",
@@ -75032,8 +75193,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1407,
-      "buzz": 1407
+      "heat": 1586,
+      "buzz": 1586
     },
     "HPOI/142120": {
       "k": "HPOI/142120",
@@ -75070,18 +75231,20 @@
     "HPOI/142118": {
       "k": "HPOI/142118",
       "keys": [
-        "HPOI/142118"
+        "HPOI/142118",
+        "TokyoFigure/1801",
+        "NinNinGame/277275"
       ],
       "day": "2026-12-25",
       "name": "兔女郎服装计划 索菲亚 机甲逆兔女郎",
-      "cny": 1199,
-      "pe": "",
+      "cny": 1314,
+      "pe": "2027-02-26",
       "rel": "2028-06",
-      "cov": 1,
+      "cov": 3,
       "sold": 0,
-      "low": 0,
-      "heat": 16,
-      "buzz": 16
+      "low": 1,
+      "heat": 56,
+      "buzz": 117
     },
     "HPOI/142117": {
       "k": "HPOI/142117",
@@ -75096,8 +75259,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 2,
-      "buzz": 2
+      "heat": 4,
+      "buzz": 4
     },
     "HPOI/142116": {
       "k": "HPOI/142116",
@@ -75145,8 +75308,8 @@
       "cov": 2,
       "sold": 0,
       "low": 1,
-      "heat": 89,
-      "buzz": 132
+      "heat": 130,
+      "buzz": 173
     },
     "HPOI/142113": {
       "k": "HPOI/142113",
@@ -75161,8 +75324,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 11,
-      "buzz": 11
+      "heat": 13,
+      "buzz": 13
     },
     "HPOI/142112": {
       "k": "HPOI/142112",
@@ -75209,8 +75372,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 0,
-      "buzz": 0
+      "heat": 1,
+      "buzz": 1
     },
     "HPOI/142108": {
       "k": "HPOI/142108",
@@ -75218,15 +75381,15 @@
         "HPOI/142108"
       ],
       "day": "2026-12-25",
-      "name": "圣血天使战团长 帝国暗面执政王 但丁",
+      "name": "圣血天使战团长 帝国暗面执政王 但丁 配备终焉之斧和毁灭地狱火手枪",
       "cny": null,
       "pe": "",
       "rel": "",
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 5,
-      "buzz": 5
+      "heat": 4,
+      "buzz": 4
     },
     "HPOI/142107": {
       "k": "HPOI/142107",
@@ -75257,8 +75420,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 0,
-      "buzz": 0
+      "heat": 1,
+      "buzz": 1
     },
     "HPOI/142105": {
       "k": "HPOI/142105",
@@ -75273,8 +75436,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 1
+      "heat": 2,
+      "buzz": 2
     },
     "HPOI/142104": {
       "k": "HPOI/142104",
@@ -75289,8 +75452,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 3,
-      "buzz": 3
+      "heat": 8,
+      "buzz": 8
     },
     "HPOI/142103": {
       "k": "HPOI/142103",
@@ -75305,8 +75468,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 4,
-      "buzz": 4
+      "heat": 11,
+      "buzz": 11
     },
     "HPOI/142102": {
       "k": "HPOI/142102",
@@ -75321,8 +75484,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 0,
-      "buzz": 0
+      "heat": 6,
+      "buzz": 6
     },
     "HPOI/142101": {
       "k": "HPOI/142101",
@@ -75337,8 +75500,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 4,
-      "buzz": 4
+      "heat": 5,
+      "buzz": 5
     },
     "HPOI/142100": {
       "k": "HPOI/142100",
@@ -75385,8 +75548,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 0,
-      "buzz": 0
+      "heat": 1,
+      "buzz": 1
     },
     "HPOI/142096": {
       "k": "HPOI/142096",
@@ -75418,8 +75581,8 @@
       "cov": 2,
       "sold": 1,
       "low": 0,
-      "heat": 34,
-      "buzz": 97
+      "heat": 58,
+      "buzz": 121
     },
     "HPOI/142093": {
       "k": "HPOI/142093",
@@ -75434,8 +75597,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 199,
-      "buzz": 199
+      "heat": 263,
+      "buzz": 263
     },
     "HPOI/142089": {
       "k": "HPOI/142089",
@@ -75450,8 +75613,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 137,
-      "buzz": 137
+      "heat": 178,
+      "buzz": 178
     },
     "HPOI/142087": {
       "k": "HPOI/142087",
@@ -75466,8 +75629,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 0,
-      "buzz": 0
+      "heat": 3,
+      "buzz": 3
     },
     "HPOI/142086": {
       "k": "HPOI/142086",
@@ -75498,8 +75661,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 34,
-      "buzz": 34
+      "heat": 46,
+      "buzz": 46
     },
     "HPOI/142084": {
       "k": "HPOI/142084",
@@ -75514,8 +75677,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 17,
-      "buzz": 17
+      "heat": 30,
+      "buzz": 30
     },
     "HLJ/QSQ84355": {
       "k": "HLJ/QSQ84355",
@@ -79187,8 +79350,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 208,
-      "buzz": 208
+      "heat": 295,
+      "buzz": 295
     },
     "HPOI/141832": {
       "k": "HPOI/141832",
@@ -79197,7 +79360,7 @@
       ],
       "day": "2026-12-20",
       "name": "快杰狮子丸 狮子丸 复古软胶",
-      "cny": 684,
+      "cny": 680,
       "pe": "",
       "rel": "2027-03",
       "cov": 1,
@@ -79219,8 +79382,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 0,
-      "buzz": 0
+      "heat": 1,
+      "buzz": 1
     },
     "HPOI/141830": {
       "k": "HPOI/141830",
@@ -79235,8 +79398,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 2,
-      "buzz": 2
+      "heat": 4,
+      "buzz": 4
     },
     "Solaris/15680668237867": {
       "k": "Solaris/15680668237867",
@@ -80048,8 +80211,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 718,
-      "buzz": 718
+      "heat": 745,
+      "buzz": 745
     },
     "HPOI/141789": {
       "k": "HPOI/141789",
@@ -82135,6 +82298,25 @@
       "heat": 16,
       "buzz": 16
     },
+    "Sofmap/102473196": {
+      "k": "Sofmap/102473196",
+      "keys": [
+        "Sofmap/102473196",
+        "HobbyGenki/108433",
+        "NinNinGame/275474",
+        "Solaris/15692838371371"
+      ],
+      "day": "2026-12-16",
+      "name": "超像可動 北斗の拳 シュウ",
+      "cny": 426,
+      "pe": "",
+      "rel": "2027-07",
+      "cov": 4,
+      "sold": 2,
+      "low": 0,
+      "heat": 0,
+      "buzz": 144
+    },
     "Sofmap/102473192": {
       "k": "Sofmap/102473192",
       "keys": [
@@ -82297,24 +82479,6 @@
       "low": 0,
       "heat": 0,
       "buzz": 0
-    },
-    "HobbyGenki/108433": {
-      "k": "HobbyGenki/108433",
-      "keys": [
-        "HobbyGenki/108433",
-        "NinNinGame/275474",
-        "Solaris/15692838371371"
-      ],
-      "day": "2026-12-16",
-      "name": "Super Action Statue Shu Fist of the North Star (Hokuto no Ken) Action Figure",
-      "cny": 375,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 3,
-      "sold": 2,
-      "low": 0,
-      "heat": 0,
-      "buzz": 126
     },
     "HPOI/141650": {
       "k": "HPOI/141650",
@@ -87513,18 +87677,19 @@
     "GoodSmile/1148236": {
       "k": "GoodSmile/1148236",
       "keys": [
-        "GoodSmile/1148236"
+        "GoodSmile/1148236",
+        "Sofmap/102473206"
       ],
       "day": "2026-12-10",
       "name": "薬屋のひとりごとシーズン３ - ブラインドボックス",
       "cny": 89,
       "pe": "2027-01-13",
-      "rel": "",
-      "cov": 1,
+      "rel": "2027-05",
+      "cov": 2,
       "sold": 0,
       "low": 0,
       "heat": 0,
-      "buzz": 0
+      "buzz": 18
     },
     "GoodSmile/1148235": {
       "k": "GoodSmile/1148235",
@@ -98139,862 +98304,6 @@
       "heat": 0,
       "buzz": 106
     },
-    "TokyoFigure/1755": {
-      "k": "TokyoFigure/1755",
-      "keys": [
-        "TokyoFigure/1755"
-      ],
-      "day": "2026-11-27",
-      "name": "アルティメットプレミアムマスターライン 『NINJA GAIDEN 4』 リュウ・ハヤブサ DX版",
-      "cny": 12640,
-      "pe": "2026-12-21",
-      "rel": "2028-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "TokyoFigure/1754": {
-      "k": "TokyoFigure/1754",
-      "keys": [
-        "TokyoFigure/1754"
-      ],
-      "day": "2026-11-27",
-      "name": "アルティメットプレミアムマスターライン 『NINJA GAIDEN 4』 リュウ・ハヤブサ",
-      "cny": 11235,
-      "pe": "2026-12-21",
-      "rel": "2028-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "TokyoFigure/1753": {
-      "k": "TokyoFigure/1753",
-      "keys": [
-        "TokyoFigure/1753"
-      ],
-      "day": "2026-11-27",
-      "name": "アルティメットプレミアムマスターライン バットマン（コミック） バットマン VS クレイフェイス",
-      "cny": 14045,
-      "pe": "2026-12-15",
-      "rel": "2028-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "TokyoFigure/1752": {
-      "k": "TokyoFigure/1752",
-      "keys": [
-        "TokyoFigure/1752"
-      ],
-      "day": "2026-11-27",
-      "name": "レガシーミュージアムコレクション ジュラシック・パークⅢ スピノサウルス 1/6 scale",
-      "cny": 18985,
-      "pe": "2026-12-14",
-      "rel": "2028-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "TokyoFigure/1751": {
-      "k": "TokyoFigure/1751",
-      "keys": [
-        "TokyoFigure/1751"
-      ],
-      "day": "2026-11-27",
-      "name": "リアルエリートマスターライン バットマン（コミック） Mr.フリーズ ハート・オブ・アイス (Design by Carlos D'Anda)",
-      "cny": 19664,
-      "pe": "2026-11-30",
-      "rel": "2028-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "TokyoFigure/1740": {
-      "k": "TokyoFigure/1740",
-      "keys": [
-        "TokyoFigure/1740"
-      ],
-      "day": "2026-11-27",
-      "name": "アルティメットプレミアムマスターライン 劇場版『チェンソーマン レゼ篇』 レゼ／ボム DX版",
-      "cny": 9830,
-      "pe": "2026-12-08",
-      "rel": "2028-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "TokyoFigure/1739": {
-      "k": "TokyoFigure/1739",
-      "keys": [
-        "TokyoFigure/1739"
-      ],
-      "day": "2026-11-27",
-      "name": "アルティメットプレミアムマスターライン 劇場版『チェンソーマン レゼ篇』 レゼ／ボム",
-      "cny": 7745,
-      "pe": "2026-12-08",
-      "rel": "2028-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "TokyoFigure/1736": {
-      "k": "TokyoFigure/1736",
-      "keys": [
-        "TokyoFigure/1736"
-      ],
-      "day": "2026-11-27",
-      "name": "レガシーアート“三浦 建太郎” ベルセルク グリフィス 1/4 スケール",
-      "cny": 8606,
-      "pe": "2026-12-07",
-      "rel": "2028-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "TokyoFigure/1735": {
-      "k": "TokyoFigure/1735",
-      "keys": [
-        "TokyoFigure/1735"
-      ],
-      "day": "2026-11-27",
-      "name": "レガシーアート“三浦 建太郎” ベルセルク ガッツ 1/4 スケール",
-      "cny": 8606,
-      "pe": "2026-12-07",
-      "rel": "2028-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "TokyoFigure/1732": {
-      "k": "TokyoFigure/1732",
-      "keys": [
-        "TokyoFigure/1732"
-      ],
-      "day": "2026-11-27",
-      "name": "コンセプトマスターライン 劇場版『チェンソーマン レゼ篇』 チェンソーマン＆ビーム",
-      "cny": 11461,
-      "pe": "2026-11-17",
-      "rel": "2028-05",
-      "cov": 1,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 45
-    },
-    "TokyoFigure/1730": {
-      "k": "TokyoFigure/1730",
-      "keys": [
-        "TokyoFigure/1730"
-      ],
-      "day": "2026-11-27",
-      "name": "アルティメットプレミアムマスターライン ベルセルク スラン 胎海の娼姫",
-      "cny": 10057,
-      "pe": "2026-11-25",
-      "rel": "2028-05",
-      "cov": 1,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 45
-    },
-    "Solaris/15564403802155": {
-      "k": "Solaris/15564403802155",
-      "keys": [
-        "Solaris/15564403802155"
-      ],
-      "day": "2026-11-27",
-      "name": "Date A Live V - Hoshimiya Mukuro - Summer Dress, 12 Shuunen Kinen",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564400885803": {
-      "k": "Solaris/15564400885803",
-      "keys": [
-        "Solaris/15564400885803"
-      ],
-      "day": "2026-11-27",
-      "name": "Goddess of Victory: Nikke - Helm - Noodle Stopper Figure - Post-Shower Moment",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564398755883": {
-      "k": "Solaris/15564398755883",
-      "keys": [
-        "Solaris/15564398755883"
-      ],
-      "day": "2026-11-27",
-      "name": "K-ON! - Akiyama Mio - BiCute Dark",
-      "cny": 241,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564396134443": {
-      "k": "Solaris/15564396134443",
-      "keys": [
-        "Solaris/15564396134443"
-      ],
-      "day": "2026-11-27",
-      "name": "Umamusume: Pretty Derby - Lucky Lilac - Noodle Stopper Figure",
-      "cny": 241,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564394201131": {
-      "k": "Solaris/15564394201131",
-      "keys": [
-        "Solaris/15564394201131"
-      ],
-      "day": "2026-11-27",
-      "name": "Marriage Toxin - Kinosaki Mei - Glitter & Glamours - Special Color Ver.",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564392136747": {
-      "k": "Solaris/15564392136747",
-      "keys": [
-        "Solaris/15564392136747"
-      ],
-      "day": "2026-11-27",
-      "name": "Shimura Ken",
-      "cny": 185,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564388892715": {
-      "k": "Solaris/15564388892715",
-      "keys": [
-        "Solaris/15564388892715"
-      ],
-      "day": "2026-11-27",
-      "name": "Naruto Shippuuden - Uzumaki Naruto - Vibration Stars - VII",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564384862251": {
-      "k": "Solaris/15564384862251",
-      "keys": [
-        "Solaris/15564384862251"
-      ],
-      "day": "2026-11-27",
-      "name": "Ranma 1/2 - P-Chan - Saotome Ranma - Relax Time",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564350160939": {
-      "k": "Solaris/15564350160939",
-      "keys": [
-        "Solaris/15564350160939"
-      ],
-      "day": "2026-11-27",
-      "name": "Monogatari Series - Ononoki Yotsugi - BiCute Bunnies",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564324274219": {
-      "k": "Solaris/15564324274219",
-      "keys": [
-        "Solaris/15564324274219"
-      ],
-      "day": "2026-11-27",
-      "name": "Kuppi Ramune - Piapro Characters - Hatsune Miku - Hatsune Miku x Kuppi Ramune - Muchute",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564289081387": {
-      "k": "Solaris/15564289081387",
-      "keys": [
-        "Solaris/15564289081387"
-      ],
-      "day": "2026-11-27",
-      "name": "Hunter × Hunter - Pakunoda - Noodle Stopper Figure",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564287836203": {
-      "k": "Solaris/15564287836203",
-      "keys": [
-        "Solaris/15564287836203"
-      ],
-      "day": "2026-11-27",
-      "name": "Hunter × Hunter - Kuroro Lucilfer - Noodle Stopper Figure - Vol.2",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564284723243": {
-      "k": "Solaris/15564284723243",
-      "keys": [
-        "Solaris/15564284723243"
-      ],
-      "day": "2026-11-27",
-      "name": "To LOVEru Darkness - Lala Satalin Deviluke - BiCute Bunnies",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15564265095211": {
-      "k": "Solaris/15564265095211",
-      "keys": [
-        "Solaris/15564265095211"
-      ],
-      "day": "2026-11-27",
-      "name": "Konjiki no Gash Bell!! - Kyanchome - Muchute",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Solaris/15562437197867": {
-      "k": "Solaris/15562437197867",
-      "keys": [
-        "Solaris/15562437197867"
-      ],
-      "day": "2026-11-27",
-      "name": "Piapro Characters - Hatsune Miku - nazoQ Sakura Miku Series - Noodle Stopper Figure",
-      "cny": 312,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Sofmap/102462996": {
-      "k": "Sofmap/102462996",
-      "keys": [
-        "Sofmap/102462996",
-        "HLJ/UNC71852",
-        "HobbyGenki/108589",
-        "Solaris/15571384041515"
-      ],
-      "day": "2026-11-27",
-      "name": "Hdge technical statue No.13 石灰詩絵美 シーエ セーラー服ver",
-      "cny": 906,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 4,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 114
-    },
-    "Sofmap/102462982": {
-      "k": "Sofmap/102462982",
-      "keys": [
-        "Sofmap/102462982",
-        "HLJ/UNC71851",
-        "HobbyGenki/108590",
-        "Solaris/15571390562347",
-        "Figuya/ca-calra-prisoner-and-paper-plane-version-hdge-no-12-re-release"
-      ],
-      "day": "2026-11-27",
-      "name": "Hdge technical statue No.12 シーエ・カルラ（骸音シーエ 囚人と紙飛行機ver）",
-      "cny": 943,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 5,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 132
-    },
-    "Sofmap/102462935": {
-      "k": "Sofmap/102462935",
-      "keys": [
-        "Sofmap/102462935",
-        "HLJ/ALT20837",
-        "HobbyGenki/106598",
-        "NinNinGame/271696",
-        "Solaris/15571377160235"
-      ],
-      "day": "2026-11-27",
-      "name": "ウマ娘 プリティーダービー オルフェーヴル",
-      "cny": 1215,
-      "pe": "",
-      "rel": "2028-01",
-      "cov": 5,
-      "sold": 1,
-      "low": 1,
-      "heat": 0,
-      "buzz": 142
-    },
-    "Sofmap/102455562": {
-      "k": "Sofmap/102455562",
-      "keys": [
-        "Sofmap/102455562",
-        "HLJ/KBYPV-475",
-        "Solaris/15562467180587"
-      ],
-      "day": "2026-11-27",
-      "name": "超かぐや姫！ かぐや",
-      "cny": 1088,
-      "pe": "",
-      "rel": "2027-10",
-      "cov": 3,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 81
-    },
-    "Sofmap/102451389": {
-      "k": "Sofmap/102451389",
-      "keys": [
-        "Sofmap/102451389",
-        "HLJ/MDC85990",
-        "HobbyGenki/106640",
-        "Solaris/15571372834859"
-      ],
-      "day": "2026-11-27",
-      "name": "お兄ちゃんはおしまい！ 緒山まひろ ワンピースVer.～大人な下着に挑戦！～",
-      "cny": 1042,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 4,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 99
-    },
-    "Sofmap/102451387": {
-      "k": "Sofmap/102451387",
-      "keys": [
-        "Sofmap/102451387"
-      ],
-      "day": "2026-11-27",
-      "name": "nazoQ ぬーどるストッパーフィギュア 桜ミク【単品】",
-      "cny": 59,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Sofmap/102451360": {
-      "k": "Sofmap/102451360",
-      "keys": [
-        "Sofmap/102451360"
-      ],
-      "day": "2026-11-27",
-      "name": "PalVerse（パルバース） 鋼の錬金術師 FULLMETAL ALCHEMIST【単品】",
-      "cny": 50,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Sofmap/102451320": {
-      "k": "Sofmap/102451320",
-      "keys": [
-        "Sofmap/102451320",
-        "HLJ/MDC85992",
-        "HobbyGenki/106638",
-        "NinNinGame/271477",
-        "NinNinGame/271476",
-        "Solaris/15562463871019"
-      ],
-      "day": "2026-11-27",
-      "name": "劇場版「Fate/kaleid liner プリズマ☆イリヤ Licht 名前の無い少女」 クロエ・フォン・アインツベルン",
-      "cny": 1110,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 6,
-      "sold": 1,
-      "low": 1,
-      "heat": 0,
-      "buzz": 160
-    },
-    "NinNinGame/271890": {
-      "k": "NinNinGame/271890",
-      "keys": [
-        "NinNinGame/271890"
-      ],
-      "day": "2026-11-27",
-      "name": "Ultra Action Trooper: Xuanwu 1/144 - Black Ver. Plastic Model",
-      "cny": 121,
-      "pe": "",
-      "rel": "2027-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271889": {
-      "k": "NinNinGame/271889",
-      "keys": [
-        "NinNinGame/271889"
-      ],
-      "day": "2026-11-27",
-      "name": "Ultra Action Trooper: Xuanwu 1/144 - White Ver. Plastic Model",
-      "cny": 121,
-      "pe": "",
-      "rel": "2027-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271888": {
-      "k": "NinNinGame/271888",
-      "keys": [
-        "NinNinGame/271888"
-      ],
-      "day": "2026-11-27",
-      "name": "Ultra Action Trooper: Xuanwu 1/144 - Red Ver. Plastic Model",
-      "cny": 121,
-      "pe": "",
-      "rel": "2027-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271887": {
-      "k": "NinNinGame/271887",
-      "keys": [
-        "NinNinGame/271887"
-      ],
-      "day": "2026-11-27",
-      "name": "Ultra Action Trooper: Xuanwu 1/144 - Green Ver. Plastic Model",
-      "cny": 121,
-      "pe": "",
-      "rel": "2027-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271886": {
-      "k": "NinNinGame/271886",
-      "keys": [
-        "NinNinGame/271886"
-      ],
-      "day": "2026-11-27",
-      "name": "Ultra Action Trooper: Xuanwu 1/144 - Gray Ver. Plastic Model",
-      "cny": 121,
-      "pe": "",
-      "rel": "2027-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271885": {
-      "k": "NinNinGame/271885",
-      "keys": [
-        "NinNinGame/271885"
-      ],
-      "day": "2026-11-27",
-      "name": "Ultra Action Trooper: Xuanwu 1/144 - Brown Ver. Plastic Model",
-      "cny": 121,
-      "pe": "",
-      "rel": "2027-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271879": {
-      "k": "NinNinGame/271879",
-      "keys": [
-        "NinNinGame/271879"
-      ],
-      "day": "2026-11-27",
-      "name": "Vampirella 1/8 - José Gonzålez Edition Plastic Model",
-      "cny": 213,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271878": {
-      "k": "NinNinGame/271878",
-      "keys": [
-        "NinNinGame/271878"
-      ],
-      "day": "2026-11-27",
-      "name": "Tian Wei: Zephyros 1/144 - Plastic Model",
-      "cny": 128,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271848": {
-      "k": "NinNinGame/271848",
-      "keys": [
-        "NinNinGame/271848"
-      ],
-      "day": "2026-11-27",
-      "name": "Sonic the Hedgehog: Touma Edition - Soft Vinyl Figure Collection (Set of 10) (Limited + Bonus) [KDColle]",
-      "cny": 1015,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271741": {
-      "k": "NinNinGame/271741",
-      "keys": [
-        "NinNinGame/271741"
-      ],
-      "day": "2026-11-27",
-      "name": "BE@RBRICK / BEARBRICK Series 53 (24 Pack Box)",
-      "cny": 696,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 45
-    },
-    "NinNinGame/271713": {
-      "k": "NinNinGame/271713",
-      "keys": [
-        "NinNinGame/271713"
-      ],
-      "day": "2026-11-27",
-      "name": "Yu-Gi-Oh! Duel Monsters: Millenium Puzzle - Complete Edition (Limited Edition)",
-      "cny": 504,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271712": {
-      "k": "NinNinGame/271712",
-      "keys": [
-        "NinNinGame/271712"
-      ],
-      "day": "2026-11-27",
-      "name": "Yu-Gi-Oh! Duel Monsters: Millenium Eye - Complete Edition",
-      "cny": 312,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271709": {
-      "k": "NinNinGame/271709",
-      "keys": [
-        "NinNinGame/271709"
-      ],
-      "day": "2026-11-27",
-      "name": "SMP: Gekisou Sentai Carranger / Power Rangers Turbo - Victory Trailer (Limited Edition)",
-      "cny": 816,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271697": {
-      "k": "NinNinGame/271697",
-      "keys": [
-        "NinNinGame/271697"
-      ],
-      "day": "2026-11-27",
-      "name": "Transformers Shattered Glass: Ultra Magnus - Kuro Kara Kuri Action Figure (Limited Edition)",
-      "cny": 3543,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271676": {
-      "k": "NinNinGame/271676",
-      "keys": [
-        "NinNinGame/271676"
-      ],
-      "day": "2026-11-27",
-      "name": "The Dark Knight: Batman Cowl 1/1 - Life-Size Replica",
-      "cny": 8584,
-      "pe": "",
-      "rel": "2028-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/271318": {
-      "k": "NinNinGame/271318",
-      "keys": [
-        "NinNinGame/271318",
-        "Solaris/15562433462315"
-      ],
-      "day": "2026-11-27",
-      "name": "Original Character by Beruru: Rinrin Shimono 1/5 (Cast-Off)",
-      "cny": 1314,
-      "pe": "",
-      "rel": "2027-10",
-      "cov": 2,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 43
-    },
-    "NinNinGame/270356": {
-      "k": "NinNinGame/270356",
-      "keys": [
-        "NinNinGame/270356",
-        "Solaris/15562462396459"
-      ],
-      "day": "2026-11-27",
-      "name": "Original Character by Kaenuko: Miya-chan 1/6 - DX Ver. (Cast-Off With Bonus)",
-      "cny": 1441,
-      "pe": "",
-      "rel": "2027-11",
-      "cov": 2,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 43
-    },
-    "NinNinGame/270355": {
-      "k": "NinNinGame/270355",
-      "keys": [
-        "NinNinGame/270355",
-        "Solaris/15562460495915"
-      ],
-      "day": "2026-11-27",
-      "name": "Original Character by Kaenuko: Miya-chan 1/6 (Cast-Off With Bonus)",
-      "cny": 1250,
-      "pe": "",
-      "rel": "2027-11",
-      "cov": 2,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 43
-    },
     "Native/55130": {
       "k": "Native/55130",
       "keys": [
@@ -99090,1960 +98399,6 @@
       "low": 0,
       "heat": 0,
       "buzz": 0
-    },
-    "Native/54699": {
-      "k": "Native/54699",
-      "keys": [
-        "Native/54699"
-      ],
-      "day": "2026-11-27",
-      "name": "Blossom Bunny Wedding Ver.",
-      "cny": 1351,
-      "pe": "2026-12-16",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/54645": {
-      "k": "Native/54645",
-      "keys": [
-        "Native/54645"
-      ],
-      "day": "2026-11-27",
-      "name": "女月かえで メイドバニーVer.",
-      "cny": 1632,
-      "pe": "2026-12-23",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/54534": {
-      "k": "Native/54534",
-      "keys": [
-        "Native/54534"
-      ],
-      "day": "2026-11-27",
-      "name": "チアリーダー ユナちゃん",
-      "cny": 1632,
-      "pe": "2026-12-23",
-      "rel": "2027-08",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/54462": {
-      "k": "Native/54462",
-      "keys": [
-        "Native/54462"
-      ],
-      "day": "2026-11-27",
-      "name": "黒田光 illustrator：まんの",
-      "cny": 1722,
-      "pe": "2026-11-30",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/54407": {
-      "k": "Native/54407",
-      "keys": [
-        "Native/54407"
-      ],
-      "day": "2026-11-27",
-      "name": "黒羽さき ダイナーVer.",
-      "cny": 1632,
-      "pe": "2026-12-16",
-      "rel": "2027-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/54317": {
-      "k": "Native/54317",
-      "keys": [
-        "Native/54317"
-      ],
-      "day": "2026-11-27",
-      "name": "聖娼年ジャンヌくん",
-      "cny": 1586,
-      "pe": "2026-12-16",
-      "rel": "2027-10",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/54183": {
-      "k": "Native/54183",
-      "keys": [
-        "Native/54183"
-      ],
-      "day": "2026-11-27",
-      "name": "comicアンスリウムVol.132 カバーガール『姉体験女学寮』 桜家 真昼 illustration by みちきんぐ",
-      "cny": 1813,
-      "pe": "2026-10-28",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/54136": {
-      "k": "Native/54136",
-      "keys": [
-        "Native/54136"
-      ],
-      "day": "2026-11-27",
-      "name": "comicアンスリウムVol.131 カバーガール『性活週間』日奈森 絢夏 illustration by みちきんぐ",
-      "cny": 1813,
-      "pe": "2026-10-28",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/54057": {
-      "k": "Native/54057",
-      "keys": [
-        "Native/54057"
-      ],
-      "day": "2026-11-27",
-      "name": "一夜ちゃん 水着Ver.",
-      "cny": 408,
-      "pe": "2026-11-25",
-      "rel": "2027-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/53879": {
-      "k": "Native/53879",
-      "keys": [
-        "Native/53879"
-      ],
-      "day": "2026-11-27",
-      "name": "【幻影の対魔忍】水城不知火",
-      "cny": 2266,
-      "pe": "2026-11-12",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/52322": {
-      "k": "Native/52322",
-      "keys": [
-        "Native/52322"
-      ],
-      "day": "2026-11-27",
-      "name": "辻中みほ 純心ver.",
-      "cny": 1224,
-      "pe": "2026-07-22",
-      "rel": "2026-09",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 15
-    },
-    "Native/52185": {
-      "k": "Native/52185",
-      "keys": [
-        "Native/52185"
-      ],
-      "day": "2026-11-27",
-      "name": "メリー・サルバトール",
-      "cny": 1496,
-      "pe": "2026-08-17",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/52052": {
-      "k": "Native/52052",
-      "keys": [
-        "Native/52052"
-      ],
-      "day": "2026-11-27",
-      "name": "ヴラドくん",
-      "cny": 1813,
-      "pe": "2026-07-28",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/51810": {
-      "k": "Native/51810",
-      "keys": [
-        "Native/51810"
-      ],
-      "day": "2026-11-27",
-      "name": "『僕は梅田さんに逆らえない』梅田 あすか",
-      "cny": 1813,
-      "pe": "2026-07-15",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/51605": {
-      "k": "Native/51605",
-      "keys": [
-        "Native/51605"
-      ],
-      "day": "2026-11-27",
-      "name": "朝比奈あかり 地雷系ピンクver.",
-      "cny": 1065,
-      "pe": "2026-06-12",
-      "rel": "2026-09",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/51530": {
-      "k": "Native/51530",
-      "keys": [
-        "Native/51530"
-      ],
-      "day": "2026-11-27",
-      "name": "高梨天羽 illustrator Blue_Gk",
-      "cny": 1813,
-      "pe": "2026-06-12",
-      "rel": "2026-09",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/51454": {
-      "k": "Native/51454",
-      "keys": [
-        "Native/51454"
-      ],
-      "day": "2026-11-27",
-      "name": "花嫁心美",
-      "cny": 1314,
-      "pe": "2026-06-24",
-      "rel": "2027-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Native/51269": {
-      "k": "Native/51269",
-      "keys": [
-        "Native/51269"
-      ],
-      "day": "2026-11-27",
-      "name": "椎名千鶴 褐色DXver.",
-      "cny": 1269,
-      "pe": "2026-06-10",
-      "rel": "2026-09",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "MegaHobby/6193": {
-      "k": "MegaHobby/6193",
-      "keys": [
-        "MegaHobby/6193"
-      ],
-      "day": "2026-11-27",
-      "name": "VAKIT 機動戦士ガンダム ジオンの再興 ドワッジG型",
-      "cny": 363,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "MegaHobby/6188": {
-      "k": "MegaHobby/6188",
-      "keys": [
-        "MegaHobby/6188"
-      ],
-      "day": "2026-11-27",
-      "name": "るかっぷ ダンガンロンパ 希望の学園と絶望の高校生 苗木誠",
-      "cny": 204,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "MegaHobby/6184": {
-      "k": "MegaHobby/6184",
-      "keys": [
-        "MegaHobby/6184"
-      ],
-      "day": "2026-11-27",
-      "name": "るかっぷ 崩壊：スターレイル カフカ",
-      "cny": 267,
-      "pe": "",
-      "rel": "2027-09",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "MegaHobby/6183": {
-      "k": "MegaHobby/6183",
-      "keys": [
-        "MegaHobby/6183"
-      ],
-      "day": "2026-11-27",
-      "name": "るかっぷ 崩壊：スターレイル マダム・ヘルタ",
-      "cny": 267,
-      "pe": "",
-      "rel": "2027-09",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "MegaHobby/6181": {
-      "k": "MegaHobby/6181",
-      "keys": [
-        "MegaHobby/6181"
-      ],
-      "day": "2026-11-27",
-      "name": "るかっぷ 新テニスの王子様 越前リョーマ 日本代表Ver.",
-      "cny": 190,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "MegaHobby/6180": {
-      "k": "MegaHobby/6180",
-      "keys": [
-        "MegaHobby/6180"
-      ],
-      "day": "2026-11-27",
-      "name": "るかっぷ 刀剣乱舞ONLINE 燭台切光忠",
-      "cny": 208,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "MegaHobby/6179": {
-      "k": "MegaHobby/6179",
-      "keys": [
-        "MegaHobby/6179"
-      ],
-      "day": "2026-11-27",
-      "name": "るかっぷ 刀剣乱舞ONLINE 鶴丸国永",
-      "cny": 208,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "MegaHobby/6178": {
-      "k": "MegaHobby/6178",
-      "keys": [
-        "MegaHobby/6178"
-      ],
-      "day": "2026-11-27",
-      "name": "MEGA CAT PROJECT 薬屋のひとりごと 瓶の中の薬屋にゃんこ",
-      "cny": 73,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "MegaHobby/6167": {
-      "k": "MegaHobby/6167",
-      "keys": [
-        "MegaHobby/6167"
-      ],
-      "day": "2026-11-27",
-      "name": "るかっぷ NARUTO-ナルト- 疾風伝 サソリ【再販】",
-      "cny": 181,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 15
-    },
-    "MegaHobby/6164": {
-      "k": "MegaHobby/6164",
-      "keys": [
-        "MegaHobby/6164"
-      ],
-      "day": "2026-11-27",
-      "name": "るかっぷ 犬夜叉 犬夜叉【再販】",
-      "cny": 190,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 15
-    },
-    "MegaHobby/6163": {
-      "k": "MegaHobby/6163",
-      "keys": [
-        "MegaHobby/6163"
-      ],
-      "day": "2026-11-27",
-      "name": "るかっぷ 犬夜叉 殺生丸【再販】",
-      "cny": 190,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 15
-    },
-    "KDcolle/4935228858309": {
-      "k": "KDcolle/4935228858309",
-      "keys": [
-        "KDcolle/4935228858309"
-      ],
-      "day": "2026-11-27",
-      "name": "ライザ（ライザリン・シュタウト）",
-      "cny": 1360,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687225587": {
-      "k": "KDcolle/4550687225587",
-      "keys": [
-        "KDcolle/4550687225587"
-      ],
-      "day": "2026-11-27",
-      "name": "原作版 姫島朱乃 15th Anniversary ver. 【リニューアルパッケージ】",
-      "cny": 1518,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687225570": {
-      "k": "KDcolle/4550687225570",
-      "keys": [
-        "KDcolle/4550687225570"
-      ],
-      "day": "2026-11-27",
-      "name": "原作版 リアス・グレモリー 15th Anniversary ver. 【リニューアルパッケージ】",
-      "cny": 1518,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687180671": {
-      "k": "KDcolle/4550687180671",
-      "keys": [
-        "KDcolle/4550687180671"
-      ],
-      "day": "2026-11-27",
-      "name": "涼宮ハルヒ めぐみんver. KADOKAWAスペシャルセット",
-      "cny": 1201,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687180664": {
-      "k": "KDcolle/4550687180664",
-      "keys": [
-        "KDcolle/4550687180664"
-      ],
-      "day": "2026-11-27",
-      "name": "涼宮ハルヒ めぐみんver.",
-      "cny": 1110,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687109122": {
-      "k": "KDcolle/4550687109122",
-      "keys": [
-        "KDcolle/4550687109122"
-      ],
-      "day": "2026-11-27",
-      "name": "シャナ 原作版 ノンスケールフィギュア",
-      "cny": 499,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687102024": {
-      "k": "KDcolle/4550687102024",
-      "keys": [
-        "KDcolle/4550687102024"
-      ],
-      "day": "2026-11-27",
-      "name": "城ヶ峰亜希 KADOKAWAスペシャルセット",
-      "cny": 1020,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687102017": {
-      "k": "KDcolle/4550687102017",
-      "keys": [
-        "KDcolle/4550687102017"
-      ],
-      "day": "2026-11-27",
-      "name": "城ヶ峰亜希",
-      "cny": 906,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687088465": {
-      "k": "KDcolle/4550687088465",
-      "keys": [
-        "KDcolle/4550687088465"
-      ],
-      "day": "2026-11-27",
-      "name": "ホロ 原作版 ノンスケールフィギュア",
-      "cny": 544,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687084399": {
-      "k": "KDcolle/4550687084399",
-      "keys": [
-        "KDcolle/4550687084399"
-      ],
-      "day": "2026-11-27",
-      "name": "ルイズ 20th Anniversary non scale model KADOKAWAスペシャルセット",
-      "cny": 702,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687084382": {
-      "k": "KDcolle/4550687084382",
-      "keys": [
-        "KDcolle/4550687084382"
-      ],
-      "day": "2026-11-27",
-      "name": "ルイズ 20th Anniversary non scale model",
-      "cny": 612,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687068436": {
-      "k": "KDcolle/4550687068436",
-      "keys": [
-        "KDcolle/4550687068436"
-      ],
-      "day": "2026-11-27",
-      "name": "朝凪 海 KADOKAWAスペシャルセット",
-      "cny": 1065,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687068429": {
-      "k": "KDcolle/4550687068429",
-      "keys": [
-        "KDcolle/4550687068429"
-      ],
-      "day": "2026-11-27",
-      "name": "朝凪 海",
-      "cny": 952,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687055528": {
-      "k": "KDcolle/4550687055528",
-      "keys": [
-        "KDcolle/4550687055528"
-      ],
-      "day": "2026-11-27",
-      "name": "千夜 1/6スケールフィギュア",
-      "cny": 1269,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687019797": {
-      "k": "KDcolle/4550687019797",
-      "keys": [
-        "KDcolle/4550687019797"
-      ],
-      "day": "2026-11-27",
-      "name": "原作版 リナ＝インバース ノンスケールフィギュア",
-      "cny": 544,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687016352": {
-      "k": "KDcolle/4550687016352",
-      "keys": [
-        "KDcolle/4550687016352"
-      ],
-      "day": "2026-11-27",
-      "name": "矢澤にこ 僕たちはひとつの光ver. ノンスケールフィギュア",
-      "cny": 453,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687016345": {
-      "k": "KDcolle/4550687016345",
-      "keys": [
-        "KDcolle/4550687016345"
-      ],
-      "day": "2026-11-27",
-      "name": "東條 希 僕たちはひとつの光ver. ノンスケールフィギュア",
-      "cny": 453,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687016338": {
-      "k": "KDcolle/4550687016338",
-      "keys": [
-        "KDcolle/4550687016338"
-      ],
-      "day": "2026-11-27",
-      "name": "絢瀬絵里 僕たちはひとつの光ver. ノンスケールフィギュア",
-      "cny": 453,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687014457": {
-      "k": "KDcolle/4550687014457",
-      "keys": [
-        "KDcolle/4550687014457"
-      ],
-      "day": "2026-11-27",
-      "name": "涼宮ハルヒ アニメ20周年記念ver. KADOKAWAスペシャルセット",
-      "cny": 1060,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "KDcolle/4550687014440": {
-      "k": "KDcolle/4550687014440",
-      "keys": [
-        "KDcolle/4550687014440"
-      ],
-      "day": "2026-11-27",
-      "name": "涼宮ハルヒ アニメ20周年記念ver.",
-      "cny": 947,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HobbyGenki/106847": {
-      "k": "HobbyGenki/106847",
-      "keys": [
-        "HobbyGenki/106847",
-        "NinNinGame/271882"
-      ],
-      "day": "2026-11-27",
-      "name": "Blokees Marvel Heroes Spider-Man: Brand New Day Model Kit Reissue",
-      "cny": 95,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 2,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 58
-    },
-    "HobbyGenki/106660": {
-      "k": "HobbyGenki/106660",
-      "keys": [
-        "HobbyGenki/106660",
-        "NinNinGame/271852"
-      ],
-      "day": "2026-11-27",
-      "name": "INART Action Bane The Dark Knight Rises Action Figure Deluxe Ver.",
-      "cny": 746,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 2,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 43
-    },
-    "HobbyGenki/106659": {
-      "k": "HobbyGenki/106659",
-      "keys": [
-        "HobbyGenki/106659",
-        "NinNinGame/271851"
-      ],
-      "day": "2026-11-27",
-      "name": "INART Action Bane The Dark Knight Rises Action Figure Standard Ver.",
-      "cny": 645,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 2,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 43
-    },
-    "HobbyGenki/106658": {
-      "k": "HobbyGenki/106658",
-      "keys": [
-        "HobbyGenki/106658",
-        "NinNinGame/271854"
-      ],
-      "day": "2026-11-27",
-      "name": "INART Neo The Matrix 1/6 Scale Action Figure",
-      "cny": 3165,
-      "pe": "",
-      "rel": "2027-10",
-      "cov": 2,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 43
-    },
-    "HobbyGenki/106657": {
-      "k": "HobbyGenki/106657",
-      "keys": [
-        "HobbyGenki/106657",
-        "NinNinGame/271853"
-      ],
-      "day": "2026-11-27",
-      "name": "INART Bruce Lee (Kung Fu Outfit Ver.) 1/6 Scale Action Figure",
-      "cny": 3297,
-      "pe": "",
-      "rel": "2027-10",
-      "cov": 2,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 43
-    },
-    "HobbyGenki/106637": {
-      "k": "HobbyGenki/106637",
-      "keys": [
-        "HobbyGenki/106637"
-      ],
-      "day": "2026-11-27",
-      "name": "FAVORITE SCULPTORS LINE SpaceGodzilla Godzilla vs. SpaceGodzilla (1994) Soft Vinyl Figure",
-      "cny": 1166,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HobbyGenki/106632": {
-      "k": "HobbyGenki/106632",
-      "keys": [
-        "HobbyGenki/106632"
-      ],
-      "day": "2026-11-27",
-      "name": "Matrix of Leadership Bluetooth Speaker Transformers G1",
-      "cny": 429,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HobbyGenki/106578": {
-      "k": "HobbyGenki/106578",
-      "keys": [
-        "HobbyGenki/106578",
-        "Solaris/15571344293931"
-      ],
-      "day": "2026-11-27",
-      "name": "Crazy Mita MiSide 1/12 Scale Action Figure [Snail Shell]",
-      "cny": 538,
-      "pe": "",
-      "rel": "2027-10",
-      "cov": 2,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 18
-    },
-    "HobbyGenki/106569": {
-      "k": "HobbyGenki/106569",
-      "keys": [
-        "HobbyGenki/106569"
-      ],
-      "day": "2026-11-27",
-      "name": "Metal Slime - Dragon Quest Crystal Monsters Gallery Figure Reissue",
-      "cny": 61,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 15
-    },
-    "HobbyGenki/106568": {
-      "k": "HobbyGenki/106568",
-      "keys": [
-        "HobbyGenki/106568"
-      ],
-      "day": "2026-11-27",
-      "name": "She-Slime - Dragon Quest Crystal Monsters Gallery Figure Reissue",
-      "cny": 61,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 15
-    },
-    "HobbyGenki/106567": {
-      "k": "HobbyGenki/106567",
-      "keys": [
-        "HobbyGenki/106567"
-      ],
-      "day": "2026-11-27",
-      "name": "Slime - Dragon Quest Crystal Monsters Gallery Figure Reissue",
-      "cny": 61,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 15
-    },
-    "HobbyGenki/106548": {
-      "k": "HobbyGenki/106548",
-      "keys": [
-        "HobbyGenki/106548"
-      ],
-      "day": "2026-11-27",
-      "name": "ZEN Of Collectible Royal Knights Tristan Alloy Action Figure",
-      "cny": 362,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140437": {
-      "k": "HPOI/140437",
-      "keys": [
-        "HPOI/140437",
-        "NinNinGame/271763",
-        "Solaris/15571367788587"
-      ],
-      "day": "2026-11-27",
-      "name": "肉感少女 在教室里… 雪平千圣",
-      "cny": 994,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 3,
-      "sold": 1,
-      "low": 0,
-      "heat": 194,
-      "buzz": 275
-    },
-    "HPOI/140428": {
-      "k": "HPOI/140428",
-      "keys": [
-        "HPOI/140428",
-        "NinNinGame/271485",
-        "Solaris/15562459086891"
-      ],
-      "day": "2026-11-27",
-      "name": "肉感少女 扶她部族 拉玛贾・露露",
-      "cny": 994,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 3,
-      "sold": 0,
-      "low": 1,
-      "heat": 210,
-      "buzz": 271
-    },
-    "HPOI/140408": {
-      "k": "HPOI/140408",
-      "keys": [
-        "HPOI/140408"
-      ],
-      "day": "2026-11-27",
-      "name": "肩靠肩扭蛋 青之箱",
-      "cny": 16,
-      "pe": "",
-      "rel": "2027-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140407": {
-      "k": "HPOI/140407",
-      "keys": [
-        "HPOI/140407"
-      ],
-      "day": "2026-11-27",
-      "name": "肩靠肩扭蛋 疯狂动物城 宴会篇",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 3,
-      "buzz": 3
-    },
-    "HPOI/140406": {
-      "k": "HPOI/140406",
-      "keys": [
-        "HPOI/140406"
-      ],
-      "day": "2026-11-27",
-      "name": "肩靠肩扭蛋 鬼灭之刃 第四弹",
-      "cny": 21,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140405": {
-      "k": "HPOI/140405",
-      "keys": [
-        "HPOI/140405"
-      ],
-      "day": "2026-11-27",
-      "name": "迪士尼角色 哭泣造型扭蛋 第三弹",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140404": {
-      "k": "HPOI/140404",
-      "keys": [
-        "HPOI/140404"
-      ],
-      "day": "2026-11-27",
-      "name": "龙珠Z History Box 孙悟空&大猿(贝吉塔)",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 33,
-      "buzz": 33
-    },
-    "HPOI/140403": {
-      "k": "HPOI/140403",
-      "keys": [
-        "HPOI/140403"
-      ],
-      "day": "2026-11-27",
-      "name": "THEORAMA SOUL 航海王 巴基",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 15,
-      "buzz": 15
-    },
-    "HPOI/140400": {
-      "k": "HPOI/140400",
-      "keys": [
-        "HPOI/140400"
-      ],
-      "day": "2026-11-27",
-      "name": "疯狂动物城2 捉迷藏 扭蛋",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140399": {
-      "k": "HPOI/140399",
-      "keys": [
-        "HPOI/140399"
-      ],
-      "day": "2026-11-27",
-      "name": "死亡笔记 捉迷藏 扭蛋",
-      "cny": 16,
-      "pe": "",
-      "rel": "2027-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 3,
-      "buzz": 3
-    },
-    "HPOI/140398": {
-      "k": "HPOI/140398",
-      "keys": [
-        "HPOI/140398"
-      ],
-      "day": "2026-11-27",
-      "name": "银魂 标记装饰挂件 第四弹～表情展现出个性~",
-      "cny": 12,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140395": {
-      "k": "HPOI/140395",
-      "keys": [
-        "HPOI/140395"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 学园偶像大师 Part3 最终奖 筱泽广 Gracemaster 最终奖版本",
-      "cny": null,
-      "pe": "",
-      "rel": "2025-10",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140394": {
-      "k": "HPOI/140394",
-      "keys": [
-        "HPOI/140394"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 学园偶像大师 Part3 C奖 筱泽广 Gracemaster",
-      "cny": null,
-      "pe": "",
-      "rel": "2025-10",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140393": {
-      "k": "HPOI/140393",
-      "keys": [
-        "HPOI/140393"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 学园偶像大师 Part3 B奖 紫云清夏 Gracemaster",
-      "cny": null,
-      "pe": "",
-      "rel": "2025-10",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140392": {
-      "k": "HPOI/140392",
-      "keys": [
-        "HPOI/140392"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 学园偶像大师 Part3 A奖 有村麻央 Gracemaster",
-      "cny": null,
-      "pe": "",
-      "rel": "2025-10",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140390": {
-      "k": "HPOI/140390",
-      "keys": [
-        "HPOI/140390"
-      ],
-      "day": "2026-11-27",
-      "name": "Grandista 王者天下 桓骑 Ⅱ",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 4,
-      "buzz": 4
-    },
-    "HPOI/140389": {
-      "k": "HPOI/140389",
-      "keys": [
-        "HPOI/140389"
-      ],
-      "day": "2026-11-27",
-      "name": "刃牙 Grandista 烈海王",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 19,
-      "buzz": 19
-    },
-    "HPOI/140388": {
-      "k": "HPOI/140388",
-      "keys": [
-        "HPOI/140388"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 学园偶像大师 Part5 最终奖 月村手毬 Gracemaster 最终奖版本",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140387": {
-      "k": "HPOI/140387",
-      "keys": [
-        "HPOI/140387"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 学园偶像大师 Part5 B奖 月村手毬 Gracemaster",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140386": {
-      "k": "HPOI/140386",
-      "keys": [
-        "HPOI/140386"
-      ],
-      "day": "2026-11-27",
-      "name": "齐木楠雄的灾难 标记造型挂件",
-      "cny": 16,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 1,
-      "buzz": 1
-    },
-    "HPOI/140385": {
-      "k": "HPOI/140385",
-      "keys": [
-        "HPOI/140385"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 学园偶像大师 Part5 A奖 花海咲季 Gracemaster",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140384": {
-      "k": "HPOI/140384",
-      "keys": [
-        "HPOI/140384"
-      ],
-      "day": "2026-11-27",
-      "name": "VIBRATION STARS-神乐钵 柴登吾",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 3,
-      "buzz": 3
-    },
-    "HPOI/140383": {
-      "k": "HPOI/140383",
-      "keys": [
-        "HPOI/140383"
-      ],
-      "day": "2026-11-27",
-      "name": "Trio-Try-iT 赛马娘 黄金旅程",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 22,
-      "buzz": 22
-    },
-    "HPOI/140382": {
-      "k": "HPOI/140382",
-      "keys": [
-        "HPOI/140382"
-      ],
-      "day": "2026-11-27",
-      "name": "独特魅力 航海王 乌塔 SPECIAL",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 15,
-      "buzz": 15
-    },
-    "HPOI/140381": {
-      "k": "HPOI/140381",
-      "keys": [
-        "HPOI/140381"
-      ],
-      "day": "2026-11-27",
-      "name": "HYOKOFIG-航海王 蒙奇・D・路飞",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 12,
-      "buzz": 12
-    },
-    "HPOI/140380": {
-      "k": "HPOI/140380",
-      "keys": [
-        "HPOI/140380"
-      ],
-      "day": "2026-11-27",
-      "name": "WCF SPECIAL 航海王 军子宫Ⅱ",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 3,
-      "buzz": 3
-    },
-    "HPOI/140379": {
-      "k": "HPOI/140379",
-      "keys": [
-        "HPOI/140379"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 学园偶像大师 Part7 最终奖 紫云清夏 Gracemaster 最终奖版本",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 3,
-      "buzz": 3
-    },
-    "HPOI/140378": {
-      "k": "HPOI/140378",
-      "keys": [
-        "HPOI/140378"
-      ],
-      "day": "2026-11-27",
-      "name": "SOLID EDGE WORKS-出阵系列-龙珠Z 比克Ⅱ",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 12,
-      "buzz": 12
-    },
-    "HPOI/140377": {
-      "k": "HPOI/140377",
-      "keys": [
-        "HPOI/140377"
-      ],
-      "day": "2026-11-27",
-      "name": "赛亚人血统 龙珠Z 超级赛亚人孙悟空-Ⅳ",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 5,
-      "buzz": 5
-    },
-    "HPOI/140376": {
-      "k": "HPOI/140376",
-      "keys": [
-        "HPOI/140376"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 学园偶像大师 Part7 C奖 姬崎莉波 Gracemaster",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140375": {
-      "k": "HPOI/140375",
-      "keys": [
-        "HPOI/140375"
-      ],
-      "day": "2026-11-27",
-      "name": "MATCH MAKERS 龙珠Z 魔人布欧（VS终极悟饭）Ⅱ",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 4,
-      "buzz": 4
-    },
-    "HPOI/140374": {
-      "k": "HPOI/140374",
-      "keys": [
-        "HPOI/140374"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 学园偶像大师 Part7 B奖 紫云清夏 Gracemaster",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 5,
-      "buzz": 5
-    },
-    "HPOI/140373": {
-      "k": "HPOI/140373",
-      "keys": [
-        "HPOI/140373"
-      ],
-      "day": "2026-11-27",
-      "name": "MATCH MAKERS 龙珠Z 终极悟饭（VS魔人布欧）Ⅱ",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 4,
-      "buzz": 4
-    },
-    "HPOI/140372": {
-      "k": "HPOI/140372",
-      "keys": [
-        "HPOI/140372"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 学园偶像大师 Part7 A奖 葛城莉莉娅 Gracemaster",
-      "cny": null,
-      "pe": "",
-      "rel": "2026-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 11,
-      "buzz": 11
-    },
-    "HPOI/140371": {
-      "k": "HPOI/140371",
-      "keys": [
-        "HPOI/140371"
-      ],
-      "day": "2026-11-27",
-      "name": "SOFVIMATES～数码宝贝 梗犬兽",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 11,
-      "buzz": 11
-    },
-    "HPOI/140370": {
-      "k": "HPOI/140370",
-      "keys": [
-        "HPOI/140370"
-      ],
-      "day": "2026-11-27",
-      "name": "粘土人 尼古喵喵 尼古喵喵",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 81,
-      "buzz": 81
-    },
-    "HPOI/140369": {
-      "k": "HPOI/140369",
-      "keys": [
-        "HPOI/140369"
-      ],
-      "day": "2026-11-27",
-      "name": "VIBRATION STARS-幼儿园WARS 道格",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140368": {
-      "k": "HPOI/140368",
-      "keys": [
-        "HPOI/140368"
-      ],
-      "day": "2026-11-27",
-      "name": "MAXIMATIC 葬送的芙莉莲 休塔尔克 SPECIAL EFFECT",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 16,
-      "buzz": 16
-    },
-    "HPOI/140367": {
-      "k": "HPOI/140367",
-      "keys": [
-        "HPOI/140367"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 幽游白书 魔界统一锦标赛篇 最终奖 雷禅 MASTERLISE EXTRA",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 1,
-      "buzz": 1
-    },
-    "HPOI/140366": {
-      "k": "HPOI/140366",
-      "keys": [
-        "HPOI/140366"
-      ],
-      "day": "2026-11-27",
-      "name": "MAXIMATIC 葬送的芙莉莲 菲伦 SPECIAL EFFECT",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 35,
-      "buzz": 35
-    },
-    "HPOI/140365": {
-      "k": "HPOI/140365",
-      "keys": [
-        "HPOI/140365"
-      ],
-      "day": "2026-11-27",
-      "name": "MAXIMATIC 葬送的芙莉莲 芙莉莲 SPECIAL EFFECT",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 26,
-      "buzz": 26
-    },
-    "HPOI/140364": {
-      "k": "HPOI/140364",
-      "keys": [
-        "HPOI/140364"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 幽游白书 魔界统一锦标赛篇 E奖 飞影 MASTERLISE",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 1,
-      "buzz": 1
-    },
-    "HPOI/140363": {
-      "k": "HPOI/140363",
-      "keys": [
-        "HPOI/140363"
-      ],
-      "day": "2026-11-27",
-      "name": "Mometria JOJO的奇妙冒险 不灭钻石 岸边露伴",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 30,
-      "buzz": 30
-    },
-    "HPOI/140362": {
-      "k": "HPOI/140362",
-      "keys": [
-        "HPOI/140362"
-      ],
-      "day": "2026-11-27",
-      "name": "火影忍者疾风传 香燐～“蛇”小队",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 21,
-      "buzz": 21
-    },
-    "HPOI/140361": {
-      "k": "HPOI/140361",
-      "keys": [
-        "HPOI/140361"
-      ],
-      "day": "2026-11-27",
-      "name": "火影忍者疾风传 宇智波佐助 ～“蛇”小队～",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 13,
-      "buzz": 13
-    },
-    "HPOI/140360": {
-      "k": "HPOI/140360",
-      "keys": [
-        "HPOI/140360"
-      ],
-      "day": "2026-11-27",
-      "name": "一番赏 幽游白书 魔界统一锦标赛篇 A奖 浦饭幽助 MASTERLISE",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 1,
-      "buzz": 1
-    },
-    "HPOI/140334": {
-      "k": "HPOI/140334",
-      "keys": [
-        "HPOI/140334"
-      ],
-      "day": "2026-11-27",
-      "name": "麻糬与棉花糖 棉花糖",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 391,
-      "buzz": 391
-    },
-    "HPOI/140333": {
-      "k": "HPOI/140333",
-      "keys": [
-        "HPOI/140333"
-      ],
-      "day": "2026-11-27",
-      "name": "FIGURIZMα系列 咒术回战 怀玉·玉折 五条悟 觉醒",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 31,
-      "buzz": 31
-    },
-    "HPOI/140332": {
-      "k": "HPOI/140332",
-      "keys": [
-        "HPOI/140332"
-      ],
-      "day": "2026-11-27",
-      "name": "FIGURIZMα系列 初音未来 黎明",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 39,
-      "buzz": 39
-    },
-    "HPOI/140315": {
-      "k": "HPOI/140315",
-      "keys": [
-        "HPOI/140315"
-      ],
-      "day": "2026-11-27",
-      "name": "XStellar系列 少女乐队的呐喊剧场版 制作发表纪念插画 井芹仁菜",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 48,
-      "buzz": 48
-    },
-    "HPOI/140271": {
-      "k": "HPOI/140271",
-      "keys": [
-        "HPOI/140271"
-      ],
-      "day": "2026-11-27",
-      "name": "食玩 拓麻歌子 食玩BOX 第7弹 盲盒",
-      "cny": 16,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140268": {
-      "k": "HPOI/140268",
-      "keys": [
-        "HPOI/140268"
-      ],
-      "day": "2026-11-27",
-      "name": "食玩 HUNTER×HUNTER 食玩BOX 第1弹 盲盒",
-      "cny": 16,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140266": {
-      "k": "HPOI/140266",
-      "keys": [
-        "HPOI/140266",
-        "Sofmap/102455564",
-        "HLJ/KBYGP-056",
-        "Solaris/15562465017899"
-      ],
-      "day": "2026-11-27",
-      "name": "OSHI WORKS 寂静岭f 深水雏子",
-      "cny": 387,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 4,
-      "sold": 1,
-      "low": 0,
-      "heat": 65,
-      "buzz": 164
-    },
-    "HPOI/140265": {
-      "k": "HPOI/140265",
-      "keys": [
-        "HPOI/140265"
-      ],
-      "day": "2026-11-27",
-      "name": "《复仇者联盟4》钢铁侠MK85",
-      "cny": 399,
-      "pe": "",
-      "rel": "2026-09",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 1,
-      "buzz": 1
-    },
-    "HPOI/140264": {
-      "k": "HPOI/140264",
-      "keys": [
-        "HPOI/140264"
-      ],
-      "day": "2026-11-27",
-      "name": "天玑系列 师兄啊师兄 云霄仙子",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 16,
-      "buzz": 16
-    },
-    "HLJ/ENX80382": {
-      "k": "HLJ/ENX80382",
-      "keys": [
-        "HLJ/ENX80382",
-        "HobbyGenki/106575"
-      ],
-      "day": "2026-11-27",
-      "name": "Dragon Quest Crystal Monsters Gallery: Liquid Metal Slime",
-      "cny": 78,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 2,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 78
-    },
-    "HLJ/ENX80381": {
-      "k": "HLJ/ENX80381",
-      "keys": [
-        "HLJ/ENX80381",
-        "HobbyGenki/106574"
-      ],
-      "day": "2026-11-27",
-      "name": "Dragon Quest Crystal Monsters Gallery: Bubble Slime",
-      "cny": 78,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 2,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 78
-    },
-    "HLJ/ENX80380": {
-      "k": "HLJ/ENX80380",
-      "keys": [
-        "HLJ/ENX80380",
-        "HobbyGenki/106572"
-      ],
-      "day": "2026-11-27",
-      "name": "Dragon Quest Crystal Monsters Gallery: Metal King",
-      "cny": 95,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 2,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 78
-    },
-    "HLJ/ENX80379": {
-      "k": "HLJ/ENX80379",
-      "keys": [
-        "HLJ/ENX80379",
-        "HobbyGenki/106571"
-      ],
-      "day": "2026-11-27",
-      "name": "Dragon Quest Crystal Monsters Gallery: Slime Behomazun",
-      "cny": 95,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 2,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 78
-    },
-    "HLJ/ENX80378": {
-      "k": "HLJ/ENX80378",
-      "keys": [
-        "HLJ/ENX80378",
-        "HobbyGenki/106570"
-      ],
-      "day": "2026-11-27",
-      "name": "Dragon Quest Crystal Monsters Gallery: King Slime",
-      "cny": 95,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 2,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 78
     },
     "GoodSmile/60275": {
       "k": "GoodSmile/60275",
@@ -101244,26 +98599,6 @@
       "heat": 0,
       "buzz": 36
     },
-    "GoodSmile/1141582": {
-      "k": "GoodSmile/1141582",
-      "keys": [
-        "GoodSmile/1141582",
-        "Sofmap/102462986",
-        "HLJ/GSC59163",
-        "NinNinGame/271669",
-        "Solaris/15565317832747"
-      ],
-      "day": "2026-11-27",
-      "name": "POP UP PARADE SP 暁美ほむら 〈ワルプルギスの廻天〉Ver.",
-      "cny": 309,
-      "pe": "2026-12-23",
-      "rel": "2027-04",
-      "cov": 5,
-      "sold": 1,
-      "low": 1,
-      "heat": 0,
-      "buzz": 142
-    },
     "GoodSmile/1141569": {
       "k": "GoodSmile/1141569",
       "keys": [
@@ -101282,26 +98617,6 @@
       "low": 1,
       "heat": 0,
       "buzz": 79
-    },
-    "GoodSmile/1141336": {
-      "k": "GoodSmile/1141336",
-      "keys": [
-        "GoodSmile/1141336",
-        "Sofmap/102462933",
-        "HLJ/GSC59608",
-        "NinNinGame/271667",
-        "Solaris/15565326680107"
-      ],
-      "day": "2026-11-27",
-      "name": "POP UP PARADE 乙骨憂太 L size",
-      "cny": 363,
-      "pe": "2026-12-23",
-      "rel": "2027-07",
-      "cov": 5,
-      "sold": 1,
-      "low": 1,
-      "heat": 0,
-      "buzz": 142
     },
     "GoodSmile/1140463": {
       "k": "GoodSmile/1140463",
@@ -101339,25 +98654,6 @@
       "heat": 0,
       "buzz": 36
     },
-    "GoodSmile/1139517": {
-      "k": "GoodSmile/1139517",
-      "keys": [
-        "GoodSmile/1139517",
-        "Sofmap/102462961",
-        "NinNinGame/271670",
-        "Solaris/15565307543595"
-      ],
-      "day": "2026-11-27",
-      "name": "POP UP PARADE SP アストロ",
-      "cny": 396,
-      "pe": "2026-12-23",
-      "rel": "2027-06",
-      "cov": 4,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 79
-    },
     "GoodSmile/1139202": {
       "k": "GoodSmile/1139202",
       "keys": [
@@ -101393,44 +98689,6 @@
       "low": 0,
       "heat": 0,
       "buzz": 51
-    },
-    "GoodSmile/1137611": {
-      "k": "GoodSmile/1137611",
-      "keys": [
-        "GoodSmile/1137611",
-        "Sofmap/102462975",
-        "HLJ/GSC67580",
-        "Solaris/15565340704811"
-      ],
-      "day": "2026-11-27",
-      "name": "POP UP PARADE モココ・アビスガード",
-      "cny": 309,
-      "pe": "2026-12-23",
-      "rel": "2027-06",
-      "cov": 4,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 99
-    },
-    "GoodSmile/1137610": {
-      "k": "GoodSmile/1137610",
-      "keys": [
-        "GoodSmile/1137610",
-        "Sofmap/102462974",
-        "HLJ/GSC67579",
-        "Solaris/15565336674347"
-      ],
-      "day": "2026-11-27",
-      "name": "POP UP PARADE フワワ・アビスガード",
-      "cny": 309,
-      "pe": "2026-12-23",
-      "rel": "2027-06",
-      "cov": 4,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 99
     },
     "GoodSmile/1137491": {
       "k": "GoodSmile/1137491",
@@ -101485,86 +98743,6 @@
       "low": 0,
       "heat": 0,
       "buzz": 51
-    },
-    "Figuya/the-apothecary-diaries-break-time-collection-pvc-figure-jinshi-vol-2-14-cm": {
-      "k": "Figuya/the-apothecary-diaries-break-time-collection-pvc-figure-jinshi-vol-2-14-cm",
-      "keys": [
-        "Figuya/the-apothecary-diaries-break-time-collection-pvc-figure-jinshi-vol-2-14-cm"
-      ],
-      "day": "2026-11-27",
-      "name": "Jinshi - The Apothecary Diaries - Break Time Collection Vol. 2",
-      "cny": 312,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Figuya/sailor-moon-figuarts-zero-chouette-pvc-figure-neo-queen-serenity-21-cm": {
-      "k": "Figuya/sailor-moon-figuarts-zero-chouette-pvc-figure-neo-queen-serenity-21-cm",
-      "keys": [
-        "Figuya/sailor-moon-figuarts-zero-chouette-pvc-figure-neo-queen-serenity-21-cm"
-      ],
-      "day": "2026-11-27",
-      "name": "Neo Queen Serenity - Figuarts Zero chouette - Bandai Spirits",
-      "cny": 897,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Figuya/maomao-good-smile-company": {
-      "k": "Figuya/maomao-good-smile-company",
-      "keys": [
-        "Figuya/maomao-good-smile-company"
-      ],
-      "day": "2026-11-27",
-      "name": "Maomao - G.S. Collection - Good Smile Company - Re-Release",
-      "cny": 897,
-      "pe": "",
-      "rel": "2027-09",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 15
-    },
-    "Figuya/hatsune-miku-classical-tuning-the-nutcracker-banpresto-evolve": {
-      "k": "Figuya/hatsune-miku-classical-tuning-the-nutcracker-banpresto-evolve",
-      "keys": [
-        "Figuya/hatsune-miku-classical-tuning-the-nutcracker-banpresto-evolve"
-      ],
-      "day": "2026-11-27",
-      "name": "Hatsune Miku - Classical tuning (The Nutcracker) - Banpresto Evolve",
-      "cny": 312,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Figuya/angewomon-und-hikari-kari-yagami-megahouse-g-e-m": {
-      "k": "Figuya/angewomon-und-hikari-kari-yagami-megahouse-g-e-m",
-      "keys": [
-        "Figuya/angewomon-und-hikari-kari-yagami-megahouse-g-e-m"
-      ],
-      "day": "2026-11-27",
-      "name": "Angewomon & Hikari (Kari) Yagami - G.E.M. Series - Megahouse - Re-Release",
-      "cny": 1482,
-      "pe": "",
-      "rel": "2026-09",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 15
     },
     "HPOI/140229": {
       "k": "HPOI/140229",
