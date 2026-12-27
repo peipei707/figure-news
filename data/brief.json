@@ -1,136 +1,113 @@
 {
-  "day": "2026-12-27",
-  "data_day": "2026-12-27",
-  "generated_at": "2026-12-27 06:17",
+  "day": "2026-12-28",
+  "data_day": "2026-12-28",
+  "generated_at": "2026-12-28 06:41",
   "mode": "rule",
   "model": "",
-  "headline": "12-27 手办雷达：4 件新品 · 3 件临期截订",
-  "overview": "2026-12-27 共收录新品 4 件（可预订 3 件），活跃厂商以 Myethos(1)、明日方舟朝陇山(1) 为主。热门作品集中在 明日方舟(2)、黑客帝国(1)。需重点关注：0 件新品已现满订/紧俏，3 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 64 条手办与展会动态。",
+  "headline": "12-28 手办雷达：2 件新品 · 3 件临期截订",
+  "overview": "2026-12-28 共收录新品 2 件（可预订 0 件），活跃厂商以 AMAKUNI(1)、OMAHA(1) 为主。热门作品集中在 棕色尘埃2(1)、闪耀星骑士(1)。需重点关注：0 件新品已现满订/紧俏，3 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 41 条手办与展会动态。",
   "stats": {
-    "new_items": 4,
-    "preorder": 3,
+    "new_items": 2,
+    "preorder": 0,
     "scarce": 0,
     "closing_3d": 3,
     "closing_7d": 3,
-    "alerts_today": 11,
-    "news_48h": 64
+    "alerts_today": 8,
+    "news_48h": 41
   },
   "highlights": [
     {
-      "k": "HPOI/142228",
-      "day": "2026-12-27",
-      "title": "MINI系列 明日方舟 阿米娅 溶溶月",
-      "maker": "明日方舟朝陇山",
-      "scale": "",
-      "price": "¥198",
-      "badge": "关注 10",
-      "tone": "ok",
-      "meta": "明日方舟朝陇山 · ¥198",
-      "reason": "HPOI 关注 10 / 想买 4"
-    },
-    {
-      "k": "HPOI/142221",
-      "day": "2026-12-27",
-      "title": "黑客帝国2：重装上阵 崔妮蒂",
-      "maker": "INART",
-      "scale": "1/6",
-      "price": "¥1,880",
-      "badge": "关注 7",
-      "tone": "ok",
-      "meta": "INART · 1/6 · ¥1,880",
-      "reason": "HPOI 关注 7 / 想买 1"
-    },
-    {
-      "k": "HPOI/142217",
-      "day": "2026-12-27",
-      "title": "航海王 伊姆大人 伊姆套娃",
-      "maker": "眼镜厂",
+      "k": "HPOI/142237",
+      "day": "2026-12-28",
+      "title": "闪耀星骑士 莉贝尔·碧布里欧提克",
+      "maker": "OMAHA",
       "scale": "",
       "price": "价格未定",
-      "badge": "关注 4",
+      "badge": "关注 284",
       "tone": "ok",
-      "meta": "眼镜厂 · 价格未定",
-      "reason": "HPOI 关注 4"
+      "meta": "OMAHA · 价格未定",
+      "reason": "HPOI 关注 284 / 想买 76"
     },
     {
-      "k": "Sofmap/102040628",
-      "day": "2026-12-27",
-      "title": "アークナイツ：エンドフィールド イヴォンヌ 【sof001】",
-      "maker": "Myethos",
+      "k": "HPOI/142246",
+      "day": "2026-12-28",
+      "title": "棕色尘埃2 棕色尘埃2 艾尼尔 夜色流影兔女郎",
+      "maker": "AMAKUNI",
       "scale": "1/7",
-      "price": "42,350 日元（≈¥1,745）",
-      "badge": "高热新品",
-      "tone": "",
-      "meta": "Myethos · 1/7 · 42,350 日元（≈¥1,745）",
-      "reason": "高关注新品"
+      "price": "价格未定",
+      "badge": "关注 18",
+      "tone": "ok",
+      "meta": "AMAKUNI · 1/7 · 价格未定",
+      "reason": "HPOI 关注 18 / 想买 2"
     }
   ],
   "alerts": [
+    {
+      "k": "TokyoFigure/1769",
+      "type": "closing_soon",
+      "severity": "high",
+      "name": "リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版",
+      "badge": "临期截订",
+      "title": "即将截订：明天截订（12-29）",
+      "detail": "Prime 1 Studio · 238,590 日元 · 满订 1 站",
+      "text": "【临期截订】リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版 — 即将截订：明天截订（12-29）"
+    },
     {
       "k": "TokyoFigure/1767",
       "type": "closing_soon",
       "severity": "high",
       "name": "コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\"",
       "badge": "临期截订",
-      "title": "即将截订：明天截订（12-28）",
+      "title": "即将截订：今天截订（12-28）",
       "detail": "Prime 1 Studio · 153,890 日元 · 满订 1 站",
-      "text": "【临期截订】コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\" — 即将截订：明天截订（12-28）"
+      "text": "【临期截订】コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\" — 即将截订：今天截订（12-28）"
     },
     {
-      "k": "TokyoFigure/1769",
-      "type": "closing_soon",
-      "severity": "med",
-      "name": "リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版",
-      "badge": "临期截订",
-      "title": "即将截订：剩 2 天截订（12-29）",
-      "detail": "Prime 1 Studio · 238,590 日元 · 满订 1 站",
-      "text": "【临期截订】リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版 — 即将截订：剩 2 天截订（12-29）"
-    },
-    {
-      "k": "HPOI/142121",
+      "k": "HPOI/142199",
       "type": "heat_surge",
       "severity": "high",
-      "name": "伊芙 爱丽丝",
+      "name": "想紧紧抱住的宠物 Azalea",
       "badge": "人气飙升",
-      "title": "HPOI 人气飙升 (+179)",
-      "detail": "关注 656→730 · 想买 248→275 · 预订 81→98",
-      "text": "【人气飙升】伊芙 爱丽丝 — HPOI 人气飙升 (+179)"
+      "title": "HPOI 人气飙升 (+197)",
+      "detail": "关注 156→309 · 想买 34→53 · 预订 3→5",
+      "text": "【人气飙升】想紧紧抱住的宠物 Azalea — HPOI 人气飙升 (+197)"
     },
     {
-      "k": "HPOI/141841",
+      "k": "HPOI/142207",
       "type": "heat_surge",
       "severity": "med",
-      "name": "学生会也有洞！ 古都吹寿子",
+      "name": "女神装置 欲望少女 护士",
       "badge": "人气飙升",
-      "title": "HPOI 人气飙升 (+87)",
-      "detail": "关注 156→227 · 想买 23→31",
-      "text": "【人气飙升】学生会也有洞！ 古都吹寿子 — HPOI 人气飙升 (+87)"
+      "title": "HPOI 人气飙升 (+77)",
+      "detail": "关注 67→121 · 想买 16→26 · 预订 0→1",
+      "text": "【人气飙升】女神装置 欲望少女 护士 — HPOI 人气飙升 (+77)"
     },
     {
-      "k": "HPOI/142118",
-      "type": "low_stock",
+      "k": "HPOI/142237",
+      "type": "hot_new",
       "severity": "med",
-      "name": "兔女郎服装计划 索菲亚 机甲逆兔女郎",
-      "badge": "余量紧俏",
-      "title": "新出现余量紧俏信号",
-      "detail": "全网 3 站收录",
-      "text": "【余量紧俏】兔女郎服装计划 索菲亚 机甲逆兔女郎 — 新出现余量紧俏信号"
+      "name": "闪耀星骑士 莉贝尔·碧布里欧提克",
+      "badge": "高热新品",
+      "title": "多站同步热门新品（1 站 · 热度 463）",
+      "detail": "OMAHA · 价格未定",
+      "text": "【高热新品】闪耀星骑士 莉贝尔·碧布里欧提克 — 多站同步热门新品（1 站 · 热度 463）"
     }
   ],
   "news_picks": [
     {
-      "id": "ba08eca04b07",
-      "src": "Insight 官网",
-      "cat": "official",
+      "id": "5448ac54d44f",
+      "src": "Figsoku 速报",
+      "cat": "media",
       "tags": [
-        "原型"
+        "原型",
+        "开订"
       ],
-      "thumb": "thumbs/news/ba08eca04b07.webp",
-      "img": "https://ape-insight.jp/wp-content/uploads/2026/12/gallery_2026_12-1024x576.jpg",
-      "title": "【2026年12月発売商品】量産品フォトギャラリー",
-      "orig_title": "【2026年12月発売商品】量産品フォトギャラリー",
-      "url": "https://ape-insight.jp/gallery_2026-12/",
-      "note": "原型"
+      "thumb": "thumbs/news/5448ac54d44f.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261227_1798342974842-200x150.jpg",
+      "title": "【仮面ライダーシノビ】PREMIUM DX「シノビドライバー」「テンカムソウプレート＆メンキョカイデンプレート・ハッタリ」「テンカムソウプレート＆メンキョカイデンプレート・ハッタリ」【商品化決定】",
+      "orig_title": "【仮面ライダーシノビ】PREMIUM DX「シノビドライバー」「テンカムソウプレート＆メンキョカイデンプレート・ハッタリ」「テンカムソウプレート＆メンキョカイデンプレート・ハッタリ」【商品化決定】",
+      "url": "https://figsoku.net/blog-entry-545472.html",
+      "note": "原型 · 开订"
     },
     {
       "id": "9bbe7113db1f",
@@ -205,16 +182,16 @@
     }
   ],
   "week": {
-    "range": "12-21 ~ 12-27",
-    "headline": "本周手办雷达（12-21 ~ 12-27）：331 件新品 · 3 件 7 日截订",
-    "overview": "近 7 天（12-21 ~ 12-27）共收录 331 件新品，活跃厂商：万代(42)、Good Smile Company(26)、FuRyu(14)；热门作品：电锯人(11)、排球少年!!(11)、海贼王(10)。未来 7 天有 3 件商品截订，近 7 天同步捕获 185 条行业与展会动态。",
+    "range": "12-22 ~ 12-28",
+    "headline": "本周手办雷达（12-22 ~ 12-28）：323 件新品 · 3 件 7 日截订",
+    "overview": "近 7 天（12-22 ~ 12-28）共收录 323 件新品，活跃厂商：万代(41)、Good Smile Company(26)、良笑(12)；热门作品：电锯人(11)、排球少年!!(11)、海贼王(10)。未来 7 天有 3 件商品截订，近 7 天同步捕获 171 条行业与展会动态。",
     "stats": {
-      "new_items": 331,
-      "preorder": 198,
-      "scarce": 143,
+      "new_items": 323,
+      "preorder": 196,
+      "scarce": 140,
       "closing_7d": 3,
-      "alerts_7d": 181,
-      "news_7d": 185
+      "alerts_7d": 175,
+      "news_7d": 171
     },
     "highlights": [
       {
@@ -242,6 +219,18 @@
         "reason": "HPOI 关注 337 / 想买 88"
       },
       {
+        "k": "HPOI/142199",
+        "day": "2026-12-26",
+        "title": "想紧紧抱住的宠物 Azalea",
+        "maker": "Animeone",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 309",
+        "tone": "ok",
+        "meta": "Animeone · 价格未定",
+        "reason": "HPOI 关注 309 / 想买 53"
+      },
+      {
         "k": "HPOI/141904",
         "day": "2026-12-22",
         "title": "肉感少女 磁吸 千春 上半身/下半身",
@@ -264,70 +253,58 @@
         "tone": "ok",
         "meta": "Union Creative · 27,500 日元（≈¥1,134）",
         "reason": "HPOI 关注 165 / 想买 42"
-      },
-      {
-        "k": "HPOI/142199",
-        "day": "2026-12-26",
-        "title": "想紧紧抱住的宠物 Azalea",
-        "maker": "Animeone",
-        "scale": "",
-        "price": "价格未定",
-        "badge": "关注 156",
-        "tone": "ok",
-        "meta": "Animeone · 价格未定",
-        "reason": "HPOI 关注 156 / 想买 34"
       }
     ],
     "alerts": [
+      {
+        "k": "TokyoFigure/1769",
+        "type": "closing_soon",
+        "severity": "high",
+        "name": "リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版",
+        "badge": "临期截订",
+        "title": "即将截订：明天截订（12-29）",
+        "detail": "Prime 1 Studio · 238,590 日元 · 满订 1 站",
+        "text": "【临期截订】リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版 — 即将截订：明天截订（12-29）"
+      },
       {
         "k": "TokyoFigure/1767",
         "type": "closing_soon",
         "severity": "high",
         "name": "コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\"",
         "badge": "临期截订",
-        "title": "即将截订：明天截订（12-28）",
+        "title": "即将截订：今天截订（12-28）",
         "detail": "Prime 1 Studio · 153,890 日元 · 满订 1 站",
-        "text": "【临期截订】コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\" — 即将截订：明天截订（12-28）"
+        "text": "【临期截订】コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\" — 即将截订：今天截订（12-28）"
       },
       {
-        "k": "TokyoFigure/1769",
-        "type": "closing_soon",
-        "severity": "med",
-        "name": "リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版",
-        "badge": "临期截订",
-        "title": "即将截订：剩 2 天截订（12-29）",
-        "detail": "Prime 1 Studio · 238,590 日元 · 满订 1 站",
-        "text": "【临期截订】リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版 — 即将截订：剩 2 天截订（12-29）"
-      },
-      {
-        "k": "HPOI/142121",
+        "k": "HPOI/142199",
         "type": "heat_surge",
         "severity": "high",
-        "name": "伊芙 爱丽丝",
+        "name": "想紧紧抱住的宠物 Azalea",
         "badge": "人气飙升",
-        "title": "HPOI 人气飙升 (+179)",
-        "detail": "关注 656→730 · 想买 248→275 · 预订 81→98",
-        "text": "【人气飙升】伊芙 爱丽丝 — HPOI 人气飙升 (+179)"
+        "title": "HPOI 人气飙升 (+197)",
+        "detail": "关注 156→309 · 想买 34→53 · 预订 3→5",
+        "text": "【人气飙升】想紧紧抱住的宠物 Azalea — HPOI 人气飙升 (+197)"
       },
       {
-        "k": "HPOI/141841",
+        "k": "HPOI/142207",
         "type": "heat_surge",
         "severity": "med",
-        "name": "学生会也有洞！ 古都吹寿子",
+        "name": "女神装置 欲望少女 护士",
         "badge": "人气飙升",
-        "title": "HPOI 人气飙升 (+87)",
-        "detail": "关注 156→227 · 想买 23→31",
-        "text": "【人气飙升】学生会也有洞！ 古都吹寿子 — HPOI 人气飙升 (+87)"
+        "title": "HPOI 人气飙升 (+77)",
+        "detail": "关注 67→121 · 想买 16→26 · 预订 0→1",
+        "text": "【人气飙升】女神装置 欲望少女 护士 — HPOI 人气飙升 (+77)"
       },
       {
-        "k": "HPOI/142118",
-        "type": "low_stock",
+        "k": "HPOI/142237",
+        "type": "hot_new",
         "severity": "med",
-        "name": "兔女郎服装计划 索菲亚 机甲逆兔女郎",
-        "badge": "余量紧俏",
-        "title": "新出现余量紧俏信号",
-        "detail": "全网 3 站收录",
-        "text": "【余量紧俏】兔女郎服装计划 索菲亚 机甲逆兔女郎 — 新出现余量紧俏信号"
+        "name": "闪耀星骑士 莉贝尔·碧布里欧提克",
+        "badge": "高热新品",
+        "title": "多站同步热门新品（1 站 · 热度 463）",
+        "detail": "OMAHA · 价格未定",
+        "text": "【高热新品】闪耀星骑士 莉贝尔·碧布里欧提克 — 多站同步热门新品（1 站 · 热度 463）"
       }
     ],
     "news_picks": [
@@ -344,6 +321,21 @@
         "orig_title": "【2026年12月発売商品】量産品フォトギャラリー",
         "url": "https://ape-insight.jp/gallery_2026-12/",
         "note": "原型"
+      },
+      {
+        "id": "5448ac54d44f",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型",
+          "开订"
+        ],
+        "thumb": "thumbs/news/5448ac54d44f.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261227_1798342974842-200x150.jpg",
+        "title": "【仮面ライダーシノビ】PREMIUM DX「シノビドライバー」「テンカムソウプレート＆メンキョカイデンプレート・ハッタリ」「テンカムソウプレート＆メンキョカイデンプレート・ハッタリ」【商品化決定】",
+        "orig_title": "【仮面ライダーシノビ】PREMIUM DX「シノビドライバー」「テンカムソウプレート＆メンキョカイデンプレート・ハッタリ」「テンカムソウプレート＆メンキョカイデンプレート・ハッタリ」【商品化決定】",
+        "url": "https://figsoku.net/blog-entry-545472.html",
+        "note": "原型 · 开订"
       },
       {
         "id": "9bbe7113db1f",
@@ -400,20 +392,6 @@
         "title": "【アークナイツ:エンドフィールド】ぬーどるストッパーフィギュア「チェン・センユー」フィギュア【彩色原型公開】",
         "orig_title": "【アークナイツ:エンドフィールド】ぬーどるストッパーフィギュア「チェン・センユー」フィギュア【彩色原型公開】",
         "url": "https://figsoku.net/blog-entry-545456.html",
-        "note": "原型"
-      },
-      {
-        "id": "2325334932c0",
-        "src": "Hobby Japan Web",
-        "cat": "media",
-        "tags": [
-          "原型"
-        ],
-        "thumb": "thumbs/news/2325334932c0.webp",
-        "img": "https://hjweb.jp/wp-content/uploads/2026/12/328_05_261023-005.jpg",
-        "title": "海洋堂「リボルテック アメイジング・ヤマグチ」シリーズから スパイダーマンにゲッター1(OVA Ver.)などヒーロー続々登場!!",
-        "orig_title": "海洋堂「リボルテック アメイジング・ヤマグチ」シリーズから スパイダーマンにゲッター1(OVA Ver.)などヒーロー続々登場!!",
-        "url": "https://hjweb.jp/article/2927097/",
         "note": "原型"
       }
     ]

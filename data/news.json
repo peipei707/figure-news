@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 06:16",
+  "updated": "2026-12-28 06:40",
   "cats": {
     "event": "展会公告",
     "official": "厂商官博",
@@ -72,6 +72,236 @@
     }
   },
   "items": [
+    {
+      "id": "d2b47b1e6386",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "プラモデル「HG アルトアイゼン・リーゼ」レビュー「伊達に大きくなったわけではないぞ…！」完全新規造形で圧巻のボリューム、充実の武装展開ギミックを再現",
+      "summary": "様々なロボットアニメの機体が登場する人気ゲームソフト『スーパーロボット大戦』シリーズで主人公が搭乗する機体は魅力的なものが多く、プラモデルとしても発売されてきました。本記事では2026年12月5日発売のプラモデル「HG アルトアイゼン・リーゼ」をレビューします。",
+      "url": "https://hobby.watch.impress.co.jp/docs/review/2166646.html",
+      "day": "2026-12-27",
+      "at": "2026-12-27 23:00",
+      "tags": [
+        "测评"
+      ],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/646/001.jpg",
+      "thumb": "thumbs/news/d2b47b1e6386.webp"
+    },
+    {
+      "id": "8384e3dcdc7f",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "映画「バットマン」シリーズに登場するバットモービルが1/64スケールのガチャで登場。全3種がラインナップ",
+      "summary": "タカラトミーアーツは、ガチャ商品「ホビーガチャEX バットマン バットモービル -COMPLETE EDITION-」を2027年1月上旬に発売する。価格は1回500円。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2165467.html",
+      "day": "2026-12-27",
+      "at": "2026-12-27 23:00",
+      "tags": [
+        "可动"
+      ],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2165/467/005.jpg",
+      "thumb": "thumbs/news/8384e3dcdc7f.webp"
+    },
+    {
+      "id": "45628fc63e09",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "「30MS オプションボディパーツ アトリエベースボディ01[カラーA]」「30MS スケールアトリエウエア(浴衣01)」レビューシリーズ初の布製コスチュームと、それを着るためのシンプルな素体が登場",
+      "summary": "BANDAI SPIRITSは「30 MINUTES SISTERS（30MS）」シリーズのオプションパーツ「30MS オプションボディパーツ アトリエベースボディ01[カラーA]」と「30MS スケールアトリエウエア(浴衣01)」を12月19日に発売した。",
+      "url": "https://hobby.watch.impress.co.jp/docs/review/2167184.html",
+      "day": "2026-12-27",
+      "at": "2026-12-27 23:00",
+      "tags": [
+        "测评"
+      ],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2167/184/01.jpg",
+      "thumb": "thumbs/news/45628fc63e09.webp"
+    },
+    {
+      "id": "0ebef04119c8",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【ブラウンダスト2】AMAKUNI「シャドウ・バニー エレニール」【フィギュア化決定】",
+      "summary": "フィギュア化決定 ■ブラウンダスト2「シャドウ・バニー エレニール」1/7スケールフィギュア化決定 メーカー AMAKUNI x.com/hj_shohinPR/status/2137156540045885548",
+      "url": "https://figsoku.net/blog-entry-545488.html",
+      "day": "2026-12-27",
+      "at": "2026-12-27 20:33",
+      "tags": [],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261227_1798374772089-200x150.jpg",
+      "thumb": "thumbs/news/0ebef04119c8.webp"
+    },
+    {
+      "id": "889545caf87d",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【食玩】「MOBILITY JOINT GUNDAM VOL.13」【明日発売】",
+      "summary": "2026年7月17日 13時予約開始 ■12月28日発売・動画追加 ■一般流通で2026年7月17日 13時予約開始 「Amazon」で見る 「あみあみ」で見る 「DMM」で見る 「ホビーサーチ」で見る 「ホビーリンク […]",
+      "url": "https://figsoku.net/blog-entry-511927.html",
+      "day": "2026-12-27",
+      "at": "2026-12-27 19:28",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20260717_1784242855597-200x150.jpg",
+      "thumb": "thumbs/news/889545caf87d.webp"
+    },
+    {
+      "id": "4a7f6a729ab2",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "「BLITZWAY」×『ニーア オートマタ』！「2B」1/6スケールのハイエンドアクションフィギュアが登場！シリコーン製ボディで自然なシルエットに【スクウェア・エニックス】",
+      "summary": "超精密・高精細2Bのアクションフィギュアがラインナップ 古今東西さまざまなゲームや映画のキャラクターを立体化するスクウェア・エニックスの造形を紹介する当コーナー。 2017年に発売された大人気タイトル『ニーア オートマ […]",
+      "url": "https://hjweb.jp/article/2930499/",
+      "day": "2026-12-27",
+      "at": "2026-12-27 19:00",
+      "tags": [
+        "可动",
+        "测评"
+      ],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/0cda1940ff21bcc8cf01b630643bd35b-819x1024.jpg",
+      "thumb": "thumbs/news/4a7f6a729ab2.webp"
+    },
+    {
+      "id": "870ea84c32d9",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "“缶スプレーメタリック”の「部分塗装」できらっと光る仕上げを目指す！HJスタッフが「HG インフィニットジャスティスガンダム弐式」製作に挑戦【「ビルダーズノート」みんなで作ろうガンプラ製作キャンペーン】",
+      "summary": "2027年1月の年末年始明けまで開催中！「ビルダーズノート」みんなで作ろうガンプラ製作キャンペーン ガンプラ公式アプリ「ビルダーズノート」にて、11月～2027年1月11日（月・祝）まで「みんなで作ろうガンプラ製作キャ […]",
+      "url": "https://hjweb.jp/article/2910587/",
+      "day": "2026-12-27",
+      "at": "2026-12-27 17:00",
+      "tags": [],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/2-7-1024x683.jpg",
+      "thumb": "thumbs/news/870ea84c32d9.webp"
+    },
+    {
+      "id": "b463a2c61f06",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【原神】APEX「戦場英姿 テーマシリーズ・フォンテーヌ編」トレフィグ【30日予約開始】",
+      "summary": "2026年12月30日予約開始 ■2026年12月30日予約開始 原神 戦場英姿 テーマシリーズ・フォンテーヌ編 トレーディングフィギュア ボックス価格621元（約15,035円） 単品価格69元（約1,671円） 2 […]",
+      "url": "https://figsoku.net/blog-entry-545483.html",
+      "day": "2026-12-27",
+      "at": "2026-12-27 16:54",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261227_1798361581833-200x150.jpg",
+      "thumb": "thumbs/news/b463a2c61f06.webp"
+    },
+    {
+      "id": "6428b12ca368",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "コトブキヤ「シールドライガーver.2.0」予約受付中！ 完全リニューアルされたシールドライガーの仕様とHMMゾイド20周年記念イベント「HMM ZOIDS 20th Anniversary」のレポートをお届け！",
+      "summary": "HMMシールドライガーver.2.0情報解禁＆予約受付中! コトブキヤハイエンドマスターモデル（HMM）の第1弾として2006年に発売されたシールドライガーが、プロポーションや構造を大幅に変更し、完全リニューアルされ […]",
+      "url": "https://hjweb.jp/article/2928741/",
+      "day": "2026-12-27",
+      "at": "2026-12-27 16:00",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/4c85c234076325c638e2c305400f29d6-7-1024x683.jpg",
+      "thumb": "thumbs/news/6428b12ca368.webp"
+    },
+    {
+      "id": "90358518b51e",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【ティンクルスターナイツ】OMAHA「リィベル・ビブリオテーク」【フィギュア化決定】",
+      "summary": "フィギュア化決定 ■ティンクルスターナイツ「リィベル・ビブリオテーク」フィギュア化決定 メーカー OMAHA x.com/omh_zhli/status/2137050887944372342",
+      "url": "https://figsoku.net/blog-entry-545480.html",
+      "day": "2026-12-27",
+      "at": "2026-12-27 14:01",
+      "tags": [],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261227_1798351229423-200x150.jpg",
+      "thumb": "thumbs/news/90358518b51e.webp"
+    },
+    {
+      "id": "0b912b0df6d4",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【原神】Gift+シリーズ「ニコ・リヤン Clamor Within Ver.」フィギュア【商品情報公開・30日予約開始】",
+      "summary": "2026年12月30日予約開始 ■2026年12月30日予約開始 原神 Gift+シリーズ「ニコ・リヤン Clamor Within Ver.」1/8スケールフィギュア 価格299元（約7,239円） 2027年9月発 […]",
+      "url": "https://figsoku.net/blog-entry-545477.html",
+      "day": "2026-12-27",
+      "at": "2026-12-27 13:44",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261227_1798350208875-200x150.jpg",
+      "thumb": "thumbs/news/0b912b0df6d4.webp"
+    },
+    {
+      "id": "5448ac54d44f",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【仮面ライダーシノビ】PREMIUM DX「シノビドライバー」「テンカムソウプレート＆メンキョカイデンプレート・ハッタリ」「テンカムソウプレート＆メンキョカイデンプレート・ハッタリ」【商品化決定】",
+      "summary": "商品化決定 ■仮面ライダーシノビ「PREMIUM DX シノビドライバー」商品化決定 2027年1月8日情報解禁＆予約開始 「DX ミライドライバーセット」のスピンオフアイテムとして登場 ■PREMIUM DX「テンカ […]",
+      "url": "https://figsoku.net/blog-entry-545472.html",
+      "day": "2026-12-27",
+      "at": "2026-12-27 11:45",
+      "tags": [
+        "原型",
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261227_1798342974842-200x150.jpg",
+      "thumb": "thumbs/news/5448ac54d44f.webp"
+    },
+    {
+      "id": "1a07b0720245",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【仮面ライダーマイス】「変身ベルト DXディボーンドライバー」「DXバキボキディノソード」【動画追加】",
+      "summary": "【本日発売】 ■動画追加 ■【本日発売】 「Amazon」で見る 「駿河屋」で見る 「DMM」で見る 「ホビーサーチ」で見る 「楽天ブックス」で見る 「バトンストア」で見る 「エディオン」で見る 「楽天」で見る 「ヤフ […]",
+      "url": "https://figsoku.net/blog-entry-544917.html",
+      "day": "2026-12-27",
+      "at": "2026-12-27 11:41",
+      "tags": [],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261225_1798124581296_526-200x150.jpg",
+      "thumb": "thumbs/news/1a07b0720245.webp"
+    },
+    {
+      "id": "8a363ddfe130",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "HGシリーズ新作に「PROJECT R.E.D.」が登場！3人の「ギャバン」と「キャプテン・オメガホーン」がリアルな造形でフィギュア化",
+      "summary": "HGシリーズ、新作はPROJECT R.E.D.だ！ スーツの質感まで再現した造形、そして細部までこだわった塗装が売りのHGシリーズに、PROJECT R.E.D.が登場！ ギャバン・インフィニティら3人のギャバンと、 […]",
+      "url": "https://hjweb.jp/article/2929051/",
+      "day": "2026-12-27",
+      "at": "2026-12-27 09:00",
+      "tags": [],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/149G_01.jpg",
+      "thumb": "thumbs/news/8a363ddfe130.webp"
+    },
+    {
+      "id": "2074d7081bd4",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【食玩】装動「仮面ライダーマイス EGZ3」【2月発売決定】",
+      "summary": "発売決定 ■発売決定 食玩 装動 仮面ライダーマイス EGZ3 価格590円（税抜） 2027年2月発売予定 メーカーバンダイ 「仮面ライダーヴァルツ」「仮面ライダーディノザ」収録決定仮面ライダーマイス(先代)も企画進 […]",
+      "url": "https://figsoku.net/blog-entry-545467.html",
+      "day": "2026-12-27",
+      "at": "2026-12-27 08:35",
+      "tags": [],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261227_1798331769939-200x150.jpg",
+      "thumb": "thumbs/news/2074d7081bd4.webp"
+    },
     {
       "id": "5c3a457d1cc0",
       "src": "Figsoku",
@@ -480,20 +710,6 @@
       ],
       "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261225_1798170002033-200x150.jpg",
       "thumb": "thumbs/news/87df348b87ba.webp"
-    },
-    {
-      "id": "1a07b0720245",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【仮面ライダーマイス】「変身ベルト DXディボーンドライバー」「DXバキボキディノソード」【本日発売】",
-      "summary": "【本日発売】 ■【本日発売】 「Amazon」で見る 「DMM」で見る 「ホビーサーチ」で見る 「楽天ブックス」で見る 「エディオン」で見る 「楽天」で見る 「ヤフー」で見る 変身ベルト DXディボーンドライバー 価格 […]",
-      "url": "https://figsoku.net/blog-entry-544917.html",
-      "day": "2026-12-25",
-      "at": "2026-12-25 23:02",
-      "tags": [],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261225_1798124581296_526-200x150.jpg",
-      "thumb": "thumbs/news/1a07b0720245.webp"
     },
     {
       "id": "c011da3188b3",
@@ -3183,225 +3399,6 @@
       "tags": [],
       "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261218_1797585144954-200x150.jpg",
       "thumb": "thumbs/news/ffcfa2dd5d81.webp"
-    },
-    {
-      "id": "5c70a3366e50",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【カグラバチ】S.H.Figuarts「双城厳一」可動フィギュア【商品化決定】",
-      "summary": "商品化決定 ■カグラバチ S.H.Figuarts「双城厳一」可動フィギュア 商品化決定 x.com/t_features/status/2134136687764881627",
-      "url": "https://figsoku.net/blog-entry-544140.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 20:23",
-      "tags": [
-        "原型",
-        "可动"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261219_1797682991924-200x150.jpg",
-      "thumb": "thumbs/news/5c70a3366e50.webp"
-    },
-    {
-      "id": "13098f85c1cb",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【初音ミク】ねんどろいど「レーシングミク 2027Ver.」商品化決定【原型公開】",
-      "summary": "原型公開 ■ねんどろいど「レーシングミク 2027Ver.」商品化決定＆原型初公開 商品化決定&原型公開 x.com/gsc_kahotan/status/2134155515408105485",
-      "url": "https://figsoku.net/blog-entry-544138.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 20:22",
-      "tags": [
-        "原型"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261219_1797682941295-200x150.jpg",
-      "thumb": "thumbs/news/13098f85c1cb.webp"
-    },
-    {
-      "id": "b4951d7abc9d",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【ブルーアーカイブ】グッスマ「シロコ ブルアカみゅーじっく♪ 3D LIVE ver.Ⅱ」フィギュア【22日予約開始】",
-      "summary": "■ブルーアーカイブ G.S.Collection「シロコ ブルアカみゅーじっく♪ 3D LIVE ver.Ⅱ」 12月22日予約開始 価格 22,800円(税込) メーカー グッドスマイルカンパニー www.yout […]",
-      "url": "https://figsoku.net/blog-entry-544135.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 20:17",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261219_1797682559605-200x150.jpg",
-      "thumb": "thumbs/news/b4951d7abc9d.webp"
-    },
-    {
-      "id": "b31ef4a3d2ae",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【メタルスラッグ】アディクトイ「SV-001/I メタルスラッグ ビッグサイズソフビ」【予約開始】",
-      "summary": "予約開始 ■予約開始 「あみあみ」で見る 「DMM」で見る 「アニメイト」で見る 「ホビーストック」で見る 「ホビーサーチ」で見る 「ホビーリンク」で見る 「楽天」で見る 「ヤフー」で見る メタルスラッグ SV-001 […]",
-      "url": "https://figsoku.net/blog-entry-544131.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 20:13",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261219_1797682366324-200x150.jpg",
-      "thumb": "thumbs/news/b31ef4a3d2ae.webp"
-    },
-    {
-      "id": "5f404f30eafa",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【Amo Seo氏イラスト】Skin Studio「マーメイド」「マーメイド 異色版」美少女フィギュア【限定予約開始】",
-      "summary": "予約開始 ■あみあみ限定で予約開始 「あみあみ」で見る 「楽天」で見る 「ヤフー」で見る Amo Seo氏イラスト マーメイド 1/4 完成品スタチュー 通常版(限定販売) 価格121,000円（税込） 2027年11 […]",
-      "url": "https://figsoku.net/blog-entry-544129.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 20:11",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261219_1797682239194-200x150.jpg",
-      "thumb": "thumbs/news/5f404f30eafa.webp"
-    },
-    {
-      "id": "a83ee11c60cb",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【オリジナルロボ】MOTOR NUCLEAR「MNP-CR02DC 忠勇級 六五式・戟虎II型・突撃型 砂漠迷彩Ver.」プラモデル【予約開始・画像追加】",
-      "summary": "■画像追加 ■予約開始 「ホビーサーチ」で見る 「楽天」で見る 「ヤフー」で見る オリジナルロボ MNP-CR02DC 忠勇級 六五式・戟虎II型・突撃型 砂漠迷彩Ver. プラモデル 価格13,530円（税込） 2 […]",
-      "url": "https://figsoku.net/blog-entry-540609.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 19:00",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261218_1797598503620-200x150.jpg",
-      "thumb": "thumbs/news/a83ee11c60cb.webp"
-    },
-    {
-      "id": "13bbc77292be",
-      "src": "HobbyWatch",
-      "src_name": "Hobby Watch",
-      "cat": "media",
-      "title": "「ブルアカ」よりシロコの新たなフィギュアが12月22日に予約開始健康的な太ももが魅力。3Dライブキービジュアルのシロコが立体化！",
-      "summary": "Yostarは、Android/iOS/PC用RPG「ブルーアーカイブ（ブルアカ）」に関するフィギュア情報を公開した。",
-      "url": "https://hobby.watch.impress.co.jp/docs/news/2166317.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 18:21",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/317/1.jpg",
-      "thumb": "thumbs/news/13bbc77292be.webp"
-    },
-    {
-      "id": "bc18fb52d1d9",
-      "src": "HJWeb",
-      "src_name": "Hobby Japan Web",
-      "cat": "media",
-      "title": "ジャンフェス会場に「メガハウス」新作フィギュアが多数展示！【ワンピース、ナルト、ヒロアカ、銀魂、デジモンなど／ジャンプフェスタ2027】",
-      "summary": "ジャンプフェスタ2027フォトレポート！「メガハウス」ブースをご紹介 「ジャンプフェスタ2027」が幕張メッセで開幕！ 企業ブースの一部をフォトレポートでお届けいたします。 ジャンプフェスタ2027 会期／12月19日 […]",
-      "url": "https://hjweb.jp/article/2924966/",
-      "day": "2026-12-19",
-      "at": "2026-12-19 18:05",
-      "tags": [
-        "展会",
-        "测评"
-      ],
-      "img": "https://hjweb.jp/wp-content/uploads/2026/12/megawjfes01-1024x683.jpg",
-      "thumb": "thumbs/news/bc18fb52d1d9.webp"
-    },
-    {
-      "id": "8d296b72f468",
-      "src": "HJWeb",
-      "src_name": "Hobby Japan Web",
-      "cat": "media",
-      "title": "POP UP PARADE SP『鬼滅の刃』竈門炭治郎 無限城Ver.や 『家庭教師ヒットマンREBORN!』沢田綱吉&リボーン、『呪術廻戦』、『遊☆戯☆王デュエルモンスターズ』アイテムなどグッドスマイルカンパニーブースをピックアップ【ジャンプフェスタ2027】",
-      "summary": "ジャンプフェスタ2027フォトレポート！「グッドスマイルカンパニー」ブースをご紹介 「ジャンプフェスタ2027」が幕張メッセで開幕！ 企業ブースの一部をフォトレポートでお届けいたします。 ジャンプフェスタ2027 会期 […]",
-      "url": "https://hjweb.jp/article/2925013/",
-      "day": "2026-12-19",
-      "at": "2026-12-19 18:01",
-      "tags": [
-        "展会",
-        "测评"
-      ],
-      "img": "https://hjweb.jp/wp-content/uploads/2026/12/ae46b1f460ee46f789c27b264a6cb421-8-1024x683.jpg",
-      "thumb": "thumbs/news/8d296b72f468.webp"
-    },
-    {
-      "id": "b3215b395221",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【オリジナル可動フィギュア】CHENJI CRAFT「ゴブリン ウォーリアー」1/12可動フィギュア【制作決定】",
-      "summary": "■オリジナル可動フィギュアシリーズ「聖痕回廊」より「ゴブリン ウォーリアー」1/12スケール可動フィギュア 3種制作決定 メーカー CHENJI CRAFT weibo.com/u/7996570455?tabtyp […]",
-      "url": "https://figsoku.net/blog-entry-543998.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 18:00",
-      "tags": [
-        "可动"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261218_1797592685672-200x150.jpg",
-      "thumb": "thumbs/news/b3215b395221.webp"
-    },
-    {
-      "id": "652984f13d02",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【ヴァンパイア】コトブキヤ「リリス」「モリガン・アーンスランド」フィギュア【リリス本日発売】",
-      "summary": "【本日発売】 ■【本日発売】 「コトブキヤショップ」で見る 「Amazon」で見る 「あみあみ」で見る 「駿河屋」で見る 「DMM」で見る 「ホビーサーチ」で見る 「アニメイト」で見る 「Neowing」で見る 「楽天 […]",
-      "url": "https://figsoku.net/blog-entry-502890.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 17:30",
-      "tags": [],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20260430_1777517771378-200x150.jpg",
-      "thumb": "thumbs/news/652984f13d02.webp"
-    },
-    {
-      "id": "b48c5ca3f4ef",
-      "src": "HJWeb",
-      "src_name": "Hobby Japan Web",
-      "cat": "media",
-      "title": "『銀魂』のてのひらシリーズ新作は「神楽」と「桂小太郎」がラインナップ！キャラクター性を存分に表現したお座りポーズや細部の造形は必見！",
-      "summary": "『銀魂』新作は神楽と桂小太郎 好評のアニメ『銀魂』のてのひらシリーズからは、神楽と桂小太郎がラインナップ！ 小スケールながら細部まで作り込まれた造形とキャラクター性を存分に表現したお座りポーズが魅力満載だ。 G.E.M […]",
-      "url": "https://hjweb.jp/article/2919858/",
-      "day": "2026-12-19",
-      "at": "2026-12-19 17:00",
-      "tags": [],
-      "img": "https://hjweb.jp/wp-content/uploads/2026/12/1014_00007-819x1024.jpg",
-      "thumb": "thumbs/news/b48c5ca3f4ef.webp"
-    },
-    {
-      "id": "7138a9e71d4d",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "FigUnity「学園アイドルマスター」デフォルメフィギュア【出荷日更新・12月22日頃発売】",
-      "summary": "■【出荷日更新・12月22日頃発売】 「Amazon」で見る 「あみあみ」で見る 「駿河屋」で見る 「DMM」で見る 「ホビーサーチ」で見る 「でじたみん」で見る 「アニメイト」で見る 「Neowing」で見る 「楽 […]",
-      "url": "https://figsoku.net/blog-entry-499641.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 17:00",
-      "tags": [],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20260401_1774973408387-200x150.jpg",
-      "thumb": "thumbs/news/7138a9e71d4d.webp"
-    },
-    {
-      "id": "fee19c7dd6fb",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【軌跡シリーズ】コトブキヤ「アリサ・ラインフォルト」フィギュア【本日発売】",
-      "summary": "■【本日発売】 「Amazon」で見る 「あみあみ」で見る 「DMM」で見る 「ホビーサーチ」で見る 「でじたみん」で見る 「アニメイト」で見る 「ホビーリンク」で見る 「イエサブ」で見る 「駿河屋」で見る 「楽天ブ […]",
-      "url": "https://figsoku.net/blog-entry-506954.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 16:30",
-      "tags": [],
-      "img": "https://figsoku.net/wp-content/uploads/2026/06/202606091516571-200x150.jpg",
-      "thumb": "thumbs/news/fee19c7dd6fb.webp"
     }
   ]
 }
