@@ -1,44 +1,80 @@
 {
-  "day": "2026-12-28",
-  "data_day": "2026-12-28",
-  "generated_at": "2026-12-28 06:41",
+  "day": "2026-12-29",
+  "data_day": "2026-12-29",
+  "generated_at": "2026-12-29 10:16",
   "mode": "rule",
   "model": "",
-  "headline": "12-28 手办雷达：2 件新品 · 3 件临期截订",
-  "overview": "2026-12-28 共收录新品 2 件（可预订 0 件），活跃厂商以 AMAKUNI(1)、OMAHA(1) 为主。热门作品集中在 棕色尘埃2(1)、闪耀星骑士(1)。需重点关注：0 件新品已现满订/紧俏，3 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 41 条手办与展会动态。",
+  "headline": "12-29 手办雷达：39 件新品 · 2 件临期截订",
+  "overview": "2026-12-29 共收录新品 39 件（可预订 11 件），活跃厂商以 万代(17)、FuRyu(3) 为主。热门作品集中在 高达(14)、宝可梦(4)。需重点关注：21 件新品已现满订/紧俏，2 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 38 条手办与展会动态。",
   "stats": {
-    "new_items": 2,
-    "preorder": 0,
-    "scarce": 0,
-    "closing_3d": 3,
-    "closing_7d": 3,
-    "alerts_today": 8,
-    "news_48h": 41
+    "new_items": 39,
+    "preorder": 11,
+    "scarce": 21,
+    "closing_3d": 2,
+    "closing_7d": 2,
+    "alerts_today": 10,
+    "news_48h": 38
   },
   "highlights": [
     {
-      "k": "HPOI/142237",
-      "day": "2026-12-28",
-      "title": "闪耀星骑士 莉贝尔·碧布里欧提克",
-      "maker": "OMAHA",
+      "k": "HPOI/142284",
+      "day": "2026-12-29",
+      "title": "POP UP PARADE 古立特宇宙 宝多六花 GUTS队员 L尺寸",
+      "maker": "良笑",
       "scale": "",
       "price": "价格未定",
-      "badge": "关注 284",
+      "badge": "关注 189",
       "tone": "ok",
-      "meta": "OMAHA · 价格未定",
-      "reason": "HPOI 关注 284 / 想买 76"
+      "meta": "良笑 · 价格未定",
+      "reason": "HPOI 关注 189 / 想买 49"
     },
     {
-      "k": "HPOI/142246",
-      "day": "2026-12-28",
-      "title": "棕色尘埃2 棕色尘埃2 艾尼尔 夜色流影兔女郎",
-      "maker": "AMAKUNI",
-      "scale": "1/7",
+      "k": "NinNinGame/277631",
+      "day": "2026-12-29",
+      "title": "1/60: Mobile Suit Gundam SEED - GAT-X105 Strike Gundam (Limited Reissue)",
+      "maker": "万代",
+      "scale": "1/60",
+      "price": "44 美元（≈¥312）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "万代 · 1/60 · 44 美元（≈¥312）",
+      "reason": "1 站满订"
+    },
+    {
+      "k": "NinNinGame/277630",
+      "day": "2026-12-29",
+      "title": "MG 1/100: Mobile Suit Gundam SEED Destiny - ZGMF-X42S Destiny Gundam (Extreme Blast Mode) (Limited Reissue)",
+      "maker": "万代",
+      "scale": "1/100",
+      "price": "44 美元（≈¥312）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "万代 · 1/100 · 44 美元（≈¥312）",
+      "reason": "1 站满订"
+    },
+    {
+      "k": "NinNinGame/277627",
+      "day": "2026-12-29",
+      "title": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - GAT-X103AP Verde Buster Gundam (Limited Reissue)",
+      "maker": "万代",
+      "scale": "1/144",
+      "price": "26 美元（≈¥185）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "万代 · 1/144 · 26 美元（≈¥185）",
+      "reason": "1 站满订"
+    },
+    {
+      "k": "HPOI/142265",
+      "day": "2026-12-29",
+      "title": "TENITOL Nachoneko 甘城猫猫 制服",
+      "maker": "FuRyu",
+      "scale": "",
       "price": "价格未定",
-      "badge": "关注 18",
+      "badge": "关注 27",
       "tone": "ok",
-      "meta": "AMAKUNI · 1/7 · 价格未定",
-      "reason": "HPOI 关注 18 / 想买 2"
+      "meta": "FuRyu · 价格未定",
+      "reason": "HPOI 关注 27 / 想买 8"
     }
   ],
   "alerts": [
@@ -48,52 +84,110 @@
       "severity": "high",
       "name": "リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版",
       "badge": "临期截订",
-      "title": "即将截订：明天截订（12-29）",
+      "title": "即将截订：今天截订（12-29）",
       "detail": "Prime 1 Studio · 238,590 日元 · 满订 1 站",
-      "text": "【临期截订】リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版 — 即将截订：明天截订（12-29）"
-    },
-    {
-      "k": "TokyoFigure/1767",
-      "type": "closing_soon",
-      "severity": "high",
-      "name": "コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\"",
-      "badge": "临期截订",
-      "title": "即将截订：今天截订（12-28）",
-      "detail": "Prime 1 Studio · 153,890 日元 · 满订 1 站",
-      "text": "【临期截订】コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\" — 即将截订：今天截订（12-28）"
-    },
-    {
-      "k": "HPOI/142199",
-      "type": "heat_surge",
-      "severity": "high",
-      "name": "想紧紧抱住的宠物 Azalea",
-      "badge": "人气飙升",
-      "title": "HPOI 人气飙升 (+197)",
-      "detail": "关注 156→309 · 想买 34→53 · 预订 3→5",
-      "text": "【人气飙升】想紧紧抱住的宠物 Azalea — HPOI 人气飙升 (+197)"
-    },
-    {
-      "k": "HPOI/142207",
-      "type": "heat_surge",
-      "severity": "med",
-      "name": "女神装置 欲望少女 护士",
-      "badge": "人气飙升",
-      "title": "HPOI 人气飙升 (+77)",
-      "detail": "关注 67→121 · 想买 16→26 · 预订 0→1",
-      "text": "【人气飙升】女神装置 欲望少女 护士 — HPOI 人气飙升 (+77)"
+      "text": "【临期截订】リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版 — 即将截订：今天截订（12-29）"
     },
     {
       "k": "HPOI/142237",
-      "type": "hot_new",
-      "severity": "med",
+      "type": "heat_surge",
+      "severity": "high",
       "name": "闪耀星骑士 莉贝尔·碧布里欧提克",
-      "badge": "高热新品",
-      "title": "多站同步热门新品（1 站 · 热度 463）",
-      "detail": "OMAHA · 价格未定",
-      "text": "【高热新品】闪耀星骑士 莉贝尔·碧布里欧提克 — 多站同步热门新品（1 站 · 热度 463）"
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+153)",
+      "detail": "关注 284→382 · 想买 76→99 · 预订 9→12",
+      "text": "【人气飙升】闪耀星骑士 莉贝尔·碧布里欧提克 — HPOI 人气飙升 (+153)"
+    },
+    {
+      "k": "HPOI/141904",
+      "type": "heat_surge",
+      "severity": "med",
+      "name": "肉感少女 磁吸 千春 上半身/下半身",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+117)",
+      "detail": "关注 136→199 · 想买 34→58 · 预订 1→3",
+      "text": "【人气飙升】肉感少女 磁吸 千春 上半身/下半身 — HPOI 人气飙升 (+117)"
+    },
+    {
+      "k": "GoodSmile/1148404",
+      "type": "sold_out",
+      "severity": "high",
+      "name": "本阿弥あずさ 1/7スケールフィギュア",
+      "badge": "新满订",
+      "title": "满订站数增至 1 站",
+      "detail": "全网 2 站收录，较前次新增满订渠道",
+      "text": "【新满订】本阿弥あずさ 1/7スケールフィギュア — 满订站数增至 1 站"
+    },
+    {
+      "k": "HPOI/142188",
+      "type": "low_stock",
+      "severity": "med",
+      "name": "肉感少女 千金的秘密指导 薇奥莱特",
+      "badge": "余量紧俏",
+      "title": "新出现余量紧俏信号",
+      "detail": "全网 3 站收录",
+      "text": "【余量紧俏】肉感少女 千金的秘密指导 薇奥莱特 — 新出现余量紧俏信号"
     }
   ],
   "news_picks": [
+    {
+      "id": "1608084db26e",
+      "src": "Toyark 欧美可动",
+      "cat": "west",
+      "tags": [
+        "原型",
+        "开订"
+      ],
+      "thumb": "thumbs/news/1608084db26e.webp",
+      "img": "https://www.toyark.com/wp-content/uploads/2026/12/Manglors-Infinite-Legions-Preview.jpg",
+      "title": "Infinite Legions: Manglors Full Reveal and Pre-Orders Begin January 1st",
+      "orig_title": "Infinite Legions: Manglors Full Reveal and Pre-Orders Begin January 1st",
+      "url": "https://www.toyark.com/2026/12/28/infinite-legions-manglors-full-reveal-and-pre-orders-begin-january-1st-604187",
+      "note": "原型 · 开订 · 可动"
+    },
+    {
+      "id": "d49050bed78b",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/d49050bed78b.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798468468396-200x150.jpg",
+      "title": "【勝利の女神:NIKKE】ホビーサクラ「レッドフード＆ラピ イラストVer. “私の理想”」フィギュア【彩色原型公開】",
+      "orig_title": "【勝利の女神:NIKKE】ホビーサクラ「レッドフード＆ラピ イラストVer. “私の理想”」フィギュア【彩色原型公開】",
+      "url": "https://figsoku.net/blog-entry-545562.html",
+      "note": "原型"
+    },
+    {
+      "id": "3a91429f7e0a",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/3a91429f7e0a.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798452704888-200x150.jpg",
+      "title": "【東方Project】PalVerse「東方紅魔郷 ver.」トレフィグ【商品化決定】",
+      "orig_title": "【東方Project】PalVerse「東方紅魔郷 ver.」トレフィグ【商品化決定】",
+      "url": "https://figsoku.net/blog-entry-545552.html",
+      "note": "原型"
+    },
+    {
+      "id": "4bed3e375d3b",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "原型",
+        "开订"
+      ],
+      "thumb": "thumbs/news/4bed3e375d3b.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798452499014-200x150.jpg",
+      "title": "【とある科学の超電磁砲】Re▼Dress「食蜂操祈 1/4 常盤台中学体操服Ver.」フィギュア 彩色原型公開【1月予約開始】",
+      "orig_title": "【とある科学の超電磁砲】Re▼Dress「食蜂操祈 1/4 常盤台中学体操服Ver.」フィギュア 彩色原型公開【1月予約開始】",
+      "url": "https://figsoku.net/blog-entry-545548.html",
+      "note": "原型 · 开订"
+    },
     {
       "id": "5448ac54d44f",
       "src": "Figsoku 速报",
@@ -110,88 +204,32 @@
       "note": "原型 · 开订"
     },
     {
-      "id": "9bbe7113db1f",
-      "src": "Hobby Watch",
-      "cat": "media",
+      "id": "9007717c0c3b",
+      "src": "GSC Kahotan 官博",
+      "cat": "official",
       "tags": [
-        "展会",
-        "公告"
+        "开订",
+        "测评"
       ],
-      "thumb": "thumbs/news/9bbe7113db1f.webp",
-      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2167/895/001.jpg",
-      "title": "展示イベント「ボークスF.S.S.シリーズ展 ミニキャラバン in 神戸SR 2026冬」本日最終日！「SAV 1/144 ブーレイ T-232スプートニク」「SAV 1/100 カルバリィC （暫定型式）」がイベント限定販売",
-      "orig_title": "展示イベント「ボークスF.S.S.シリーズ展 ミニキャラバン in 神戸SR 2026冬」本日最終日！「SAV 1/144 ブーレイ T-232スプートニク」「SAV 1/100 カルバリィC （暫定型式）」がイベント限定販売",
-      "url": "https://hobby.watch.impress.co.jp/docs/news/2167895.html",
-      "note": "展会 · 公告"
-    },
-    {
-      "id": "945a9a5ce3ad",
-      "src": "Hobby Watch",
-      "cat": "media",
-      "tags": [
-        "展会"
-      ],
-      "thumb": "thumbs/news/945a9a5ce3ad.webp",
-      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/212/01.jpg",
-      "title": "ぶら下がりポーズで展示！ 「MG 1/100 スペルビア ジンクス」がホビーオンラインショップで予約中！【ガンダムベース撮り下ろし】",
-      "orig_title": "ぶら下がりポーズで展示！ 「MG 1/100 スペルビア ジンクス」がホビーオンラインショップで予約中！【ガンダムベース撮り下ろし】",
-      "url": "https://hobby.watch.impress.co.jp/docs/special/2168212.html",
-      "note": "展会"
-    },
-    {
-      "id": "2a13202dada2",
-      "src": "Hobby Watch",
-      "cat": "media",
-      "tags": [
-        "展会"
-      ],
-      "thumb": "thumbs/news/2a13202dada2.webp",
-      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/233/01.jpg",
-      "title": "ゲーム「GUNDAM ROGUE ORBIT」のガンプラ続々発売！ 「HG 1/144 ケリィース」と「HG 1/144 バウバラム」がガンダムベースに展示中【ガンダムベース撮り下ろし】",
-      "orig_title": "ゲーム「GUNDAM ROGUE ORBIT」のガンプラ続々発売！ 「HG 1/144 ケリィース」と「HG 1/144 バウバラム」がガンダムベースに展示中【ガンダムベース撮り下ろし】",
-      "url": "https://hobby.watch.impress.co.jp/docs/special/2168233.html",
-      "note": "展会"
-    },
-    {
-      "id": "732c1e522dcb",
-      "src": "Figsoku 速报",
-      "cat": "media",
-      "tags": [
-        "原型"
-      ],
-      "thumb": "thumbs/news/732c1e522dcb.webp",
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261226_1798293997752-200x150.jpg",
-      "title": "【アークナイツ:エンドフィールド】ぬーどるストッパーフィギュア「チェン・センユー」フィギュア【彩色原型公開】",
-      "orig_title": "【アークナイツ:エンドフィールド】ぬーどるストッパーフィギュア「チェン・センユー」フィギュア【彩色原型公開】",
-      "url": "https://figsoku.net/blog-entry-545456.html",
-      "note": "原型"
-    },
-    {
-      "id": "2325334932c0",
-      "src": "Hobby Japan Web",
-      "cat": "media",
-      "tags": [
-        "原型"
-      ],
-      "thumb": "thumbs/news/2325334932c0.webp",
-      "img": "https://hjweb.jp/wp-content/uploads/2026/12/328_05_261023-005.jpg",
-      "title": "海洋堂「リボルテック アメイジング・ヤマグチ」シリーズから スパイダーマンにゲッター1(OVA Ver.)などヒーロー続々登場!!",
-      "orig_title": "海洋堂「リボルテック アメイジング・ヤマグチ」シリーズから スパイダーマンにゲッター1(OVA Ver.)などヒーロー続々登場!!",
-      "url": "https://hjweb.jp/article/2927097/",
-      "note": "原型"
+      "thumb": "thumbs/news/9007717c0c3b.webp",
+      "img": "https://stat.ameba.jp/user_images/20261120/18/gsc-kahotan-e/47/62/j/o0800100615843624918.jpg",
+      "title": "「ねんどろいど アーリ K/DA FIRESTARTER Ver.」をご紹介",
+      "orig_title": "「ねんどろいど アーリ K/DA FIRESTARTER Ver.」をご紹介",
+      "url": "https://ameblo.jp/gsc-mikatan/entry-12985117702.html",
+      "note": "开订 · 测评"
     }
   ],
   "week": {
-    "range": "12-22 ~ 12-28",
-    "headline": "本周手办雷达（12-22 ~ 12-28）：323 件新品 · 3 件 7 日截订",
-    "overview": "近 7 天（12-22 ~ 12-28）共收录 323 件新品，活跃厂商：万代(41)、Good Smile Company(26)、良笑(12)；热门作品：电锯人(11)、排球少年!!(11)、海贼王(10)。未来 7 天有 3 件商品截订，近 7 天同步捕获 171 条行业与展会动态。",
+    "range": "12-23 ~ 12-29",
+    "headline": "本周手办雷达（12-23 ~ 12-29）：294 件新品 · 2 件 7 日截订",
+    "overview": "近 7 天（12-23 ~ 12-29）共收录 294 件新品，活跃厂商：万代(38)、良笑(12)、FuRyu(11)；热门作品：高达(14)、电锯人(11)、漫威(9)。未来 7 天有 2 件商品截订，近 7 天同步捕获 161 条行业与展会动态。",
     "stats": {
-      "new_items": 323,
-      "preorder": 196,
-      "scarce": 140,
-      "closing_7d": 3,
-      "alerts_7d": 175,
-      "news_7d": 171
+      "new_items": 294,
+      "preorder": 167,
+      "scarce": 147,
+      "closing_7d": 2,
+      "alerts_7d": 165,
+      "news_7d": 161
     },
     "highlights": [
       {
@@ -205,6 +243,18 @@
         "tone": "ok",
         "meta": "Pink Charm · 1/6 · 29,800 日元（≈¥1,229）",
         "reason": "HPOI 关注 730 / 想买 275"
+      },
+      {
+        "k": "HPOI/142237",
+        "day": "2026-12-28",
+        "title": "闪耀星骑士 莉贝尔·碧布里欧提克",
+        "maker": "OMAHA",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 382",
+        "tone": "ok",
+        "meta": "OMAHA · 价格未定",
+        "reason": "HPOI 关注 382 / 想买 99"
       },
       {
         "k": "HPOI/141994",
@@ -231,18 +281,6 @@
         "reason": "HPOI 关注 309 / 想买 53"
       },
       {
-        "k": "HPOI/141904",
-        "day": "2026-12-22",
-        "title": "肉感少女 磁吸 千春 上半身/下半身",
-        "maker": "Insight",
-        "scale": "1/5",
-        "price": "10,780 日元（≈¥444）",
-        "badge": "余量紧俏",
-        "tone": "soon",
-        "meta": "Insight · 1/5 · 10,780 日元（≈¥444）",
-        "reason": "余量紧俏 · 3 站同步 · HPOI 关注 136 / 想买 34"
-      },
-      {
         "k": "HPOI/142093",
         "day": "2026-12-25",
         "title": "出包王女DARKNESS 古手川唯 圣诞装",
@@ -262,49 +300,49 @@
         "severity": "high",
         "name": "リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版",
         "badge": "临期截订",
-        "title": "即将截订：明天截订（12-29）",
+        "title": "即将截订：今天截订（12-29）",
         "detail": "Prime 1 Studio · 238,590 日元 · 满订 1 站",
-        "text": "【临期截订】リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版 — 即将截订：明天截订（12-29）"
-      },
-      {
-        "k": "TokyoFigure/1767",
-        "type": "closing_soon",
-        "severity": "high",
-        "name": "コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\"",
-        "badge": "临期截订",
-        "title": "即将截订：今天截订（12-28）",
-        "detail": "Prime 1 Studio · 153,890 日元 · 满订 1 站",
-        "text": "【临期截订】コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\" — 即将截订：今天截订（12-28）"
-      },
-      {
-        "k": "HPOI/142199",
-        "type": "heat_surge",
-        "severity": "high",
-        "name": "想紧紧抱住的宠物 Azalea",
-        "badge": "人气飙升",
-        "title": "HPOI 人气飙升 (+197)",
-        "detail": "关注 156→309 · 想买 34→53 · 预订 3→5",
-        "text": "【人气飙升】想紧紧抱住的宠物 Azalea — HPOI 人气飙升 (+197)"
-      },
-      {
-        "k": "HPOI/142207",
-        "type": "heat_surge",
-        "severity": "med",
-        "name": "女神装置 欲望少女 护士",
-        "badge": "人气飙升",
-        "title": "HPOI 人气飙升 (+77)",
-        "detail": "关注 67→121 · 想买 16→26 · 预订 0→1",
-        "text": "【人气飙升】女神装置 欲望少女 护士 — HPOI 人气飙升 (+77)"
+        "text": "【临期截订】リアルエリートマスターライン TEKKEN 8 ニーナ・ウィリアムズ DX版 — 即将截订：今天截订（12-29）"
       },
       {
         "k": "HPOI/142237",
-        "type": "hot_new",
-        "severity": "med",
+        "type": "heat_surge",
+        "severity": "high",
         "name": "闪耀星骑士 莉贝尔·碧布里欧提克",
-        "badge": "高热新品",
-        "title": "多站同步热门新品（1 站 · 热度 463）",
-        "detail": "OMAHA · 价格未定",
-        "text": "【高热新品】闪耀星骑士 莉贝尔·碧布里欧提克 — 多站同步热门新品（1 站 · 热度 463）"
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+153)",
+        "detail": "关注 284→382 · 想买 76→99 · 预订 9→12",
+        "text": "【人气飙升】闪耀星骑士 莉贝尔·碧布里欧提克 — HPOI 人气飙升 (+153)"
+      },
+      {
+        "k": "HPOI/141904",
+        "type": "heat_surge",
+        "severity": "med",
+        "name": "肉感少女 磁吸 千春 上半身/下半身",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+117)",
+        "detail": "关注 136→199 · 想买 34→58 · 预订 1→3",
+        "text": "【人气飙升】肉感少女 磁吸 千春 上半身/下半身 — HPOI 人气飙升 (+117)"
+      },
+      {
+        "k": "GoodSmile/1148404",
+        "type": "sold_out",
+        "severity": "high",
+        "name": "本阿弥あずさ 1/7スケールフィギュア",
+        "badge": "新满订",
+        "title": "满订站数增至 1 站",
+        "detail": "全网 2 站收录，较前次新增满订渠道",
+        "text": "【新满订】本阿弥あずさ 1/7スケールフィギュア — 满订站数增至 1 站"
+      },
+      {
+        "k": "HPOI/142188",
+        "type": "low_stock",
+        "severity": "med",
+        "name": "肉感少女 千金的秘密指导 薇奥莱特",
+        "badge": "余量紧俏",
+        "title": "新出现余量紧俏信号",
+        "detail": "全网 3 站收录",
+        "text": "【余量紧俏】肉感少女 千金的秘密指导 薇奥莱特 — 新出现余量紧俏信号"
       }
     ],
     "news_picks": [
@@ -323,6 +361,64 @@
         "note": "原型"
       },
       {
+        "id": "1608084db26e",
+        "src": "Toyark 欧美可动",
+        "cat": "west",
+        "tags": [
+          "原型",
+          "开订"
+        ],
+        "thumb": "thumbs/news/1608084db26e.webp",
+        "img": "https://www.toyark.com/wp-content/uploads/2026/12/Manglors-Infinite-Legions-Preview.jpg",
+        "title": "Infinite Legions: Manglors Full Reveal and Pre-Orders Begin January 1st",
+        "orig_title": "Infinite Legions: Manglors Full Reveal and Pre-Orders Begin January 1st",
+        "url": "https://www.toyark.com/2026/12/28/infinite-legions-manglors-full-reveal-and-pre-orders-begin-january-1st-604187",
+        "note": "原型 · 开订 · 可动"
+      },
+      {
+        "id": "d49050bed78b",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/d49050bed78b.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798468468396-200x150.jpg",
+        "title": "【勝利の女神:NIKKE】ホビーサクラ「レッドフード＆ラピ イラストVer. “私の理想”」フィギュア【彩色原型公開】",
+        "orig_title": "【勝利の女神:NIKKE】ホビーサクラ「レッドフード＆ラピ イラストVer. “私の理想”」フィギュア【彩色原型公開】",
+        "url": "https://figsoku.net/blog-entry-545562.html",
+        "note": "原型"
+      },
+      {
+        "id": "3a91429f7e0a",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/3a91429f7e0a.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798452704888-200x150.jpg",
+        "title": "【東方Project】PalVerse「東方紅魔郷 ver.」トレフィグ【商品化決定】",
+        "orig_title": "【東方Project】PalVerse「東方紅魔郷 ver.」トレフィグ【商品化決定】",
+        "url": "https://figsoku.net/blog-entry-545552.html",
+        "note": "原型"
+      },
+      {
+        "id": "4bed3e375d3b",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型",
+          "开订"
+        ],
+        "thumb": "thumbs/news/4bed3e375d3b.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798452499014-200x150.jpg",
+        "title": "【とある科学の超電磁砲】Re▼Dress「食蜂操祈 1/4 常盤台中学体操服Ver.」フィギュア 彩色原型公開【1月予約開始】",
+        "orig_title": "【とある科学の超電磁砲】Re▼Dress「食蜂操祈 1/4 常盤台中学体操服Ver.」フィギュア 彩色原型公開【1月予約開始】",
+        "url": "https://figsoku.net/blog-entry-545548.html",
+        "note": "原型 · 开订"
+      },
+      {
         "id": "5448ac54d44f",
         "src": "Figsoku 速报",
         "cat": "media",
@@ -336,67 +432,10 @@
         "orig_title": "【仮面ライダーシノビ】PREMIUM DX「シノビドライバー」「テンカムソウプレート＆メンキョカイデンプレート・ハッタリ」「テンカムソウプレート＆メンキョカイデンプレート・ハッタリ」【商品化決定】",
         "url": "https://figsoku.net/blog-entry-545472.html",
         "note": "原型 · 开订"
-      },
-      {
-        "id": "9bbe7113db1f",
-        "src": "Hobby Watch",
-        "cat": "media",
-        "tags": [
-          "展会",
-          "公告"
-        ],
-        "thumb": "thumbs/news/9bbe7113db1f.webp",
-        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2167/895/001.jpg",
-        "title": "展示イベント「ボークスF.S.S.シリーズ展 ミニキャラバン in 神戸SR 2026冬」本日最終日！「SAV 1/144 ブーレイ T-232スプートニク」「SAV 1/100 カルバリィC （暫定型式）」がイベント限定販売",
-        "orig_title": "展示イベント「ボークスF.S.S.シリーズ展 ミニキャラバン in 神戸SR 2026冬」本日最終日！「SAV 1/144 ブーレイ T-232スプートニク」「SAV 1/100 カルバリィC （暫定型式）」がイベント限定販売",
-        "url": "https://hobby.watch.impress.co.jp/docs/news/2167895.html",
-        "note": "展会 · 公告"
-      },
-      {
-        "id": "945a9a5ce3ad",
-        "src": "Hobby Watch",
-        "cat": "media",
-        "tags": [
-          "展会"
-        ],
-        "thumb": "thumbs/news/945a9a5ce3ad.webp",
-        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/212/01.jpg",
-        "title": "ぶら下がりポーズで展示！ 「MG 1/100 スペルビア ジンクス」がホビーオンラインショップで予約中！【ガンダムベース撮り下ろし】",
-        "orig_title": "ぶら下がりポーズで展示！ 「MG 1/100 スペルビア ジンクス」がホビーオンラインショップで予約中！【ガンダムベース撮り下ろし】",
-        "url": "https://hobby.watch.impress.co.jp/docs/special/2168212.html",
-        "note": "展会"
-      },
-      {
-        "id": "2a13202dada2",
-        "src": "Hobby Watch",
-        "cat": "media",
-        "tags": [
-          "展会"
-        ],
-        "thumb": "thumbs/news/2a13202dada2.webp",
-        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/233/01.jpg",
-        "title": "ゲーム「GUNDAM ROGUE ORBIT」のガンプラ続々発売！ 「HG 1/144 ケリィース」と「HG 1/144 バウバラム」がガンダムベースに展示中【ガンダムベース撮り下ろし】",
-        "orig_title": "ゲーム「GUNDAM ROGUE ORBIT」のガンプラ続々発売！ 「HG 1/144 ケリィース」と「HG 1/144 バウバラム」がガンダムベースに展示中【ガンダムベース撮り下ろし】",
-        "url": "https://hobby.watch.impress.co.jp/docs/special/2168233.html",
-        "note": "展会"
-      },
-      {
-        "id": "732c1e522dcb",
-        "src": "Figsoku 速报",
-        "cat": "media",
-        "tags": [
-          "原型"
-        ],
-        "thumb": "thumbs/news/732c1e522dcb.webp",
-        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261226_1798293997752-200x150.jpg",
-        "title": "【アークナイツ:エンドフィールド】ぬーどるストッパーフィギュア「チェン・センユー」フィギュア【彩色原型公開】",
-        "orig_title": "【アークナイツ:エンドフィールド】ぬーどるストッパーフィギュア「チェン・センユー」フィギュア【彩色原型公開】",
-        "url": "https://figsoku.net/blog-entry-545456.html",
-        "note": "原型"
       }
     ]
   },
   "tips": [
-    "未来 7 天共 3 件商品截订，建议优先核对「预订」与「异动」视图。"
+    "未来 7 天共 2 件商品截订，建议优先核对「预订」与「异动」视图。"
   ]
 }

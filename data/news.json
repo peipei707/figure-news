@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 06:40",
+  "updated": "2026-12-29 10:15",
   "cats": {
     "event": "展会公告",
     "official": "厂商官博",
@@ -18,14 +18,14 @@
       "name": "Hobby Watch",
       "cat": "media",
       "status": "ok",
-      "count": 13,
+      "count": 12,
       "note": ""
     },
     "HJWeb": {
       "name": "Hobby Japan Web",
       "cat": "media",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "note": ""
     },
     "WonderFestival": {
@@ -39,14 +39,14 @@
       "name": "GSC Kahotan 官博",
       "cat": "official",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "note": ""
     },
     "MaxFactory": {
       "name": "MaxFactory / figma",
       "cat": "official",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "note": ""
     },
     "NativeBlog": {
@@ -72,6 +72,369 @@
     }
   },
   "items": [
+    {
+      "id": "e73e142ae6fe",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【ダンガンロンパ】F:NEX「七海 千秋 illustration by めつぶしあんこ」フィギュア【予約開始】",
+      "summary": "予約開始 ■予約開始 「DMM」で見る 「アニメイト」で見る 「ホビーストック」で見る 「楽天」で見る 「ヤフー」で見る ダンガンロンパ 七海 千秋 illustration by めつぶしあんこ 価格27,500円（ […]",
+      "url": "https://figsoku.net/blog-entry-545573.html",
+      "day": "2026-12-29",
+      "at": "2026-12-29 09:21",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261229_1798507263439_046-200x150.jpg",
+      "thumb": "thumbs/news/e73e142ae6fe.webp"
+    },
+    {
+      "id": "092a63f3e57b",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【にじさんじ】F:NEX「加賀美ハヤト」フィギュア【限定予約開始】",
+      "summary": "予約開始 ※コメント禁止記事です ■予約開始 「フリューホビーモール」で見る 加賀美ハヤト 1/7スケールフィギュア 価格24,750円（税込） 2027年10月発売予定 メーカーフリュー 「にじさんじ」加賀美ハヤト、 […]",
+      "url": "https://figsoku.net/blog-entry-545570.html",
+      "day": "2026-12-29",
+      "at": "2026-12-29 09:09",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261229_1798506506919_434-200x150.jpg",
+      "thumb": "thumbs/news/092a63f3e57b.webp"
+    },
+    {
+      "id": "795c5e6634a5",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "「ダンガンロンパシリーズ」より「七海 千秋」が「天使と悪魔」をテーマにしたイラスト姿でフィギュア化",
+      "summary": "フリューは、同社高品質ホビーブランド「F:NEX」より、フィギュア「七海 千秋 illustration by めつぶしあんこ」をFURYU HOBBY MALLほかにて12月29日より予約受付を開始する。発送は2027年10月を予定し、価格は27,500円。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2167451.html",
+      "day": "2026-12-29",
+      "at": "2026-12-29 09:00",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2167/451/main.jpg",
+      "thumb": "thumbs/news/795c5e6634a5.webp"
+    },
+    {
+      "id": "0e5b43fa1960",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "にじさんじの加賀美ハヤトさんをライブの世界観たっぷりに再現した1/7スケールフィギュアが登場F:NEXから2027年10月発売予定",
+      "summary": "フリューは、同社のホビーブランド「F:NEX」より「加賀美ハヤト 1/7 スケールフィギュア」を発売する。価格は24,750円。12月29日10時より予約を受け付ける。期間は2027年1月27日23時59分まで。商品の発送は2027年10月の予定。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2168441.html",
+      "day": "2026-12-29",
+      "at": "2026-12-29 09:00",
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/441/013.jpg",
+      "thumb": "thumbs/news/0e5b43fa1960.webp"
+    },
+    {
+      "id": "e89fe0a1c9a4",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【トリッカル・もちもちほっペ大作戦】Cerberus Project「ギデオン」デフォルメフィギュア【来週予約開始】",
+      "summary": "【来週予約開始】 ■【来週予約開始】 x.com/bellday72/status/2137473644209336528 トリッカル・もちもちほっペ大作戦 ギデオン デフォルメフィギュア 価格6,380円（税込） 2 […]",
+      "url": "https://figsoku.net/blog-entry-543922.html",
+      "day": "2026-12-29",
+      "at": "2026-12-29 08:47",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261218_1797577536884-200x150.jpg",
+      "thumb": "thumbs/news/e89fe0a1c9a4.webp"
+    },
+    {
+      "id": "1608084db26e",
+      "src": "Toyark",
+      "src_name": "Toyark 欧美可动",
+      "cat": "west",
+      "title": "Infinite Legions: Manglors Full Reveal and Pre-Orders Begin January 1st",
+      "summary": "In early November, Four Horsemen revealed their surprise early release of the Infinite Legions Manglord 1/12 Scale Figure. This early bird figure was…",
+      "url": "https://www.toyark.com/2026/12/28/infinite-legions-manglors-full-reveal-and-pre-orders-begin-january-1st-604187",
+      "day": "2026-12-29",
+      "at": "2026-12-29 05:58",
+      "tags": [
+        "原型",
+        "开订",
+        "可动"
+      ],
+      "img": "https://www.toyark.com/wp-content/uploads/2026/12/Manglors-Infinite-Legions-Preview.jpg",
+      "thumb": "thumbs/news/1608084db26e.webp"
+    },
+    {
+      "id": "4c4dccf5a805",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "フィギュア「PERIHAPI! おきがえちゅう ピアプロキャラクターズ 2」2027年1月発売。「KAITO」「MEIKO」「雪ミク」が新たに登場",
+      "summary": "タカラトミーアーツは、フィギュア「PERIHAPI! おきがえちゅう ピアプロキャラクターズ 2」を2027年1月に発売する。シークレット4種を含む全8種あり、価格は1個1,870円。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2164990.html",
+      "day": "2026-12-28",
+      "at": "2026-12-28 23:00",
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2164/990/002.jpg",
+      "thumb": "thumbs/news/4c4dccf5a805.webp"
+    },
+    {
+      "id": "107c24b57eb1",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【アズールプロミリア】AniGame「ノノ」フィギュア【Amazon予約開始】",
+      "summary": "【Amazon予約開始】 ■予約開始 「Amazon」で見る 「あみあみ」で見る 「DMM」で見る 「アニメイト」で見る 「ホビーサーチ」で見る 「ホビーリンク」で見る 「楽天」で見る 「ヤフー」で見る アズールプロミ […]",
+      "url": "https://figsoku.net/blog-entry-544998.html",
+      "day": "2026-12-28",
+      "at": "2026-12-28 23:00",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261225_1798166786087-200x150.jpg",
+      "thumb": "thumbs/news/107c24b57eb1.webp"
+    },
+    {
+      "id": "d49050bed78b",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【勝利の女神:NIKKE】ホビーサクラ「レッドフード＆ラピ イラストVer. “私の理想”」フィギュア【彩色原型公開】",
+      "summary": "彩色原型公開 ■勝利の女神：NIKKE「レッドフード＆ラピ イラストVer. “私の理想”」1/7スケールフィギュア 彩色原型公開 メーカー ホビーサクラ weibo.com/7615356727/Ry222n4ft",
+      "url": "https://figsoku.net/blog-entry-545562.html",
+      "day": "2026-12-28",
+      "at": "2026-12-28 22:35",
+      "tags": [
+        "原型"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798468468396-200x150.jpg",
+      "thumb": "thumbs/news/d49050bed78b.webp"
+    },
+    {
+      "id": "7a7edc3c783b",
+      "src": "Toyark",
+      "src_name": "Toyark 欧美可动",
+      "cat": "west",
+      "title": "Mythic Legions – Scarlet Abyss Pre-Orders",
+      "summary": "Now that the Mythic Legions – Scarlet Abyss pre-orders direct from Four Horsemen have ended, additional retailers can begin their offerings. The Myth…",
+      "url": "https://www.toyark.com/2026/12/28/mythic-legions-scarlet-abyss-pre-orders-604183",
+      "day": "2026-12-28",
+      "at": "2026-12-28 21:22",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://www.toyark.com/wp-content/uploads/2026/12/Mythic-Legions-Scarlet-Abyss.webp",
+      "thumb": "thumbs/news/7a7edc3c783b.webp"
+    },
+    {
+      "id": "90c6da3103a4",
+      "src": "Toyark",
+      "src_name": "Toyark 欧美可动",
+      "cat": "west",
+      "title": "NECA 12 Days of Downloads 2026 Days 9-12",
+      "summary": "Additional visual guides have been released, finishing off this year’s “12 Days of Downloads” from NECA. Each guide showcases a specific license, the…",
+      "url": "https://www.toyark.com/2026/12/28/neca-12-days-of-downloads-2026-days-9-12-604177",
+      "day": "2026-12-28",
+      "at": "2026-12-28 20:53",
+      "tags": [],
+      "img": "https://www.toyark.com/wp-content/uploads/2026/12/NECA-12-Days-of-Downloads-2026-Day-012.jpg",
+      "thumb": "thumbs/news/90c6da3103a4.webp"
+    },
+    {
+      "id": "dff08e39a44d",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【ゾイド】AZシリーズ「AZ-19 ライガーゼロシュナイダー」【近日予約開始・追記】",
+      "summary": "近日予約開始 ■ゾイド ADVANCED Zi SERIES「AZ-19EX ライガーゼロ専用 シュナイダーユニット オリジナルカラー」近日予約開始 国内：タカラトミーモール限定商品 ユニット（パーツ）のみの商品 x. […]",
+      "url": "https://figsoku.net/blog-entry-545526.html",
+      "day": "2026-12-28",
+      "at": "2026-12-28 20:48",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798429113156-200x150.jpg",
+      "thumb": "thumbs/news/dff08e39a44d.webp"
+    },
+    {
+      "id": "2af936547ad7",
+      "src": "Toyark",
+      "src_name": "Toyark 欧美可动",
+      "cat": "west",
+      "title": "Godzilla vs Destroyah – Hiya Toys Burning Godzilla",
+      "summary": "Hiya Toys is releasing a Burning Godzilla figure from the 1995 movie Godzilla vs Destroyah. This Godzilla figure stands at 7″ tall, and includes two…",
+      "url": "https://www.toyark.com/2026/12/28/godzilla-vs-destroyah-hiya-toys-burning-godzilla-604166",
+      "day": "2026-12-28",
+      "at": "2026-12-28 20:42",
+      "tags": [],
+      "img": "https://www.toyark.com/wp-content/uploads/2026/12/Hiya-Burning-Godzilla-001.jpg",
+      "thumb": "thumbs/news/2af936547ad7.webp"
+    },
+    {
+      "id": "f45320ce0e14",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【アークナイツ】Gift＋シリーズ「アーミヤ 野趣の時間VER.」「スカジ 野趣の時間VER.」フィギュア【本日発売】",
+      "summary": "予約開始 ■予約開始 「あみあみ」で見る 「駿河屋」で見る 「DMM」で見る 「ホビーサーチ」で見る 「アニメイト」で見る 「ホビーストック」で見る 「Neowing」で見る 「楽天ブックス」で見る 「Amazon」で […]",
+      "url": "https://figsoku.net/blog-entry-502831.html",
+      "day": "2026-12-28",
+      "at": "2026-12-28 19:44",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/uploads/2026/04/202604291522021-200x150.jpg",
+      "thumb": "thumbs/news/f45320ce0e14.webp"
+    },
+    {
+      "id": "3a91429f7e0a",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【東方Project】PalVerse「東方紅魔郷 ver.」トレフィグ【商品化決定】",
+      "summary": "商品化決定 ■東方Project PalVerse「東方紅魔郷 ver.」トレフィグ 商品化決定 x.com/bushi_hobby_jp/status/2137473676098638209",
+      "url": "https://figsoku.net/blog-entry-545552.html",
+      "day": "2026-12-28",
+      "at": "2026-12-28 18:12",
+      "tags": [
+        "原型"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798452704888-200x150.jpg",
+      "thumb": "thumbs/news/3a91429f7e0a.webp"
+    },
+    {
+      "id": "4bed3e375d3b",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【とある科学の超電磁砲】Re▼Dress「食蜂操祈 1/4 常盤台中学体操服Ver.」フィギュア 彩色原型公開【1月予約開始】",
+      "summary": "2027年1月予約開始予定 ■とある科学の超電磁砲T Re▼Dress「食蜂操祈 1/4 常盤台中学体操服Ver.」フィギュア 彩色原型公開、2027年1月予約開始予定 メーカー メディコス・エンタテインメント 価格2 […]",
+      "url": "https://figsoku.net/blog-entry-545548.html",
+      "day": "2026-12-28",
+      "at": "2026-12-28 18:09",
+      "tags": [
+        "原型",
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798452499014-200x150.jpg",
+      "thumb": "thumbs/news/4bed3e375d3b.webp"
+    },
+    {
+      "id": "82ea055a54f9",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【メガミデバイス】瞳デカールセット「皇巫 アメノウズメ 陽光(サンシャイン) 用」「皇巫 ツクヨミ ファビュラス 用」【予約開始】",
+      "summary": "予約開始 ■予約開始 「ホビーサーチ」で見る 「楽天」で見る 「ヤフー」で見る メガミデバイス瞳デカールセット21 皇巫 アメノウズメ 陽光(サンシャイン) 用 価格1,100円（税込） 2027年1月発売予定 メーカ […]",
+      "url": "https://figsoku.net/blog-entry-545546.html",
+      "day": "2026-12-28",
+      "at": "2026-12-28 18:05",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798452181622_251-200x150.jpg",
+      "thumb": "thumbs/news/82ea055a54f9.webp"
+    },
+    {
+      "id": "a18196fa8781",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "【受賞全作品にプロモデラー・林哲平がコメント】ビルダーズノート「第2回 製作ノートコンテスト」受賞作品をまとめてご紹介！ガンプラモデラーの製作と完成品を要チェック！【ビルダーズノートアプリ】",
+      "summary": "ビルダーズノート「第2回 製作ノートコンテスト」受賞作品を紹介！ 8月25日（火）～11月1日（日）にかけて、ガンプラ公式アプリ「ビルダーズノート」内で開催された「第 2 回製作ノートコンテスト」。アプリの「製作ノート […]",
+      "url": "https://hjweb.jp/article/2764241/",
+      "day": "2026-12-28",
+      "at": "2026-12-28 17:00",
+      "tags": [
+        "测评"
+      ],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/07/4c85c234076325c638e2c305400f29d6-23-1024x683.jpg",
+      "thumb": "thumbs/news/a18196fa8781.webp"
+    },
+    {
+      "id": "9007717c0c3b",
+      "src": "GSC_Kahotan",
+      "src_name": "GSC Kahotan 官博",
+      "cat": "official",
+      "title": "「ねんどろいど アーリ K/DA FIRESTARTER Ver.」をご紹介",
+      "summary": "みなさまごきげんよう。 グッドスマイルカンパニー企画部のカホタンです。 さてさて本日は、ご予約受付中の 「 ねんどろいど アーリ K/DA FIRESTARTER Ver. 」 をご紹介いたします！ ご予約は こちら ねんどろいど アーリ K/DA FIRESTARTER Ver.｜グッドスマイル…",
+      "url": "https://ameblo.jp/gsc-mikatan/entry-12985117702.html",
+      "day": "2026-12-28",
+      "at": "2026-12-28 16:00",
+      "tags": [
+        "开订",
+        "测评"
+      ],
+      "img": "https://stat.ameba.jp/user_images/20261120/18/gsc-kahotan-e/47/62/j/o0800100615843624918.jpg",
+      "thumb": "thumbs/news/9007717c0c3b.webp"
+    },
+    {
+      "id": "38200529089c",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "童友社、「トランスフォーマー／ダークサイド・ムーン」よりプラモデル「AMK PRO シリーズ メガトロン」が登場！",
+      "summary": "童友社は、プラモデル「トランスフォーマー／ダークサイド・ムーン AMK PRO シリーズ メガトロン」を2027年1から2月に発売する。価格は27,280円。",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2168604.html",
+      "day": "2026-12-28",
+      "at": "2026-12-28 15:36",
+      "tags": [],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/604/000.jpg",
+      "thumb": "thumbs/news/38200529089c.webp"
+    },
+    {
+      "id": "0a765709ce81",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "『ワイルド・スピード』よりMINI GTのミニカー「ダッジ・チャージャー」「Honda S2000」があみあみで予約受付中「MAX」仕様のチャージャーとジョニー・トランの「S2000 VeilSide Millenium」",
+      "summary": "海外メーカー「TSM-Model」は、ミニカーブランド「MINI GT」より「1/64 ダッジ・チャージャー『ワイルド・スピード』(Fast ＆ Furious)Dominic Toretto」を2027年5月に、「1/64 Honda S2000 VeilSide Millenium 『ワイルド…",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2168508.html",
+      "day": "2026-12-28",
+      "at": "2026-12-28 11:22",
+      "tags": [
+        "开订",
+        "可动"
+      ],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2168/508/000.jpg",
+      "thumb": "thumbs/news/0a765709ce81.webp"
+    },
+    {
+      "id": "ad0e6bc62188",
+      "src": "HJWeb",
+      "src_name": "Hobby Japan Web",
+      "cat": "media",
+      "title": "発売が待ち遠しいコトブキヤ最新ガールズプラモ！ ロールアウトで話題をよんだ「轟雷2」に水着な「バーゼラルド」、メガミデバイス「夜トゥ」をご紹介！",
+      "summary": "［コトブキヤ］NEWITEM ●発売元／コトブキヤ 轟雷2ロールアウト 秋の全日本模型ホビーショーで企画進行中との発表がされたフレームアームズ・ガール版の轟雷2がついにロールアウト！ 完全新規造形で新素体を採用。外装は […]",
+      "url": "https://hjweb.jp/article/2927258/",
+      "day": "2026-12-28",
+      "at": "2026-12-28 11:00",
+      "tags": [
+        "测评"
+      ],
+      "img": "https://hjweb.jp/wp-content/uploads/2026/12/8d345173f0d29095e6c9e7c558758a53-731x1024.jpg",
+      "thumb": "thumbs/news/ad0e6bc62188.webp"
+    },
+    {
+      "id": "e839b7ced5ea",
+      "src": "HobbyWatch",
+      "src_name": "Hobby Watch",
+      "cat": "media",
+      "title": "フィギュアブランド「TENITOL petit」シリーズからイラストレーター・Nachonekoさんが天使衣装で立体化",
+      "summary": "フリューは、同社のフィギュアブランド「TENITOL」の[petit]シリーズよりフィギュア「TENITOL Nachoneko 天使ver. [petit]」をECサイト「FURYU HOBBY MALL」にて12月28日10時より予約受付を開始した。発送は2027年6月を予定し、価格は3,30…",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2167748.html",
+      "day": "2026-12-28",
+      "at": "2026-12-28 09:00",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2167/748/main.jpg",
+      "thumb": "thumbs/news/e839b7ced5ea.webp"
+    },
     {
       "id": "d2b47b1e6386",
       "src": "HobbyWatch",
@@ -3045,360 +3408,6 @@
       "tags": [],
       "img": "https://hjweb.jp/wp-content/uploads/2026/12/p295_06-1024x637.jpg",
       "thumb": "thumbs/news/2a6692d0aa5a.webp"
-    },
-    {
-      "id": "cb2d1b3a431b",
-      "src": "InsightBlog",
-      "src_name": "Insight 官网",
-      "cat": "official",
-      "title": "【2026年12月】出荷商品のお知らせ",
-      "summary": "インサイトの商品の出荷予定をお知らせいたします。 ※販売店様への商品着荷日は地域によって異なります。また、天候不順などにより出荷日が変更になる場合もございます。※発表時現在の情報です。諸般の事情により、変更・延期・中止と […]",
-      "url": "https://ape-insight.jp/shipping-info_2026-12/",
-      "day": "2026-12-21",
-      "at": "2026-12-21 09:48",
-      "tags": [
-        "延期",
-        "公告"
-      ],
-      "img": "https://ape-insight.jp/wp-content/uploads/2025/10/blog-13-1024x576.jpg",
-      "thumb": "thumbs/news/cb2d1b3a431b.webp"
-    },
-    {
-      "id": "855eb7283c44",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【遊戯王】「ミレニアム・アイ COMPLETE EDITION」「千年パズル COMPLETE EDITION-絆の鎖-」なりきり玩具【23日予約締切】",
-      "summary": "【23日予約締切】 ■【23日予約締切】 「プレミアムバンダイ」で見る 遊☆戯☆王デュエルモンスターズ ミレニアム・アイ COMPLETE EDITION 価格6,050円（税込） 2027年5月発売予定 メーカーバン […]",
-      "url": "https://figsoku.net/blog-entry-539284.html",
-      "day": "2026-12-21",
-      "at": "2026-12-21 04:07",
-      "tags": [],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261127_1795749672183-200x150.jpg",
-      "thumb": "thumbs/news/855eb7283c44.webp"
-    },
-    {
-      "id": "ad61021840cf",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【ウルトラマン】ウルトラ怪獣シリーズ「ガヴァドン(C)」ソフビ【予約開始】",
-      "summary": "予約開始 ■予約開始 「Amazon」で見る 「楽天」で見る 「ヤフー」で見る ウルトラマン ウルトラ怪獣シリーズ 263 ガヴァドン(C) 価格990円（税込） 2027年2月発売予定 メーカーバンダイ JANコード […]",
-      "url": "https://figsoku.net/blog-entry-544193.html",
-      "day": "2026-12-20",
-      "at": "2026-12-20 23:01",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261221_1797778856907-200x150.jpg",
-      "thumb": "thumbs/news/ad61021840cf.webp"
-    },
-    {
-      "id": "bbaacfbbf502",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【ステラソラ】デザインココ「魔王ちゃん(水着)」フィギュア【予約開始】",
-      "summary": "2026年12月20日予約開始 ■2026年12月20日予約開始 「デザインココ」で見る ステラソラ 魔王ちゃん(水着) 1/7スケールフィギュア 価格24,970円（税込） 2028年1月発売予定 メーカーデザインコ […]",
-      "url": "https://figsoku.net/blog-entry-544185.html",
-      "day": "2026-12-20",
-      "at": "2026-12-20 21:04",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261220_1797757274187-200x150.jpg",
-      "thumb": "thumbs/news/bbaacfbbf502.webp"
-    },
-    {
-      "id": "81290d6e0995",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【ステラソラ】クレーネル「ヴェルジュ(バニー)」フィギュア【限定予約開始】",
-      "summary": "予約開始 ■一部ショップ限定で予約開始 「あみあみ」で見る 「DMM」で見る 「楽天ブックス」で見る 「アニプレックス」で見る 「楽天」で見る 「ヤフー」で見る ステラソラ ヴェルジュ(バニー) 1/7スケールフィギュ […]",
-      "url": "https://figsoku.net/blog-entry-544183.html",
-      "day": "2026-12-20",
-      "at": "2026-12-20 21:01",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261220_1797771655556-200x150.jpg",
-      "thumb": "thumbs/news/81290d6e0995.webp"
-    },
-    {
-      "id": "5ff53960b05d",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【書籍】「HJメカニクス30 特集:ファイブスター物語 モーターヘッド・サーガ」【明日発売】",
-      "summary": "■【明日発売】 「あみあみ」で見る 「駿河屋」で見る 「でじたみん楽天」で見る 「楽天」で見る 「ヤフー」で見る 書籍 HJメカニクス30 特集:ファイブスター物語 モーターヘッド・サーガ 価格2,750円（税込） […]",
-      "url": "https://figsoku.net/blog-entry-533396.html",
-      "day": "2026-12-20",
-      "at": "2026-12-20 20:22",
-      "tags": [],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261101_1793522572998-200x150.jpg",
-      "thumb": "thumbs/news/5ff53960b05d.webp"
-    },
-    {
-      "id": "0bdc2d388173",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【負けヒロインが多すぎる！】グッスマ「八奈見杏菜 水着Ver.」フィギュア【明日発売】",
-      "summary": "【明日発売】 ■【明日発売】 「グッドスマイルオンライン」で見る 「Amazon」で見る 「あみあみ」で見る 「DMM」で見る 「ホビーサーチ」で見る 「アニメイト」で見る 「ホビーストック」で見る 「イエサブ」で見る […]",
-      "url": "https://figsoku.net/blog-entry-499892.html",
-      "day": "2026-12-20",
-      "at": "2026-12-20 19:40",
-      "tags": [],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20260403_1775185237061-200x150.jpg",
-      "thumb": "thumbs/news/0bdc2d388173.webp"
-    },
-    {
-      "id": "09b9a53a7295",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【マジンガー】食玩SMP「グレートマジンガー」プラモデル【明日発売】",
-      "summary": "【明日発売】 ■【明日発売】 「Amazon」で見る 「あみあみ」で見る 「DMM」で見る 「ホビーサーチ」で見る 「でじたみん」で見る 「Neowing」で見る 「駿河屋」で見る 「でじたみん楽天」で見る 「でじたみ […]",
-      "url": "https://figsoku.net/blog-entry-501502.html",
-      "day": "2026-12-20",
-      "at": "2026-12-20 17:20",
-      "tags": [],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20260420_1776667657508-200x150.jpg",
-      "thumb": "thumbs/news/09b9a53a7295.webp"
-    },
-    {
-      "id": "7d5bb63bce0f",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【ザ・ウルトラマン】FFAF「メロス ブルーVer.」可動フィギュアフィギュア【ワンフェス限定販売決定】",
-      "summary": "発売決定 ■ワンダーフェスティバル2027[冬]で販売予定 ザ・ウルトラマン FFAF メロス ブルーVer. 価格14,080円（税込） メーカーFutureファクトリー 50個限定生産!Futureファクトリーのア […]",
-      "url": "https://figsoku.net/blog-entry-544168.html",
-      "day": "2026-12-20",
-      "at": "2026-12-20 16:59",
-      "tags": [
-        "展会",
-        "可动"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261220_1797757060358-200x150.jpg",
-      "thumb": "thumbs/news/7d5bb63bce0f.webp"
-    },
-    {
-      "id": "c37cf49fa015",
-      "src": "HJWeb",
-      "src_name": "Hobby Japan Web",
-      "cat": "media",
-      "title": "100円ショップアイテムなどで作れる?! プラモにぴったりな 「お手軽ヴィネット製作」の“神レシピ”！身近なもので台座を作ってみよう。",
-      "summary": "身近なもので台座を作ってみよう！ スケールモデルやガンプラ、キャラクターモデルのキットを、さまざまな便利テクニックとともにご紹介していく本連載。今回は、あなたが作った模型をさらに魅力的に見せてくれる「台座」を、身近なも […]",
-      "url": "https://hjweb.jp/article/2905153/",
-      "day": "2026-12-20",
-      "at": "2026-12-20 16:00",
-      "tags": [
-        "测评"
-      ],
-      "img": "https://hjweb.jp/wp-content/uploads/2026/12/HJ_27_01_271-273_2-1024x692.jpg",
-      "thumb": "thumbs/news/c37cf49fa015.webp"
-    },
-    {
-      "id": "8d8e96da6578",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【パズル＆ドラゴンズ】メディコス「守護の超越神・アテナ」フィギュア【限定予約開始】",
-      "summary": "限定予約開始 ■限定予約開始 「メディコスショップ」で見る パズル＆ドラゴンズ 守護の超越神・アテナ 価格26,400円（税込） 2027年2月発売予定 メーカーメディコス・エンタテインメント JANコード457024 […]",
-      "url": "https://figsoku.net/blog-entry-544166.html",
-      "day": "2026-12-20",
-      "at": "2026-12-20 15:03",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261220_1797750131233-200x150.jpg",
-      "thumb": "thumbs/news/8d8e96da6578.webp"
-    },
-    {
-      "id": "e230daaf973e",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【仮面ライダー剣】CSM「キングラウザー」「ラウズカードセット」【キングラウザー明日予約締切】",
-      "summary": "2026年11月12日 16時予約開始 ■動画追加 ■2026年11月12日 16時予約開始 2026年12月21日 23時予約終了 「プレミアムバンダイ」で見る 仮面ライダー剣 CSMキングラウザー 価格44,000 […]",
-      "url": "https://figsoku.net/blog-entry-535749.html",
-      "day": "2026-12-20",
-      "at": "2026-12-20 14:55",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261112_1794453350012-200x150.jpg",
-      "thumb": "thumbs/news/e230daaf973e.webp"
-    },
-    {
-      "id": "3077e5dc9521",
-      "src": "HobbyWatch",
-      "src_name": "Hobby Watch",
-      "cat": "media",
-      "title": "「ブルーアーカイブ」のプラモデル「30MP アリス（メイド）」のパッケージ画像初公開！12月26日発売予定",
-      "summary": "BANDAI SPIRITSは、プラモデル「30MP アリス（メイド）」のパッケージ画像を公開した。発売は12月26日を予定しており、価格は6,050円。",
-      "url": "https://hobby.watch.impress.co.jp/docs/news/2166341.html",
-      "day": "2026-12-20",
-      "at": "2026-12-20 11:37",
-      "tags": [
-        "原型"
-      ],
-      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/341/001.jpg",
-      "thumb": "thumbs/news/3077e5dc9521.webp"
-    },
-    {
-      "id": "a736e032654d",
-      "src": "HJWeb",
-      "src_name": "Hobby Japan Web",
-      "cat": "media",
-      "title": "【フィギュア最新情報】トレーディングフィギュア「CHILLfigg」に『とある科学の超電磁砲T』が全6種でラインナップ",
-      "summary": "［VISION］NEWITEM CHILLfigg とある科学の超電磁砲T ●発売元／VISION●18000円（BOX）、3000円（単品）、2027年3月予定●約16cm●全6種 掲載号のご購入はこちら ▼ 関連記事 […]",
-      "url": "https://hjweb.jp/article/2914628/",
-      "day": "2026-12-20",
-      "at": "2026-12-20 10:00",
-      "tags": [],
-      "img": "https://hjweb.jp/wp-content/uploads/2026/12/35297a1b2882d4943cd60c01e982ef80-838x1024.jpg",
-      "thumb": "thumbs/news/a736e032654d.webp"
-    },
-    {
-      "id": "ebbcc63004c5",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【メタルスラッグ】YOLOPARK「メタルスラッグ3」組立キット【近日登場】",
-      "summary": "近日登場 ■メタルスラッグ3「AMK MINI PRO 乗り物＆キャラクターシリーズ」組立キット 近日予約開始 メーカー YOLOPARK x.com/yolopark/status/21342272421881570 […]",
-      "url": "https://figsoku.net/blog-entry-544142.html",
-      "day": "2026-12-20",
-      "at": "2026-12-20 03:31",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261219_1797683122786-200x150.jpg",
-      "thumb": "thumbs/news/ebbcc63004c5.webp"
-    },
-    {
-      "id": "4f2adbfea810",
-      "src": "Toyark",
-      "src_name": "Toyark 欧美可动",
-      "cat": "west",
-      "title": "McDonald’s – NECA Hamburglar Figure",
-      "summary": "Pre-orders are starting to go up for the new McDonald’s – Hamburglar Ultimate 7″ Scale Figure from NECA. The figure includes two interchangeable face…",
-      "url": "https://www.toyark.com/2026/12/19/mcdonalds-neca-hamburglar-figure-604015",
-      "day": "2026-12-20",
-      "at": "2026-12-20 02:50",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://www.toyark.com/wp-content/uploads/2026/12/NECA-Hamburglar-007.jpg",
-      "thumb": "thumbs/news/4f2adbfea810.webp"
-    },
-    {
-      "id": "e457582c5e76",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【フィギュア・プラモほか】コトブキヤオンラインショップ「年末大感謝祭2026」【明日終了】",
-      "summary": "12月8日開始 ■フィギュア・プラモほか コトブキヤオンラインショップ「年末大感謝祭2026」開催決定 最大32,000円分の会員ランク別クーポンを配布予定 開催期間 2026年12月8日（火）11:00～2026年1 […]",
-      "url": "https://figsoku.net/blog-entry-541237.html",
-      "day": "2026-12-20",
-      "at": "2026-12-20 01:00",
-      "tags": [],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261204_1796376067969-200x150.jpg",
-      "thumb": "thumbs/news/e457582c5e76.webp"
-    },
-    {
-      "id": "825e10e11c9d",
-      "src": "HobbyWatch",
-      "src_name": "Hobby Watch",
-      "cat": "media",
-      "title": "風をまといながら弓を引く！「アズールプロミリア シンフォーリア」【あみあみ展示撮り下ろし】ウッドエルフの少女をフィギュア化",
-      "summary": "APEX-TOYSより、2027年10月に発売予定の1/7スケールフィギュア「アズールプロミリア シンフォーリア」。こちらは、Manjuuが手掛けるファンタジーワールドRPG「アズールプロミリア」に登場するウッドエルフの少女「シンフォーリア」を立体化したものだ。",
-      "url": "https://hobby.watch.impress.co.jp/docs/special/2165701.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 23:00",
-      "tags": [
-        "展会"
-      ],
-      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2165/701/1.jpg",
-      "thumb": "thumbs/news/825e10e11c9d.webp"
-    },
-    {
-      "id": "34ac02a32411",
-      "src": "HobbyWatch",
-      "src_name": "Hobby Watch",
-      "cat": "media",
-      "title": "錬金術士も今日はバカンス気分！「ユミアのアトリエ ～追憶の錬金術士と幻創の地～ ユミア・リースフェルト 水着Style」【あみあみ展示撮り下ろし】ビーチボールを小脇に抱えた水着姿のユミアを立体化",
-      "summary": "キューズQより、2027年9月に発売予定の1/7スケールフィギュア「ユミア・リースフェルト 水着Style」。こちらは、コーエーテクモゲームスのRPG「ユミアのアトリエ ～追憶の錬金術士と幻創の地～」に登場する主人公「ユミア・リースフェルト」を立体化したものだ。",
-      "url": "https://hobby.watch.impress.co.jp/docs/special/2165758.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 23:00",
-      "tags": [
-        "展会"
-      ],
-      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2165/758/1.jpg",
-      "thumb": "thumbs/news/34ac02a32411.webp"
-    },
-    {
-      "id": "11aa257d1861",
-      "src": "HobbyWatch",
-      "src_name": "Hobby Watch",
-      "cat": "media",
-      "title": "ガチャ「サンリオキャラクターズ 憧れショートケーキガール」12月中旬発売！ハローキティたちが苺のショートケーキをモチーフにミニフィギュア化",
-      "summary": "タカラトミーアーツは、ガチャ商品「サンリオキャラクターズ 憧れショートケーキガール」を12月中旬に発売する。価格は1回400円。",
-      "url": "https://hobby.watch.impress.co.jp/docs/news/2159599.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 23:00",
-      "tags": [],
-      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2159/599/01.jpg",
-      "thumb": "thumbs/news/11aa257d1861.webp"
-    },
-    {
-      "id": "079f09f91197",
-      "src": "HobbyWatch",
-      "src_name": "Hobby Watch",
-      "cat": "media",
-      "title": "夢の杖を掲げて大空へ！「カードキャプターさくら クリアカード編 木之本桜 -soar-」【あみあみ展示撮り下ろし】星をモチーフにしたバトルコスチューム姿で立体化",
-      "summary": "PROOFより、2027年7月に発売予定の1/7スケールフィギュア「木之本桜 -soar-」。こちらは、CLAMPによる漫画を原作としたアニメ「カードキャプターさくら クリアカード編」より、主人公の「木之本桜」を立体化したものだ。",
-      "url": "https://hobby.watch.impress.co.jp/docs/special/2165425.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 23:00",
-      "tags": [
-        "展会"
-      ],
-      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2165/425/1.jpg",
-      "thumb": "thumbs/news/079f09f91197.webp"
-    },
-    {
-      "id": "33c75ada95de",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【ガンプラ・プラモ再販】ホビーサーチ通常&抽選販売【抽選販売・明日受付終了】",
-      "summary": "■抽選販開始 www.1999.co.jp/search?typ1_c=109&cat=gundam&state=&sold=0&sortid=7&searchkey=バ […]",
-      "url": "https://figsoku.net/blog-entry-520511.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 21:52",
-      "tags": [
-        "再贩"
-      ],
-      "img": "https://figsoku.net/wp-content/uploads/thumbnail/520511.jpg?t=1797564509",
-      "thumb": "thumbs/news/33c75ada95de.webp"
-    },
-    {
-      "id": "ffcfa2dd5d81",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【ホビー福袋】プラム「フィギュア福袋」「プラモデル福袋」販売決定【20日12時通販開始！】",
-      "summary": "■プラム「フィギュア福袋」「プラモデル福袋」販売決定 12月20日12時通販開始 ▼販売ページ plumwebshop.com/item-list?categoryId=45290 ■秋葉原と投げの県諏訪での現地販売 […]",
-      "url": "https://figsoku.net/blog-entry-543962.html",
-      "day": "2026-12-19",
-      "at": "2026-12-19 21:15",
-      "tags": [],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261218_1797585144954-200x150.jpg",
-      "thumb": "thumbs/news/ffcfa2dd5d81.webp"
     }
   ]
 }

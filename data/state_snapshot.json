@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-28",
-  "updated": "2026-12-28 06:40",
+  "day": "2026-12-29",
+  "updated": "2026-12-29 10:15",
   "rows": {
     "HPOI/139055": {
       "source": "HPOI",
@@ -58611,11 +58611,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 522,
-      "wants": 100,
+      "follows": 533,
+      "wants": 108,
       "preorders": 12,
       "owned": 1,
-      "stats_date": "2026-12-28"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141789": {
       "source": "HPOI",
@@ -62696,11 +62696,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027年第二季度",
-      "follows": 1,
-      "wants": 1,
+      "follows": 2,
+      "wants": 2,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141915": {
       "source": "HPOI",
@@ -62715,11 +62715,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2026-12",
-      "follows": 6,
-      "wants": 1,
+      "follows": 10,
+      "wants": 2,
       "preorders": 1,
       "owned": 1,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141914": {
       "source": "HPOI",
@@ -62734,11 +62734,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2026-12",
-      "follows": 6,
-      "wants": 1,
+      "follows": 14,
+      "wants": 5,
       "preorders": 0,
       "owned": 1,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141911": {
       "source": "HPOI",
@@ -62753,11 +62753,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 30,
-      "wants": 2,
+      "follows": 37,
+      "wants": 5,
       "preorders": 2,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141907": {
       "source": "HPOI",
@@ -62776,7 +62776,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141905": {
       "source": "HPOI",
@@ -62795,7 +62795,7 @@
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141904": {
       "source": "HPOI",
@@ -62810,11 +62810,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-06",
-      "follows": 136,
-      "wants": 34,
-      "preorders": 1,
+      "follows": 199,
+      "wants": 58,
+      "preorders": 3,
       "owned": 2,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141903": {
       "source": "HPOI",
@@ -62833,7 +62833,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141902": {
       "source": "HPOI",
@@ -62848,11 +62848,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-12",
-      "follows": 31,
-      "wants": 9,
+      "follows": 38,
+      "wants": 10,
       "preorders": 0,
       "owned": 1,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141901": {
       "source": "HPOI",
@@ -62871,7 +62871,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141900": {
       "source": "HPOI",
@@ -62886,11 +62886,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-02",
-      "follows": 0,
+      "follows": 1,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141899": {
       "source": "HPOI",
@@ -62909,7 +62909,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141898": {
       "source": "HPOI",
@@ -62928,7 +62928,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141897": {
       "source": "HPOI",
@@ -62943,11 +62943,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-02",
-      "follows": 0,
+      "follows": 1,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141896": {
       "source": "HPOI",
@@ -62966,7 +62966,7 @@
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141895": {
       "source": "HPOI",
@@ -62985,7 +62985,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141894": {
       "source": "HPOI",
@@ -63004,7 +63004,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141893": {
       "source": "HPOI",
@@ -63023,7 +63023,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141889": {
       "source": "HPOI",
@@ -63042,7 +63042,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141888": {
       "source": "HPOI",
@@ -63061,7 +63061,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141887": {
       "source": "HPOI",
@@ -63076,11 +63076,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-04",
-      "follows": 1,
+      "follows": 2,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141886": {
       "source": "HPOI",
@@ -63099,7 +63099,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141885": {
       "source": "HPOI",
@@ -63118,7 +63118,7 @@
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141879": {
       "source": "HPOI",
@@ -63133,11 +63133,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-10",
-      "follows": 33,
-      "wants": 9,
-      "preorders": 0,
+      "follows": 42,
+      "wants": 12,
+      "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141878": {
       "source": "HPOI",
@@ -63171,11 +63171,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-07",
-      "follows": 1,
-      "wants": 0,
+      "follows": 2,
+      "wants": 2,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141870": {
       "source": "HPOI",
@@ -63190,11 +63190,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-09",
-      "follows": 8,
-      "wants": 3,
-      "preorders": 3,
+      "follows": 11,
+      "wants": 2,
+      "preorders": 5,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141868": {
       "source": "HPOI",
@@ -63209,11 +63209,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-11",
-      "follows": 25,
-      "wants": 24,
-      "preorders": 2,
+      "follows": 31,
+      "wants": 27,
+      "preorders": 4,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141865": {
       "source": "HPOI",
@@ -63228,11 +63228,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-01",
-      "follows": 1,
+      "follows": 2,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141864": {
       "source": "HPOI",
@@ -63247,11 +63247,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2028-03",
-      "follows": 3,
-      "wants": 0,
+      "follows": 5,
+      "wants": 2,
       "preorders": 0,
       "owned": 1,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "HPOI/141859": {
       "source": "HPOI",
@@ -63304,11 +63304,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2026-12",
-      "follows": 1,
+      "follows": 2,
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-24"
+      "stats_date": "2026-12-29"
     },
     "GoodSmile/1139515": {
       "source": "GoodSmile",
@@ -73298,11 +73298,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-07",
-      "follows": 10,
-      "wants": 4,
-      "preorders": 5,
+      "follows": 17,
+      "wants": 6,
+      "preorders": 7,
       "owned": 0,
-      "stats_date": "2026-12-27"
+      "stats_date": "2026-12-29"
     },
     "HPOI/142221": {
       "source": "HPOI",
@@ -73317,11 +73317,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2028年第一季度",
-      "follows": 7,
-      "wants": 1,
-      "preorders": 0,
+      "follows": 10,
+      "wants": 3,
+      "preorders": 2,
       "owned": 1,
-      "stats_date": "2026-12-27"
+      "stats_date": "2026-12-29"
     },
     "HPOI/142217": {
       "source": "HPOI",
@@ -73336,11 +73336,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-06",
-      "follows": 4,
+      "follows": 6,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-27"
+      "stats_date": "2026-12-29"
     },
     "Sofmap/102040628": {
       "source": "Sofmap",
@@ -73469,11 +73469,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 284,
-      "wants": 76,
-      "preorders": 9,
+      "follows": 382,
+      "wants": 99,
+      "preorders": 12,
       "owned": 0,
-      "stats_date": "2026-12-28"
+      "stats_date": "2026-12-29"
     },
     "HPOI/142234": {
       "source": "HPOI",
@@ -73550,9 +73550,2632 @@
       "preorders": 0,
       "owned": 0,
       "stats_date": "2026-12-28"
+    },
+    "HPOI/142289": {
+      "source": "HPOI",
+      "id": "142289",
+      "first_seen": "2026-12-29",
+      "name": "PalVerse 东方Project 东方红魔乡",
+      "maker": "Bushiroad Creative",
+      "series": "东方Project、东方红魔乡 ～ the Embodiment of Scarlet Devil.",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "未知",
+      "follows": 17,
+      "wants": 1,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142288": {
+      "source": "HPOI",
+      "id": "142288",
+      "first_seen": "2026-12-29",
+      "name": "孤独摇滚！ 后藤独Q版键帽",
+      "maker": "APEX-TOYS",
+      "series": "孤独摇滚！",
+      "price": "119",
+      "currency": "CNY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-09",
+      "follows": 13,
+      "wants": 5,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142287": {
+      "source": "HPOI",
+      "id": "142287",
+      "first_seen": "2026-12-29",
+      "name": "火影忍者群星版第5弹 忍者纪元",
+      "maker": "布鲁可",
+      "series": "火影忍者疾风传、火影忍者",
+      "price": "39",
+      "currency": "CNY",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2026-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142284": {
+      "source": "HPOI",
+      "id": "142284",
+      "first_seen": "2026-12-29",
+      "name": "POP UP PARADE 古立特宇宙 宝多六花 GUTS队员 L尺寸",
+      "maker": "良笑",
+      "series": "迪迦奥特曼、古立特宇宙",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "未知",
+      "follows": 189,
+      "wants": 49,
+      "preorders": 5,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142282": {
+      "source": "HPOI",
+      "id": "142282",
+      "first_seen": "2026-12-29",
+      "name": "木雕作家Hitomiko的炸毛侧步猫咪 标识挂件 扭蛋",
+      "maker": "STASTO",
+      "series": "",
+      "price": "300",
+      "currency": "JPY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-04",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142281": {
+      "source": "HPOI",
+      "id": "142281",
+      "first_seen": "2026-12-29",
+      "name": "葬送的芙莉莲 扭蛋手办收藏2",
+      "maker": "万代",
+      "series": "葬送的芙莉莲",
+      "price": "500",
+      "currency": "JPY",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2025-04",
+      "follows": 1,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142277": {
+      "source": "HPOI",
+      "id": "142277",
+      "first_seen": "2026-12-29",
+      "name": "宝可梦经典版第1弹 最初的伙伴",
+      "maker": "布鲁可",
+      "series": "宝可梦",
+      "price": "39",
+      "currency": "CNY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 3,
+      "wants": 1,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142276": {
+      "source": "HPOI",
+      "id": "142276",
+      "first_seen": "2026-12-29",
+      "name": "究极稀有主线 忍者龙剑传4 八云",
+      "maker": "Prime 1 Studio",
+      "series": "忍者龙剑传4",
+      "price": "306790",
+      "currency": "JPY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2028-05",
+      "follows": 1,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142274": {
+      "source": "HPOI",
+      "id": "142274",
+      "first_seen": "2026-12-29",
+      "name": "星球大战超越版03 新希望 汉·索罗 冲锋队伪装形态",
+      "maker": "布鲁可",
+      "series": "游侠索罗：星球大战外传、星球大战4：新希望",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2025-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 2,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142273": {
+      "source": "HPOI",
+      "id": "142273",
+      "first_seen": "2026-12-29",
+      "name": "泡面压 明日方舟：终末地 陈千语",
+      "maker": "FuRyu",
+      "series": "明日方舟：终末地",
+      "price": "138",
+      "currency": "CNY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-07",
+      "follows": 22,
+      "wants": 7,
+      "preorders": 2,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142272": {
+      "source": "HPOI",
+      "id": "142272",
+      "first_seen": "2026-12-29",
+      "name": "星球大战超越版04 新希望 卢克·天行者 冲锋队伪装形态",
+      "maker": "布鲁可",
+      "series": "星球大战、星球大战4：新希望",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2025-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 1,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142271": {
+      "source": "HPOI",
+      "id": "142271",
+      "first_seen": "2026-12-29",
+      "name": "28Fig 刃牙系列 花山薰",
+      "maker": "TAiTO",
+      "series": "刃牙",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-04",
+      "follows": 8,
+      "wants": 3,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142270": {
+      "source": "HPOI",
+      "id": "142270",
+      "first_seen": "2026-12-29",
+      "name": "原神 战场英姿主题系列盒蛋・枫丹篇",
+      "maker": "APEX-TOYS",
+      "series": "原神",
+      "price": "69",
+      "currency": "CNY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 1,
+      "wants": 1,
+      "preorders": 1,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142269": {
+      "source": "HPOI",
+      "id": "142269",
+      "first_seen": "2026-12-29",
+      "name": "暴露狂是邻家大姐姐 叶",
+      "maker": "",
+      "series": "",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "未知",
+      "follows": 1,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142268": {
+      "source": "HPOI",
+      "id": "142268",
+      "first_seen": "2026-12-29",
+      "name": "宝可梦闪耀瞬间系列 超级宝石海星",
+      "maker": "玩乐主义",
+      "series": "宝可梦 地平线、宝可梦",
+      "price": "129",
+      "currency": "CNY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 2,
+      "wants": 1,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142267": {
+      "source": "HPOI",
+      "id": "142267",
+      "first_seen": "2026-12-29",
+      "name": "宝可梦闪耀瞬间系列 超级喷火龙X",
+      "maker": "玩乐主义",
+      "series": "宝可梦 地平线、宝可梦",
+      "price": "129",
+      "currency": "CNY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 1,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142266": {
+      "source": "HPOI",
+      "id": "142266",
+      "first_seen": "2026-12-29",
+      "name": "宝可梦闪耀瞬间系列 超级快龙",
+      "maker": "玩乐主义",
+      "series": "宝可梦 地平线、宝可梦",
+      "price": "129",
+      "currency": "CNY",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 1,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142265": {
+      "source": "HPOI",
+      "id": "142265",
+      "first_seen": "2026-12-29",
+      "name": "TENITOL Nachoneko 甘城猫猫 制服",
+      "maker": "FuRyu",
+      "series": "",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "未知",
+      "follows": 27,
+      "wants": 8,
+      "preorders": 2,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142264": {
+      "source": "HPOI",
+      "id": "142264",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 排球少年！！ 乌野高校VS青叶城西高校 LH奖 影山飞雄・及川彻(LH奖配色版本)",
+      "maker": "TAiTO",
+      "series": "排球少年",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2026-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142263": {
+      "source": "HPOI",
+      "id": "142263",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 排球少年！！ 乌野高校VS青叶城西高校 B奖 及川彻",
+      "maker": "TAiTO",
+      "series": "排球少年",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2026-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142262": {
+      "source": "HPOI",
+      "id": "142262",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 排球少年！！ 乌野高校VS青叶城西高校 A奖 影山飞雄",
+      "maker": "TAiTO",
+      "series": "排球少年",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2026-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142261": {
+      "source": "HPOI",
+      "id": "142261",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 我推的孩子 白色天使 WH奖 星野爱",
+      "maker": "TAiTO",
+      "series": "【我推的孩子】",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2025-02",
+      "follows": 2,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142260": {
+      "source": "HPOI",
+      "id": "142260",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 重生之道 关东事变～开创时代的人们～ WH奖 佐野万次郎＆黑川伊佐那 金属色版本",
+      "maker": "TAiTO",
+      "series": "重生之道",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2023-11",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142259": {
+      "source": "HPOI",
+      "id": "142259",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 重生之道 战场之雪花 LH奖 柴大寿 金属色版本",
+      "maker": "TAiTO",
+      "series": "重生之道",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2023-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142258": {
+      "source": "HPOI",
+      "id": "142258",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 重生之道 战场之雪花 C奖 柴大寿",
+      "maker": "TAiTO",
+      "series": "重生之道",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2023-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142257": {
+      "source": "HPOI",
+      "id": "142257",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 重生之道 战场之雪花 B奖 九井一",
+      "maker": "TAiTO",
+      "series": "重生之道",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2023-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142256": {
+      "source": "HPOI",
+      "id": "142256",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 重生之道 战场之雪花 A奖 乾青宗",
+      "maker": "TAiTO",
+      "series": "重生之道",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2023-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142253": {
+      "source": "HPOI",
+      "id": "142253",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 重生之道 关东事变～开创时代的人们～ LH奖 灰谷兄弟",
+      "maker": "TAiTO",
+      "series": "重生之道",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2023-11",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142252": {
+      "source": "HPOI",
+      "id": "142252",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 重生之道 关东事变～开创时代的人们～ D奖 灰谷龙胆",
+      "maker": "TAiTO",
+      "series": "重生之道",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2023-11",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142251": {
+      "source": "HPOI",
+      "id": "142251",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 重生之道 关东事变～开创时代的人们～ C奖 灰谷兰",
+      "maker": "TAiTO",
+      "series": "重生之道",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2023-11",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142250": {
+      "source": "HPOI",
+      "id": "142250",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 重生之道 关东事变～开创时代的人们～ B奖 黑川伊佐那",
+      "maker": "TAiTO",
+      "series": "重生之道",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2023-11",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HPOI/142249": {
+      "source": "HPOI",
+      "id": "142249",
+      "first_seen": "2026-12-29",
+      "name": "TAITO赏 重生之道 关东事变～开创时代的人们～ A奖 佐野万次郎",
+      "maker": "TAiTO",
+      "series": "重生之道",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2023-11",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-29"
+    },
+    "HobbyGenki/109546": {
+      "source": "HobbyGenki",
+      "id": "109546",
+      "first_seen": "2026-12-29",
+      "name": "Chiaki Nanami illustration by Metsubushi Anko Danganronpa 1/7 Scale Figure",
+      "maker": "Danganronpa",
+      "series": "",
+      "price": "26400",
+      "currency": "JPY",
+      "status": "预订中",
+      "stock_note": "店价 -4%",
+      "preorder_end": "",
+      "release": "2027-10",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "HobbyGenki/109522": {
+      "source": "HobbyGenki",
+      "id": "109522",
+      "first_seen": "2026-12-29",
+      "name": "TENITOL petit Nachoneko Angel Ver. Figure",
+      "maker": "FuRyu - F:NEX",
+      "series": "",
+      "price": "4350",
+      "currency": "JPY",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-06",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "HobbyGenki/109502": {
+      "source": "HobbyGenki",
+      "id": "109502",
+      "first_seen": "2026-12-29",
+      "name": "Gakuen iDOLM@STER Dollymate Misuzu Hataya Figure [PUYOODOLL]",
+      "maker": "Gakuen Idolmaster",
+      "series": "",
+      "price": "75350",
+      "currency": "JPY",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277642": {
+      "source": "NinNinGame",
+      "id": "277642",
+      "first_seen": "2026-12-29",
+      "name": "Digimon Adventure: Izumi Izzy Koshiro - DIGIVICE Ver.REVIVAL [Bandai]",
+      "maker": "Bandai",
+      "series": "Digimon",
+      "price": "34",
+      "currency": "USD",
+      "status": "现货 · 官网限定",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277641": {
+      "source": "NinNinGame",
+      "id": "277641",
+      "first_seen": "2026-12-29",
+      "name": "Digimon Adventure: Takeru TK Takaishi - DIGIVICE Ver.REVIVAL [Bandai]",
+      "maker": "Bandai",
+      "series": "Digimon",
+      "price": "38",
+      "currency": "USD",
+      "status": "现货 · 官网限定",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277639": {
+      "source": "NinNinGame",
+      "id": "277639",
+      "first_seen": "2026-12-29",
+      "name": "Digimon Adventure: Kari Kamiya - DIGIVICE Ver.REVIVAL [Bandai]",
+      "maker": "Bandai",
+      "series": "Digimon",
+      "price": "43",
+      "currency": "USD",
+      "status": "现货 · 官网限定",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277633": {
+      "source": "NinNinGame",
+      "id": "277633",
+      "first_seen": "2026-12-29",
+      "name": "1/60: Mobile Suit Gundam SEED - GAT-X105 Strike Gundam (Striker Weapon System Ver.) (Limited Edition) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "62",
+      "currency": "USD",
+      "status": "预订已满 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277632": {
+      "source": "NinNinGame",
+      "id": "277632",
+      "first_seen": "2026-12-29",
+      "name": "1/60: Mobile Suit Gundam SEED - ZGMF-X10A Freedom Gundam (Limited Edition) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "55",
+      "currency": "USD",
+      "status": "预订已满 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277631": {
+      "source": "NinNinGame",
+      "id": "277631",
+      "first_seen": "2026-12-29",
+      "name": "1/60: Mobile Suit Gundam SEED - GAT-X105 Strike Gundam (Limited Reissue) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "44",
+      "currency": "USD",
+      "status": "预订已满 · 再贩 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277630": {
+      "source": "NinNinGame",
+      "id": "277630",
+      "first_seen": "2026-12-29",
+      "name": "MG 1/100: Mobile Suit Gundam SEED Destiny - ZGMF-X42S Destiny Gundam (Extreme Blast Mode) (Limited Reissue) [Bandai Spirits]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "44",
+      "currency": "USD",
+      "status": "预订已满 · 再贩 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277629": {
+      "source": "NinNinGame",
+      "id": "277629",
+      "first_seen": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED Destiny - GAT-04 Windam (Neo Roanoke Custom) (Limited Reissue) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "23",
+      "currency": "USD",
+      "status": "预订已满 · 再贩 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-04",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277628": {
+      "source": "NinNinGame",
+      "id": "277628",
+      "first_seen": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED Destiny - Windam & Dagger L Expansion Set (Limited Reissue) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "24",
+      "currency": "USD",
+      "status": "预订已满 · 再贩 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-04",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277627": {
+      "source": "NinNinGame",
+      "id": "277627",
+      "first_seen": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - GAT-X103AP Verde Buster Gundam (Limited Reissue) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "26",
+      "currency": "USD",
+      "status": "预订已满 · 再贩 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-06",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277626": {
+      "source": "NinNinGame",
+      "id": "277626",
+      "first_seen": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - GAT-X1022 Blu Duel Gundam (Limited Reissue) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "26",
+      "currency": "USD",
+      "status": "预订已满 · 再贩 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-06",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277625": {
+      "source": "NinNinGame",
+      "id": "277625",
+      "first_seen": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - TMF/A-802W2 Kerberos BuCUE Hound (Limited Reissue) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "25",
+      "currency": "USD",
+      "status": "预订已满 · 再贩 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277624": {
+      "source": "NinNinGame",
+      "id": "277624",
+      "first_seen": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - GSX-401FW Stargazer Gundam (Limited Reissue) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "25",
+      "currency": "USD",
+      "status": "预订已满 · 再贩 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277623": {
+      "source": "NinNinGame",
+      "id": "277623",
+      "first_seen": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - Civilian Astray DSSD Custom (Limited Reissue) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "25",
+      "currency": "USD",
+      "status": "预订已满 · 再贩 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-06",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277622": {
+      "source": "NinNinGame",
+      "id": "277622",
+      "first_seen": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - GAT-X105E Strike Noir Gundam (Limited Reissue) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "24",
+      "currency": "USD",
+      "status": "预订已满 · 再贩 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277621": {
+      "source": "NinNinGame",
+      "id": "277621",
+      "first_seen": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - ZGMF-1017 GINN Type Insurgent(Limited Reissue) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "25",
+      "currency": "USD",
+      "status": "预订已满 · 再贩 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277620": {
+      "source": "NinNinGame",
+      "id": "277620",
+      "first_seen": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - GAT-01A2R 105 Slaughter Dagger (Limited Reissue) [Bandai]",
+      "maker": "Bandai",
+      "series": "Gundam",
+      "price": "25",
+      "currency": "USD",
+      "status": "预订已满 · 再贩 · 官网限定",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277589": {
+      "source": "NinNinGame",
+      "id": "277589",
+      "first_seen": "2026-12-29",
+      "name": "Danganronpa: Chiaki Nanami 1/7 - F:NEX Figure [FuRyu]",
+      "maker": "FuRyu",
+      "series": "Danganronpa",
+      "price": "176",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-10",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277573": {
+      "source": "NinNinGame",
+      "id": "277573",
+      "first_seen": "2026-12-29",
+      "name": "Original Character by Natsuki Amashiro: Nachoneko - Angel Ver. TENITOL Petit (Limited Edition) [FuRyu]",
+      "maker": "FuRyu",
+      "series": "",
+      "price": "28",
+      "currency": "USD",
+      "status": "预订中 · 官网限定",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-06",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277548": {
+      "source": "NinNinGame",
+      "id": "277548",
+      "first_seen": "2026-12-29",
+      "name": "Lu Xun 2.0 1/12 - DX Action Figure (With Bonus) [Yuanxingshi Studio]",
+      "maker": "Yuanxingshi Studio",
+      "series": "",
+      "price": "155",
+      "currency": "USD",
+      "status": "预订中 · 附特典",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277464": {
+      "source": "NinNinGame",
+      "id": "277464",
+      "first_seen": "2026-12-29",
+      "name": "Original Character by Umi Yamamura: Shizuku 1/6 Figure (Limited + Bonus) [Native / Camelot]",
+      "maker": "Native",
+      "series": "",
+      "price": "141",
+      "currency": "USD",
+      "status": "现货 · 官网限定 · 附特典",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277376": {
+      "source": "NinNinGame",
+      "id": "277376",
+      "first_seen": "2026-12-29",
+      "name": "Nikkan Shoujo: Violet 1/6 - Secret Sex Education with Big Busted Girl [Insight]",
+      "maker": "Insight",
+      "series": "Nikkan Shoujo",
+      "price": "138",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-06",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15732850425899": {
+      "source": "Solaris",
+      "id": "15732850425899",
+      "first_seen": "2026-12-29",
+      "name": "Specialite - Azusa Honami - 1/7 (Claynel) [Shop Exclusive]",
+      "maker": "Claynel",
+      "series": "Specialite",
+      "price": "186",
+      "currency": "USD",
+      "status": "预订已满",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731613827115": {
+      "source": "Solaris",
+      "id": "15731613827115",
+      "first_seen": "2026-12-29",
+      "name": "Bungo Stray Dogs: Mayoi Kaikitan - Dazai Osamu - 1/7 - New Year (Solarain)",
+      "maker": "Solarain",
+      "series": "Bungo Stray Dogs: Mayoi Kaikitan",
+      "price": "162",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731596263467": {
+      "source": "Solaris",
+      "id": "15731596263467",
+      "first_seen": "2026-12-29",
+      "name": "Yumia no Atelier ~Tsuioku no Renkinjutsushi to Gensou no Chi~ - Yumia Liessfeldt - 1/7 - Mizugi Style (Ques Q)",
+      "maker": "ques Q",
+      "series": "Yumia no Atelier ~Tsuioku no Renkinjutsushi to Gensou no Chi~",
+      "price": "141",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-10",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731569229867": {
+      "source": "Solaris",
+      "id": "15731569229867",
+      "first_seen": "2026-12-29",
+      "name": "Echocalypse -Hikou no Kami Yaku- - Damonica - 1/7 - Mahou no Kagami no Joou Ver. (Honey²)",
+      "maker": "Honey 2",
+      "series": "Echocalypse -Hikou no Kami Yaku-",
+      "price": "191",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731555991595": {
+      "source": "Solaris",
+      "id": "15731555991595",
+      "first_seen": "2026-12-29",
+      "name": "Original - Violet - 1/6 (Insight)",
+      "maker": "Insight",
+      "series": "Original",
+      "price": "131",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-06",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731538001963": {
+      "source": "Solaris",
+      "id": "15731538001963",
+      "first_seen": "2026-12-29",
+      "name": "Guilty Gear -Strive- - Baiken - 2027 Re-release (Union Creative International Ltd)",
+      "maker": "Union Creative",
+      "series": "Guilty Gear -Strive-",
+      "price": "153",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731502121003": {
+      "source": "Solaris",
+      "id": "15731502121003",
+      "first_seen": "2026-12-29",
+      "name": "Original - Bunny Tactical Response Squad - Medic - Grace - 1/12 (Sushing)",
+      "maker": "Sushing",
+      "series": "Original",
+      "price": "47",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731487178795": {
+      "source": "Solaris",
+      "id": "15731487178795",
+      "first_seen": "2026-12-29",
+      "name": "Azur Promilia - Nono - 1/7 (AniGame)",
+      "maker": "AniGame",
+      "series": "Azur Promilia",
+      "price": "113",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-11",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731449102379": {
+      "source": "Solaris",
+      "id": "15731449102379",
+      "first_seen": "2026-12-29",
+      "name": "Umamusume: Pretty Derby - Win Variation - 1/7 (Phat Company)",
+      "maker": "Phat Company",
+      "series": "Uma Musume: Pretty Derby",
+      "price": "166",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731431637035": {
+      "source": "Solaris",
+      "id": "15731431637035",
+      "first_seen": "2026-12-29",
+      "name": "Chill with You: Lo-Fi Story - Satone - Pop Up Parade Swacchao! - L (Good Smile Company)",
+      "maker": "Good Smile Company",
+      "series": "Chill with You: Lo-Fi Story",
+      "price": "45",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731419217963": {
+      "source": "Solaris",
+      "id": "15731419217963",
+      "first_seen": "2026-12-29",
+      "name": "Kamisama Hajimemashita◎ - Tomoe - Pop Up Parade - L (Good Smile Company)",
+      "maker": "Good Smile Company",
+      "series": "Kamisama Hajimemashita◎",
+      "price": "45",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731395297323": {
+      "source": "Solaris",
+      "id": "15731395297323",
+      "first_seen": "2026-12-29",
+      "name": "Kirby no Air Riders - Kirby - Pop Up Parade - & Dragoon, SP (Good Smile Company)",
+      "maker": "Good Smile Company",
+      "series": "Kirby no Air Riders",
+      "price": "57",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-08",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731384254507": {
+      "source": "Solaris",
+      "id": "15731384254507",
+      "first_seen": "2026-12-29",
+      "name": "Kusuriya no Hitorigoto - Maomao - Nendoroid (#2640) - Nendoroid Basic - Garden Party Ver. (Good Smile Company)",
+      "maker": "Good Smile Company",
+      "series": "Kusuriya no Hitorigoto",
+      "price": "21",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731372130347": {
+      "source": "Solaris",
+      "id": "15731372130347",
+      "first_seen": "2026-12-29",
+      "name": "Kusuriya no Hitorigoto - Maomao - Nendoroid (#3234) - Season 3 Standard Outfit Ver. (Good Smile Company)",
+      "maker": "Good Smile Company",
+      "series": "Kusuriya no Hitorigoto",
+      "price": "36",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731359744043": {
+      "source": "Solaris",
+      "id": "15731359744043",
+      "first_seen": "2026-12-29",
+      "name": "Chaos Zero Nightmare - Rei - Nendoroid (#3231) (Good Smile Company)",
+      "maker": "Good Smile Company",
+      "series": "Chaos Zero Nightmare",
+      "price": "46",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-08",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731349520427": {
+      "source": "Solaris",
+      "id": "15731349520427",
+      "first_seen": "2026-12-29",
+      "name": "Youjo Senki - Tanya Degurechaff - Nendoroid (#3230) - Battle Outfit Ver. (Good Smile Company)",
+      "maker": "Good Smile Company",
+      "series": "Youjo Senki",
+      "price": "39",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-06",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731337429035": {
+      "source": "Solaris",
+      "id": "15731337429035",
+      "first_seen": "2026-12-29",
+      "name": "Umamusume: Pretty Derby - Haru Urara - Nendoroid (#3177) (Good Smile Company)",
+      "maker": "Good Smile Company",
+      "series": "Uma Musume: Pretty Derby",
+      "price": "40",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731314196523": {
+      "source": "Solaris",
+      "id": "15731314196523",
+      "first_seen": "2026-12-29",
+      "name": "Original - Heso×Bunny - 1/6 - Oheso Ver. (Orchid Seed)",
+      "maker": "OrchidSeed",
+      "series": "Original",
+      "price": "156",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-08",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731292176427": {
+      "source": "Solaris",
+      "id": "15731292176427",
+      "first_seen": "2026-12-29",
+      "name": "Original - Heso×Bunny - 1/6 - Oheso Ver. (Orchid Seed)",
+      "maker": "Orchid Seed",
+      "series": "Original",
+      "price": "159",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731273498667": {
+      "source": "Solaris",
+      "id": "15731273498667",
+      "first_seen": "2026-12-29",
+      "name": "Reverse: 1999 - Voyager - Reverse: 1999 Card #0 to #21 Garment Series - The Star - 1/7 - Choir of the Stars (Magi Arts)",
+      "maker": "MAGI ARTS",
+      "series": "Reverse: 1999",
+      "price": "207",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2028-01",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731253346347": {
+      "source": "Solaris",
+      "id": "15731253346347",
+      "first_seen": "2026-12-29",
+      "name": "Azur Lane - Ägir - B-style - 1/3 - Private Quarters Ver. (FREEing, Union Creative International Ltd)",
+      "maker": "FREEing",
+      "series": "Azur Lane",
+      "price": "536",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731242893355": {
+      "source": "Solaris",
+      "id": "15731242893355",
+      "first_seen": "2026-12-29",
+      "name": "Bunny Suit Planning - Sophia F. Shirring - 1/6 - Reverse Bunny Ver. (Magi Arts)",
+      "maker": "Magi Arts",
+      "series": "Bunny Suit Planning",
+      "price": "184",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2028-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731216777259": {
+      "source": "Solaris",
+      "id": "15731216777259",
+      "first_seen": "2026-12-29",
+      "name": "Gekijouban Psycho Pass Providence - Kougami Shinya - Tsunemori Akane - F:Nex - 1/7 (FuRyu)",
+      "maker": "FuRyu",
+      "series": "Gekijouban Psycho Pass Providence",
+      "price": "302",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731186270251": {
+      "source": "Solaris",
+      "id": "15731186270251",
+      "first_seen": "2026-12-29",
+      "name": "The King of Fighters XV - Shermie - 1/6 (X-Plus)",
+      "maker": "X-Plus",
+      "series": "The King of Fighters XV",
+      "price": "295",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731173457963": {
+      "source": "Solaris",
+      "id": "15731173457963",
+      "first_seen": "2026-12-29",
+      "name": "Gekijouban Fate/kaleid Liner Prisma ☆ Illya: Licht - Namae no Nai Shoujo - Miyu Edelfelt - Re▼Dress - 1/4 - Sweet Devil Ver. (Medicos Entertainment)",
+      "maker": "Medicos Entertainment",
+      "series": "Gekijouban Fate/kaleid Liner Prisma ☆ Illya: Licht",
+      "price": "147",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731153207339": {
+      "source": "Solaris",
+      "id": "15731153207339",
+      "first_seen": "2026-12-29",
+      "name": "Original - Arenaria - 1/1 (Insight)",
+      "maker": "Insight",
+      "series": "Original",
+      "price": "143",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2027-06",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731111231531": {
+      "source": "Solaris",
+      "id": "15731111231531",
+      "first_seen": "2026-12-29",
+      "name": "Steins;Gate Hiyoku Renri no Darling - Makise Kurisu - Concept Masterline - 1/5 - Nekomimi Maid, Deluxe Version (Prime 1 Studio)",
+      "maker": "Prime 1 Studio",
+      "series": "Steins;Gate Hiyoku Renri no Darling",
+      "price": "788",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2028-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731075809323": {
+      "source": "Solaris",
+      "id": "15731075809323",
+      "first_seen": "2026-12-29",
+      "name": "Steins;Gate Hiyoku Renri no Darling - Makise Kurisu - Concept Masterline - 1/5 - Nekomimi Maid (Prime 1 Studio)",
+      "maker": "Prime 1 Studio",
+      "series": "Steins;Gate Hiyoku Renri no Darling",
+      "price": "591",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2028-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731055820843": {
+      "source": "Solaris",
+      "id": "15731055820843",
+      "first_seen": "2026-12-29",
+      "name": "Cyberpunk: Edgerunners - David Martinez - Concept Masterline - 1/5 - Concept by Studio TRIGGER (Prime 1 Studio)",
+      "maker": "Prime 1 Studio",
+      "series": "Cyberpunk: Edgerunners",
+      "price": "890",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2028-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731030360107": {
+      "source": "Solaris",
+      "id": "15731030360107",
+      "first_seen": "2026-12-29",
+      "name": "Cyberpunk: Edgerunners - Rebecca - Concept Masterline - 1/5 - Concept by Studio TRIGGER (Prime 1 Studio)",
+      "maker": "Prime 1 Studio",
+      "series": "Cyberpunk: Edgerunners",
+      "price": "890",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2028-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15731003326507": {
+      "source": "Solaris",
+      "id": "15731003326507",
+      "first_seen": "2026-12-29",
+      "name": "Cyberpunk: Edgerunners - Lucy - Concept Masterline - 1/5 - Concept by Studio TRIGGER (Prime 1 Studio)",
+      "maker": "Prime 1 Studio",
+      "series": "Cyberpunk: Edgerunners",
+      "price": "890",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2028-06",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15730958729259": {
+      "source": "Solaris",
+      "id": "15730958729259",
+      "first_seen": "2026-12-29",
+      "name": "Innocent Rouge - Marie Joseph Sanson - Legacy Art Collection - 1/4 (Prime 1 Studio)",
+      "maker": "Prime 1 Studio",
+      "series": "Innocent Rouge",
+      "price": "1379",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2028-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "Solaris/15730876645419": {
+      "source": "Solaris",
+      "id": "15730876645419",
+      "first_seen": "2026-12-29",
+      "name": "Cobra The Space Pirate - Cobra - Miss Madow - Legacy Art Collection - 1/4 (Prime 1 Studio)",
+      "maker": "Prime 1 Studio",
+      "series": "Cobra The Space Pirate",
+      "price": "1481",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2028-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
     }
   },
   "products": {
+    "Solaris/15731314196523": {
+      "k": "Solaris/15731314196523",
+      "keys": [
+        "Solaris/15731314196523"
+      ],
+      "day": "2026-12-29",
+      "name": "Original - Heso×Bunny - 1/6 - Oheso Ver.",
+      "cny": 1108,
+      "pe": "",
+      "rel": "2027-08",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "Solaris/15731292176427": {
+      "k": "Solaris/15731292176427",
+      "keys": [
+        "Solaris/15731292176427"
+      ],
+      "day": "2026-12-29",
+      "name": "Original - Heso×Bunny - 1/6 - Oheso Ver.",
+      "cny": 1129,
+      "pe": "",
+      "rel": "2027-09",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "NinNinGame/277642": {
+      "k": "NinNinGame/277642",
+      "keys": [
+        "NinNinGame/277642"
+      ],
+      "day": "2026-12-29",
+      "name": "Digimon Adventure: Izumi Izzy Koshiro - DIGIVICE Ver.REVIVAL",
+      "cny": 241,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/277641": {
+      "k": "NinNinGame/277641",
+      "keys": [
+        "NinNinGame/277641"
+      ],
+      "day": "2026-12-29",
+      "name": "Digimon Adventure: Takeru TK Takaishi - DIGIVICE Ver.REVIVAL",
+      "cny": 270,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/277639": {
+      "k": "NinNinGame/277639",
+      "keys": [
+        "NinNinGame/277639"
+      ],
+      "day": "2026-12-29",
+      "name": "Digimon Adventure: Kari Kamiya - DIGIVICE Ver.REVIVAL",
+      "cny": 305,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/277633": {
+      "k": "NinNinGame/277633",
+      "keys": [
+        "NinNinGame/277633"
+      ],
+      "day": "2026-12-29",
+      "name": "1/60: Mobile Suit Gundam SEED - GAT-X105 Strike Gundam (Striker Weapon System Ver.) (Limited Edition)",
+      "cny": 440,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 45
+    },
+    "NinNinGame/277632": {
+      "k": "NinNinGame/277632",
+      "keys": [
+        "NinNinGame/277632"
+      ],
+      "day": "2026-12-29",
+      "name": "1/60: Mobile Suit Gundam SEED - ZGMF-X10A Freedom Gundam (Limited Edition)",
+      "cny": 390,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 45
+    },
+    "NinNinGame/277631": {
+      "k": "NinNinGame/277631",
+      "keys": [
+        "NinNinGame/277631"
+      ],
+      "day": "2026-12-29",
+      "name": "1/60: Mobile Suit Gundam SEED - GAT-X105 Strike Gundam (Limited Reissue)",
+      "cny": 312,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 60
+    },
+    "NinNinGame/277630": {
+      "k": "NinNinGame/277630",
+      "keys": [
+        "NinNinGame/277630"
+      ],
+      "day": "2026-12-29",
+      "name": "MG 1/100: Mobile Suit Gundam SEED Destiny - ZGMF-X42S Destiny Gundam (Extreme Blast Mode) (Limited Reissue)",
+      "cny": 312,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 60
+    },
+    "NinNinGame/277629": {
+      "k": "NinNinGame/277629",
+      "keys": [
+        "NinNinGame/277629"
+      ],
+      "day": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED Destiny - GAT-04 Windam (Neo Roanoke Custom) (Limited Reissue)",
+      "cny": 163,
+      "pe": "",
+      "rel": "2027-04",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 60
+    },
+    "NinNinGame/277628": {
+      "k": "NinNinGame/277628",
+      "keys": [
+        "NinNinGame/277628"
+      ],
+      "day": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED Destiny - Windam & Dagger L Expansion Set (Limited Reissue)",
+      "cny": 170,
+      "pe": "",
+      "rel": "2027-04",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 60
+    },
+    "NinNinGame/277627": {
+      "k": "NinNinGame/277627",
+      "keys": [
+        "NinNinGame/277627"
+      ],
+      "day": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - GAT-X103AP Verde Buster Gundam (Limited Reissue)",
+      "cny": 185,
+      "pe": "",
+      "rel": "2027-06",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 60
+    },
+    "NinNinGame/277626": {
+      "k": "NinNinGame/277626",
+      "keys": [
+        "NinNinGame/277626"
+      ],
+      "day": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - GAT-X1022 Blu Duel Gundam (Limited Reissue)",
+      "cny": 185,
+      "pe": "",
+      "rel": "2027-06",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 60
+    },
+    "NinNinGame/277625": {
+      "k": "NinNinGame/277625",
+      "keys": [
+        "NinNinGame/277625"
+      ],
+      "day": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - TMF/A-802W2 Kerberos BuCUE Hound (Limited Reissue)",
+      "cny": 178,
+      "pe": "",
+      "rel": "2027-07",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 60
+    },
+    "NinNinGame/277624": {
+      "k": "NinNinGame/277624",
+      "keys": [
+        "NinNinGame/277624"
+      ],
+      "day": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - GSX-401FW Stargazer Gundam (Limited Reissue)",
+      "cny": 178,
+      "pe": "",
+      "rel": "2027-07",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 60
+    },
+    "NinNinGame/277623": {
+      "k": "NinNinGame/277623",
+      "keys": [
+        "NinNinGame/277623"
+      ],
+      "day": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - Civilian Astray DSSD Custom (Limited Reissue)",
+      "cny": 178,
+      "pe": "",
+      "rel": "2027-06",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 60
+    },
+    "NinNinGame/277622": {
+      "k": "NinNinGame/277622",
+      "keys": [
+        "NinNinGame/277622"
+      ],
+      "day": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - GAT-X105E Strike Noir Gundam (Limited Reissue)",
+      "cny": 170,
+      "pe": "",
+      "rel": "2027-07",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 60
+    },
+    "NinNinGame/277621": {
+      "k": "NinNinGame/277621",
+      "keys": [
+        "NinNinGame/277621"
+      ],
+      "day": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - ZGMF-1017 GINN Type Insurgent(Limited Reissue)",
+      "cny": 178,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 60
+    },
+    "NinNinGame/277620": {
+      "k": "NinNinGame/277620",
+      "keys": [
+        "NinNinGame/277620"
+      ],
+      "day": "2026-12-29",
+      "name": "HG 1/144: Mobile Suit Gundam SEED C.E.73 STARGAZER - GAT-01A2R 105 Slaughter Dagger (Limited Reissue)",
+      "cny": 178,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 1,
+      "low": 0,
+      "heat": 0,
+      "buzz": 60
+    },
+    "NinNinGame/277573": {
+      "k": "NinNinGame/277573",
+      "keys": [
+        "NinNinGame/277573"
+      ],
+      "day": "2026-12-29",
+      "name": "Original Character by Natsuki Amashiro: Nachoneko - Angel Ver. TENITOL Petit (Limited Edition)",
+      "cny": 199,
+      "pe": "",
+      "rel": "2027-06",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/277548": {
+      "k": "NinNinGame/277548",
+      "keys": [
+        "NinNinGame/277548"
+      ],
+      "day": "2026-12-29",
+      "name": "Lu Xun 2.0 1/12 - DX Action Figure (With Bonus)",
+      "cny": 1100,
+      "pe": "",
+      "rel": "2027-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/277464": {
+      "k": "NinNinGame/277464",
+      "keys": [
+        "NinNinGame/277464"
+      ],
+      "day": "2026-12-29",
+      "name": "Original Character by Umi Yamamura: Shizuku 1/6 Figure (Limited + Bonus)",
+      "cny": 1001,
+      "pe": "",
+      "rel": "2027-09",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "HobbyGenki/109546": {
+      "k": "HobbyGenki/109546",
+      "keys": [
+        "HobbyGenki/109546",
+        "NinNinGame/277589"
+      ],
+      "day": "2026-12-29",
+      "name": "Chiaki Nanami illustration by Metsubushi Anko Danganronpa 1/7 Scale Figure",
+      "cny": 1088,
+      "pe": "",
+      "rel": "2027-10",
+      "cov": 2,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 43
+    },
+    "HobbyGenki/109522": {
+      "k": "HobbyGenki/109522",
+      "keys": [
+        "HobbyGenki/109522"
+      ],
+      "day": "2026-12-29",
+      "name": "TENITOL petit Nachoneko Angel Ver. Figure",
+      "cny": 179,
+      "pe": "",
+      "rel": "2027-06",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HobbyGenki/109502": {
+      "k": "HobbyGenki/109502",
+      "keys": [
+        "HobbyGenki/109502"
+      ],
+      "day": "2026-12-29",
+      "name": "Gakuen iDOLM@STER Dollymate Misuzu Hataya Figure [PUYOODOLL]",
+      "cny": 3104,
+      "pe": "",
+      "rel": "2027-09",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142289": {
+      "k": "HPOI/142289",
+      "keys": [
+        "HPOI/142289"
+      ],
+      "day": "2026-12-29",
+      "name": "PalVerse 东方Project 东方红魔乡",
+      "cny": null,
+      "pe": "",
+      "rel": "",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 19,
+      "buzz": 19
+    },
+    "HPOI/142288": {
+      "k": "HPOI/142288",
+      "keys": [
+        "HPOI/142288"
+      ],
+      "day": "2026-12-29",
+      "name": "孤独摇滚！ 后藤独Q版键帽",
+      "cny": 119,
+      "pe": "",
+      "rel": "2027-09",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 23,
+      "buzz": 23
+    },
+    "HPOI/142287": {
+      "k": "HPOI/142287",
+      "keys": [
+        "HPOI/142287"
+      ],
+      "day": "2026-12-29",
+      "name": "火影忍者群星版第5弹 忍者纪元",
+      "cny": 39,
+      "pe": "",
+      "rel": "2026-09",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142284": {
+      "k": "HPOI/142284",
+      "keys": [
+        "HPOI/142284"
+      ],
+      "day": "2026-12-29",
+      "name": "POP UP PARADE 古立特宇宙 宝多六花 GUTS队员 L尺寸",
+      "cny": null,
+      "pe": "",
+      "rel": "",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 302,
+      "buzz": 302
+    },
+    "HPOI/142282": {
+      "k": "HPOI/142282",
+      "keys": [
+        "HPOI/142282"
+      ],
+      "day": "2026-12-29",
+      "name": "木雕作家Hitomiko的炸毛侧步猫咪 标识挂件 扭蛋",
+      "cny": 12,
+      "pe": "",
+      "rel": "2027-04",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142281": {
+      "k": "HPOI/142281",
+      "keys": [
+        "HPOI/142281"
+      ],
+      "day": "2026-12-29",
+      "name": "葬送的芙莉莲 扭蛋手办收藏2",
+      "cny": 20,
+      "pe": "",
+      "rel": "2025-04",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 1,
+      "buzz": 1
+    },
+    "HPOI/142277": {
+      "k": "HPOI/142277",
+      "keys": [
+        "HPOI/142277"
+      ],
+      "day": "2026-12-29",
+      "name": "宝可梦经典版第1弹 最初的伙伴",
+      "cny": 39,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 5,
+      "buzz": 5
+    },
+    "HPOI/142276": {
+      "k": "HPOI/142276",
+      "keys": [
+        "HPOI/142276"
+      ],
+      "day": "2026-12-29",
+      "name": "究极稀有主线 忍者龙剑传4 八云",
+      "cny": 12640,
+      "pe": "",
+      "rel": "2028-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 1,
+      "buzz": 1
+    },
+    "HPOI/142274": {
+      "k": "HPOI/142274",
+      "keys": [
+        "HPOI/142274"
+      ],
+      "day": "2026-12-29",
+      "name": "星球大战超越版03 新希望 汉·索罗 冲锋队伪装形态",
+      "cny": null,
+      "pe": "",
+      "rel": "2025-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 4,
+      "buzz": 4
+    },
+    "HPOI/142273": {
+      "k": "HPOI/142273",
+      "keys": [
+        "HPOI/142273"
+      ],
+      "day": "2026-12-29",
+      "name": "泡面压 明日方舟：终末地 陈千语",
+      "cny": 138,
+      "pe": "",
+      "rel": "2027-07",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 42,
+      "buzz": 42
+    },
+    "HPOI/142272": {
+      "k": "HPOI/142272",
+      "keys": [
+        "HPOI/142272"
+      ],
+      "day": "2026-12-29",
+      "name": "星球大战超越版04 新希望 卢克·天行者 冲锋队伪装形态",
+      "cny": null,
+      "pe": "",
+      "rel": "2025-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 2,
+      "buzz": 2
+    },
+    "HPOI/142271": {
+      "k": "HPOI/142271",
+      "keys": [
+        "HPOI/142271"
+      ],
+      "day": "2026-12-29",
+      "name": "28Fig 刃牙系列 花山薰",
+      "cny": null,
+      "pe": "",
+      "rel": "2027-04",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 14,
+      "buzz": 14
+    },
+    "HPOI/142270": {
+      "k": "HPOI/142270",
+      "keys": [
+        "HPOI/142270"
+      ],
+      "day": "2026-12-29",
+      "name": "原神 战场英姿主题系列盒蛋・枫丹篇",
+      "cny": 69,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 6,
+      "buzz": 6
+    },
+    "HPOI/142269": {
+      "k": "HPOI/142269",
+      "keys": [
+        "HPOI/142269"
+      ],
+      "day": "2026-12-29",
+      "name": "暴露狂是邻家大姐姐 叶",
+      "cny": null,
+      "pe": "",
+      "rel": "",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 1,
+      "buzz": 1
+    },
+    "HPOI/142268": {
+      "k": "HPOI/142268",
+      "keys": [
+        "HPOI/142268"
+      ],
+      "day": "2026-12-29",
+      "name": "宝可梦闪耀瞬间系列 超级宝石海星",
+      "cny": 129,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 4,
+      "buzz": 4
+    },
+    "HPOI/142267": {
+      "k": "HPOI/142267",
+      "keys": [
+        "HPOI/142267"
+      ],
+      "day": "2026-12-29",
+      "name": "宝可梦闪耀瞬间系列 超级喷火龙X",
+      "cny": 129,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 2,
+      "buzz": 2
+    },
+    "HPOI/142266": {
+      "k": "HPOI/142266",
+      "keys": [
+        "HPOI/142266"
+      ],
+      "day": "2026-12-29",
+      "name": "宝可梦闪耀瞬间系列 超级快龙",
+      "cny": 129,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 1,
+      "buzz": 1
+    },
+    "HPOI/142265": {
+      "k": "HPOI/142265",
+      "keys": [
+        "HPOI/142265"
+      ],
+      "day": "2026-12-29",
+      "name": "TENITOL Nachoneko 甘城猫猫 制服",
+      "cny": null,
+      "pe": "",
+      "rel": "",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 49,
+      "buzz": 49
+    },
+    "HPOI/142264": {
+      "k": "HPOI/142264",
+      "keys": [
+        "HPOI/142264"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 排球少年！！ 乌野高校VS青叶城西高校 LH奖 影山飞雄・及川彻(LH奖配色版本)",
+      "cny": null,
+      "pe": "",
+      "rel": "2026-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142263": {
+      "k": "HPOI/142263",
+      "keys": [
+        "HPOI/142263"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 排球少年！！ 乌野高校VS青叶城西高校 B奖 及川彻",
+      "cny": null,
+      "pe": "",
+      "rel": "2026-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142262": {
+      "k": "HPOI/142262",
+      "keys": [
+        "HPOI/142262"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 排球少年！！ 乌野高校VS青叶城西高校 A奖 影山飞雄",
+      "cny": null,
+      "pe": "",
+      "rel": "2026-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142261": {
+      "k": "HPOI/142261",
+      "keys": [
+        "HPOI/142261"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 我推的孩子 白色天使 WH奖 星野爱",
+      "cny": null,
+      "pe": "",
+      "rel": "2025-02",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 2,
+      "buzz": 2
+    },
+    "HPOI/142260": {
+      "k": "HPOI/142260",
+      "keys": [
+        "HPOI/142260"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 重生之道 关东事变～开创时代的人们～ WH奖 佐野万次郎＆黑川伊佐那 金属色版本",
+      "cny": null,
+      "pe": "",
+      "rel": "2023-11",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142259": {
+      "k": "HPOI/142259",
+      "keys": [
+        "HPOI/142259"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 重生之道 战场之雪花 LH奖 柴大寿 金属色版本",
+      "cny": null,
+      "pe": "",
+      "rel": "2023-09",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142258": {
+      "k": "HPOI/142258",
+      "keys": [
+        "HPOI/142258"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 重生之道 战场之雪花 C奖 柴大寿",
+      "cny": null,
+      "pe": "",
+      "rel": "2023-09",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142257": {
+      "k": "HPOI/142257",
+      "keys": [
+        "HPOI/142257"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 重生之道 战场之雪花 B奖 九井一",
+      "cny": null,
+      "pe": "",
+      "rel": "2023-09",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142256": {
+      "k": "HPOI/142256",
+      "keys": [
+        "HPOI/142256"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 重生之道 战场之雪花 A奖 乾青宗",
+      "cny": null,
+      "pe": "",
+      "rel": "2023-09",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142253": {
+      "k": "HPOI/142253",
+      "keys": [
+        "HPOI/142253"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 重生之道 关东事变～开创时代的人们～ LH奖 灰谷兄弟",
+      "cny": null,
+      "pe": "",
+      "rel": "2023-11",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142252": {
+      "k": "HPOI/142252",
+      "keys": [
+        "HPOI/142252"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 重生之道 关东事变～开创时代的人们～ D奖 灰谷龙胆",
+      "cny": null,
+      "pe": "",
+      "rel": "2023-11",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142251": {
+      "k": "HPOI/142251",
+      "keys": [
+        "HPOI/142251"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 重生之道 关东事变～开创时代的人们～ C奖 灰谷兰",
+      "cny": null,
+      "pe": "",
+      "rel": "2023-11",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142250": {
+      "k": "HPOI/142250",
+      "keys": [
+        "HPOI/142250"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 重生之道 关东事变～开创时代的人们～ B奖 黑川伊佐那",
+      "cny": null,
+      "pe": "",
+      "rel": "2023-11",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142249": {
+      "k": "HPOI/142249",
+      "keys": [
+        "HPOI/142249"
+      ],
+      "day": "2026-12-29",
+      "name": "TAITO赏 重生之道 关东事变～开创时代的人们～ A奖 佐野万次郎",
+      "cny": null,
+      "pe": "",
+      "rel": "2023-11",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
     "HPOI/142248": {
       "k": "HPOI/142248",
       "keys": [
@@ -73614,8 +76237,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 463,
-      "buzz": 463
+      "heat": 616,
+      "buzz": 616
     },
     "HPOI/142234": {
       "k": "HPOI/142234",
@@ -73710,8 +76333,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 33,
-      "buzz": 33
+      "heat": 50,
+      "buzz": 50
     },
     "HPOI/142221": {
       "k": "HPOI/142221",
@@ -73726,8 +76349,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 11,
-      "buzz": 11
+      "heat": 24,
+      "buzz": 24
     },
     "HPOI/142217": {
       "k": "HPOI/142217",
@@ -73742,8 +76365,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 4,
-      "buzz": 4
+      "heat": 6,
+      "buzz": 6
     },
     "Solaris/15718089850923": {
       "k": "Solaris/15718089850923",
@@ -73764,18 +76387,19 @@
     "NinNinGame/277307": {
       "k": "NinNinGame/277307",
       "keys": [
-        "NinNinGame/277307"
+        "NinNinGame/277307",
+        "Solaris/15731569229867"
       ],
       "day": "2026-12-26",
       "name": "Echocalypse The Scarlet Covenant: Damonica 1/7 - Queen of the Magic Mirror Ver.",
       "cny": 1420,
       "pe": "",
       "rel": "2027-09",
-      "cov": 1,
+      "cov": 2,
       "sold": 0,
       "low": 1,
       "heat": 0,
-      "buzz": 25
+      "buzz": 43
     },
     "NinNinGame/277277": {
       "k": "NinNinGame/277277",
@@ -74196,18 +76820,20 @@
     "HPOI/142188": {
       "k": "HPOI/142188",
       "keys": [
-        "HPOI/142188"
+        "HPOI/142188",
+        "NinNinGame/277376",
+        "Solaris/15731555991595"
       ],
       "day": "2026-12-26",
       "name": "肉感少女 千金的秘密指导 薇奥莱特",
       "cny": 989,
       "pe": "",
       "rel": "2027-06",
-      "cov": 1,
+      "cov": 3,
       "sold": 0,
-      "low": 0,
+      "low": 1,
       "heat": 62,
-      "buzz": 62
+      "buzz": 123
     },
     "HPOI/142185": {
       "k": "HPOI/142185",
@@ -74503,18 +77129,19 @@
       "keys": [
         "HPOI/142166",
         "GoodSmile/1145331",
-        "NinNinGame/277297"
+        "NinNinGame/277297",
+        "Solaris/15731359744043"
       ],
       "day": "2026-12-26",
       "name": "粘土人#3231 卡厄思梦境 蕾伊",
       "cny": 350,
       "pe": "2027-02-03",
       "rel": "2027-08",
-      "cov": 3,
+      "cov": 4,
       "sold": 0,
       "low": 1,
       "heat": 13,
-      "buzz": 74
+      "buzz": 92
     },
     "HPOI/142164": {
       "k": "HPOI/142164",
@@ -74538,72 +77165,76 @@
         "HPOI/142163",
         "GoodSmile/1142295",
         "HLJ/GSC85067",
-        "NinNinGame/277302"
+        "NinNinGame/277302",
+        "Solaris/15731419217963"
       ],
       "day": "2026-12-26",
       "name": "POP UP PARADE 元气少女缘结神◎ 巴卫 L尺寸",
       "cny": 363,
       "pe": "2027-01-20",
       "rel": "2027-07",
-      "cov": 4,
+      "cov": 5,
       "sold": 1,
       "low": 1,
       "heat": 21,
-      "buzz": 145
+      "buzz": 163
     },
     "HPOI/142162": {
       "k": "HPOI/142162",
       "keys": [
         "HPOI/142162",
         "GoodSmile/1148485",
-        "NinNinGame/277301"
+        "NinNinGame/277301",
+        "Solaris/15731384254507"
       ],
       "day": "2026-12-26",
       "name": "粘土人#2640 药屋少女的呢喃 猫猫 游园会 基础款",
       "cny": 161,
       "pe": "2027-02-03",
       "rel": "2027-05",
-      "cov": 3,
+      "cov": 4,
       "sold": 0,
       "low": 1,
       "heat": 9,
-      "buzz": 70
+      "buzz": 88
     },
     "HPOI/142161": {
       "k": "HPOI/142161",
       "keys": [
         "HPOI/142161",
         "GoodSmile/1144802",
-        "NinNinGame/277298"
+        "NinNinGame/277298",
+        "Solaris/15731337429035"
       ],
       "day": "2026-12-26",
       "name": "粘土人#3177 赛马娘 Pretty Derby 春乌菈菈",
       "cny": 301,
       "pe": "2027-02-03",
       "rel": "2027-05",
-      "cov": 3,
+      "cov": 4,
       "sold": 0,
       "low": 1,
       "heat": 57,
-      "buzz": 118
+      "buzz": 136
     },
     "HPOI/142160": {
       "k": "HPOI/142160",
       "keys": [
         "HPOI/142160",
         "GoodSmile/1145722",
-        "NinNinGame/277300"
+        "NinNinGame/277300",
+        "Solaris/15731372130347"
       ],
       "day": "2026-12-26",
       "name": "粘土人#3234 药屋少女的呢喃 猫猫 第三季普通服裝",
       "cny": 268,
       "pe": "2027-02-03",
       "rel": "2027-07",
-      "cov": 3,
+      "cov": 4,
       "sold": 0,
       "low": 1,
       "heat": 14,
-      "buzz": 75
+      "buzz": 93
     },
     "HPOI/142159": {
       "k": "HPOI/142159",
@@ -74673,18 +77304,19 @@
       "k": "HLJ/UNC71881",
       "keys": [
         "HLJ/UNC71881",
-        "HobbyGenki/109435"
+        "HobbyGenki/109435",
+        "Solaris/15731538001963"
       ],
       "day": "2026-12-26",
       "name": "GUILTY GEAR -STRIVE-: Baiken",
       "cny": 989,
       "pe": "",
       "rel": "2027-09",
-      "cov": 2,
+      "cov": 3,
       "sold": 1,
       "low": 0,
       "heat": 0,
-      "buzz": 78
+      "buzz": 96
     },
     "HLJ/PRS12573": {
       "k": "HLJ/PRS12573",
@@ -74740,18 +77372,19 @@
     "HLJ/MGI77277": {
       "k": "HLJ/MGI77277",
       "keys": [
-        "HLJ/MGI77277"
+        "HLJ/MGI77277",
+        "Solaris/15731273498667"
       ],
       "day": "2026-12-26",
       "name": "Reverse: 1999: Voyager Choir of the Stars Ver.",
       "cny": 1343,
       "pe": "",
       "rel": "2028-01",
-      "cov": 1,
+      "cov": 2,
       "sold": 1,
       "low": 0,
       "heat": 0,
-      "buzz": 45
+      "buzz": 63
     },
     "HLJ/KWN80030": {
       "k": "HLJ/KWN80030",
@@ -74820,18 +77453,19 @@
     "HLJ/FRUAMU-FNX1254": {
       "k": "HLJ/FRUAMU-FNX1254",
       "keys": [
-        "HLJ/FRUAMU-FNX1254"
+        "HLJ/FRUAMU-FNX1254",
+        "Solaris/15731216777259"
       ],
       "day": "2026-12-26",
       "name": "Akane Tsunemori & Shinya Kogami (Psycho-Pass Providence)",
       "cny": 1854,
       "pe": "",
       "rel": "2027-09",
-      "cov": 1,
+      "cov": 2,
       "sold": 1,
       "low": 0,
       "heat": 0,
-      "buzz": 45
+      "buzz": 63
     },
     "HLJ/BEP23000": {
       "k": "HLJ/BEP23000",
@@ -74854,18 +77488,19 @@
       "k": "GoodSmile/1148470",
       "keys": [
         "GoodSmile/1148470",
-        "NinNinGame/277311"
+        "NinNinGame/277311",
+        "Solaris/15731502121003"
       ],
       "day": "2026-12-26",
       "name": "Medic・グレース",
       "cny": 334,
       "pe": "2027-01-27",
       "rel": "2027-09",
-      "cov": 2,
+      "cov": 3,
       "sold": 0,
       "low": 1,
       "heat": 0,
-      "buzz": 43
+      "buzz": 61
     },
     "GoodSmile/1148450": {
       "k": "GoodSmile/1148450",
@@ -74904,107 +77539,113 @@
     "GoodSmile/1148404": {
       "k": "GoodSmile/1148404",
       "keys": [
-        "GoodSmile/1148404"
+        "GoodSmile/1148404",
+        "Solaris/15732850425899"
       ],
       "day": "2026-12-26",
       "name": "本阿弥あずさ 1/7スケールフィギュア",
       "cny": 1224,
       "pe": "2027-02-17",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
+      "rel": "2027-12",
+      "cov": 2,
+      "sold": 1,
       "low": 0,
       "heat": 0,
-      "buzz": 0
+      "buzz": 63
     },
     "GoodSmile/1148152": {
       "k": "GoodSmile/1148152",
       "keys": [
         "GoodSmile/1148152",
         "HLJ/SLR22181",
-        "NinNinGame/277309"
+        "NinNinGame/277309",
+        "Solaris/15731613827115"
       ],
       "day": "2026-12-26",
       "name": "[賀正]太宰治",
       "cny": 1133,
       "pe": "2027-03-03",
       "rel": "2027-09",
-      "cov": 3,
+      "cov": 4,
       "sold": 1,
       "low": 1,
       "heat": 0,
-      "buzz": 106
+      "buzz": 124
     },
     "GoodSmile/1148093": {
       "k": "GoodSmile/1148093",
       "keys": [
         "GoodSmile/1148093",
         "HLJ/PHT96848",
-        "NinNinGame/277308"
+        "NinNinGame/277308",
+        "Solaris/15731449102379"
       ],
       "day": "2026-12-26",
       "name": "ウインバリアシオン",
       "cny": 1187,
       "pe": "2027-03-03",
       "rel": "2027-12",
-      "cov": 3,
+      "cov": 4,
       "sold": 1,
       "low": 1,
       "heat": 0,
-      "buzz": 106
+      "buzz": 124
     },
     "GoodSmile/1145326": {
       "k": "GoodSmile/1145326",
       "keys": [
         "GoodSmile/1145326",
-        "NinNinGame/277299"
+        "NinNinGame/277299",
+        "Solaris/15731349520427"
       ],
       "day": "2026-12-26",
       "name": "ねんどろいど ターニャ・デグレチャフ 戦闘服Ver.",
       "cny": 297,
       "pe": "2027-02-03",
       "rel": "2027-06",
-      "cov": 2,
+      "cov": 3,
       "sold": 0,
       "low": 1,
       "heat": 0,
-      "buzz": 43
+      "buzz": 61
     },
     "GoodSmile/1144963": {
       "k": "GoodSmile/1144963",
       "keys": [
         "GoodSmile/1144963",
         "HLJ/GSC85060",
-        "NinNinGame/277303"
+        "NinNinGame/277303",
+        "Solaris/15731431637035"
       ],
       "day": "2026-12-26",
       "name": "POP UP PARADE Swacchao! サトネ L size",
       "cny": 363,
       "pe": "2027-01-20",
       "rel": "2027-07",
-      "cov": 3,
+      "cov": 4,
       "sold": 1,
       "low": 1,
       "heat": 0,
-      "buzz": 106
+      "buzz": 124
     },
     "GoodSmile/1144958": {
       "k": "GoodSmile/1144958",
       "keys": [
         "GoodSmile/1144958",
         "HLJ/GSC59949",
-        "NinNinGame/277304"
+        "NinNinGame/277304",
+        "Solaris/15731395297323"
       ],
       "day": "2026-12-26",
       "name": "POP UP PARADE SP カービィ＆ドラグーン",
       "cny": 453,
       "pe": "2027-03-03",
       "rel": "2027-08",
-      "cov": 3,
+      "cov": 4,
       "sold": 1,
       "low": 1,
       "heat": 0,
-      "buzz": 106
+      "buzz": 124
     },
     "Sofmap/102473214": {
       "k": "Sofmap/102473214",
@@ -75513,18 +78154,19 @@
       "keys": [
         "HPOI/142118",
         "TokyoFigure/1801",
-        "NinNinGame/277275"
+        "NinNinGame/277275",
+        "Solaris/15731242893355"
       ],
       "day": "2026-12-25",
       "name": "兔女郎服装计划 索菲亚 机甲逆兔女郎",
       "cny": 1314,
       "pe": "2027-02-26",
       "rel": "2028-06",
-      "cov": 3,
+      "cov": 4,
       "sold": 0,
       "low": 1,
       "heat": 56,
-      "buzz": 117
+      "buzz": 135
     },
     "HPOI/142117": {
       "k": "HPOI/142117",
@@ -75578,18 +78220,19 @@
       "k": "HPOI/142114",
       "keys": [
         "HPOI/142114",
-        "NinNinGame/277199"
+        "NinNinGame/277199",
+        "Solaris/15731153207339"
       ],
       "day": "2026-12-25",
       "name": "肉感少女 妖精向导 阿蕾娜莉亚",
       "cny": 1080,
       "pe": "",
       "rel": "2027-06",
-      "cov": 2,
+      "cov": 3,
       "sold": 0,
       "low": 1,
       "heat": 130,
-      "buzz": 173
+      "buzz": 191
     },
     "HPOI/142113": {
       "k": "HPOI/142113",
@@ -75851,18 +78494,19 @@
       "k": "HPOI/142094",
       "keys": [
         "HPOI/142094",
-        "HLJ/AGE18102"
+        "HLJ/AGE18102",
+        "Solaris/15731487178795"
       ],
       "day": "2026-12-25",
       "name": "蓝色星原:旅谣 诺诺",
       "cny": 648,
       "pe": "",
       "rel": "2027-10",
-      "cov": 2,
+      "cov": 3,
       "sold": 1,
       "low": 0,
       "heat": 58,
-      "buzz": 121
+      "buzz": 139
     },
     "HPOI/142093": {
       "k": "HPOI/142093",
@@ -75964,35 +78608,37 @@
       "k": "HLJ/QSQ84355",
       "keys": [
         "HLJ/QSQ84355",
-        "NinNinGame/277239"
+        "NinNinGame/277239",
+        "Solaris/15731596263467"
       ],
       "day": "2026-12-25",
       "name": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land: Yumia Liessfeldt Swimsuit Style",
       "cny": 1022,
       "pe": "",
       "rel": "2027-10",
-      "cov": 2,
+      "cov": 3,
       "sold": 1,
       "low": 1,
       "heat": 0,
-      "buzz": 88
+      "buzz": 106
     },
     "HLJ/MDC85993": {
       "k": "HLJ/MDC85993",
       "keys": [
         "HLJ/MDC85993",
-        "HobbyGenki/109229"
+        "HobbyGenki/109229",
+        "Solaris/15731173457963"
       ],
       "day": "2026-12-25",
       "name": "Fate/kaleid liner PRISMA ILLYA Licht Nameless Girl: Re Dress Miyu Edelfelt Sweet Devil Ver.",
       "cny": 1009,
       "pe": "",
       "rel": "2027-09",
-      "cov": 2,
+      "cov": 3,
       "sold": 1,
       "low": 0,
       "heat": 0,
-      "buzz": 63
+      "buzz": 81
     },
     "HLJ/KBYPV-429": {
       "k": "HLJ/KBYPV-429",
@@ -76019,18 +78665,19 @@
       "keys": [
         "HLJ/FRE51543",
         "HobbyGenki/109278",
-        "NinNinGame/277260"
+        "NinNinGame/277260",
+        "Solaris/15731253346347"
       ],
       "day": "2026-12-25",
       "name": "B-style Azur Lane: Aegir Private Quarters Ver.",
       "cny": 3296,
       "pe": "",
       "rel": "2027-07",
-      "cov": 3,
+      "cov": 4,
       "sold": 1,
       "low": 1,
       "heat": 0,
-      "buzz": 106
+      "buzz": 124
     },
     "HLJ/CBO94009": {
       "k": "HLJ/CBO94009",
@@ -76582,18 +79229,19 @@
       "keys": [
         "HLJ/XPS02757",
         "HobbyGenki/109192",
-        "NinNinGame/277186"
+        "NinNinGame/277186",
+        "Solaris/15731186270251"
       ],
       "day": "2026-12-24",
       "name": "THE KING OF FIGHTERS XV: Shermie",
       "cny": 2019,
       "pe": "",
       "rel": "2027-05",
-      "cov": 3,
+      "cov": 4,
       "sold": 1,
       "low": 1,
       "heat": 0,
-      "buzz": 106
+      "buzz": 124
     },
     "HLJ/MEDUDF-048": {
       "k": "HLJ/MEDUDF-048",
@@ -77209,14 +79857,14 @@
       "heat": 0,
       "buzz": 25
     },
-    "NinNinGame/276293": {
-      "k": "NinNinGame/276293",
+    "NinNinGame/276294": {
+      "k": "NinNinGame/276294",
       "keys": [
-        "NinNinGame/276293",
-        "Solaris/15698935873579"
+        "NinNinGame/276294",
+        "Solaris/15698943279147"
       ],
       "day": "2026-12-23",
-      "name": "Nikkan Shoujo: Chiharu 1/5 - Lower Body Ver. Stuck in a Wall",
+      "name": "Nikkan Shoujo: Chiharu 1/5 - Upper Body Ver. Stuck in a Wall",
       "cny": 440,
       "pe": "",
       "rel": "2027-06",
@@ -78129,8 +80777,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 3,
-      "buzz": 3
+      "heat": 6,
+      "buzz": 6
     },
     "HPOI/141915": {
       "k": "HPOI/141915",
@@ -78145,8 +80793,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 13,
-      "buzz": 13
+      "heat": 19,
+      "buzz": 19
     },
     "HPOI/141914": {
       "k": "HPOI/141914",
@@ -78161,8 +80809,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 10,
-      "buzz": 10
+      "heat": 26,
+      "buzz": 26
     },
     "HPOI/141911": {
       "k": "HPOI/141911",
@@ -78177,8 +80825,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 40,
-      "buzz": 40
+      "heat": 53,
+      "buzz": 53
     },
     "HPOI/141907": {
       "k": "HPOI/141907",
@@ -78217,8 +80865,8 @@
       "k": "HPOI/141904",
       "keys": [
         "HPOI/141904",
-        "NinNinGame/276294",
-        "Solaris/15698943279147"
+        "NinNinGame/276293",
+        "Solaris/15698935873579"
       ],
       "day": "2026-12-22",
       "name": "肉感少女 磁吸 千春 上半身/下半身",
@@ -78228,8 +80876,8 @@
       "cov": 3,
       "sold": 0,
       "low": 1,
-      "heat": 211,
-      "buzz": 272
+      "heat": 328,
+      "buzz": 389
     },
     "HPOI/141903": {
       "k": "HPOI/141903",
@@ -78276,8 +80924,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 0,
-      "buzz": 0
+      "heat": 1,
+      "buzz": 1
     },
     "HPOI/141899": {
       "k": "HPOI/141899",
@@ -78324,8 +80972,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 0,
-      "buzz": 0
+      "heat": 1,
+      "buzz": 1
     },
     "HPOI/141896": {
       "k": "HPOI/141896",
@@ -78436,8 +81084,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 1
+      "heat": 2,
+      "buzz": 2
     },
     "HPOI/141886": {
       "k": "HPOI/141886",
@@ -78487,8 +81135,8 @@
       "cov": 4,
       "sold": 1,
       "low": 1,
-      "heat": 51,
-      "buzz": 175
+      "heat": 69,
+      "buzz": 193
     },
     "HPOI/141878": {
       "k": "HPOI/141878",
@@ -78513,14 +81161,14 @@
       ],
       "day": "2026-12-22",
       "name": "LUFFY’s ARTCANVAS「尾田荣一郎全新绘制 第 2 回《ONE PIECE WT100》最终 TOP30 角色」",
-      "cny": 364,
+      "cny": 361,
       "pe": "",
       "rel": "2027-07",
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 1
+      "heat": 6,
+      "buzz": 6
     },
     "HPOI/141870": {
       "k": "HPOI/141870",
@@ -78539,8 +81187,8 @@
       "cov": 5,
       "sold": 1,
       "low": 0,
-      "heat": 23,
-      "buzz": 140
+      "heat": 30,
+      "buzz": 147
     },
     "HPOI/141868": {
       "k": "HPOI/141868",
@@ -78557,8 +81205,8 @@
       "cov": 3,
       "sold": 0,
       "low": 0,
-      "heat": 79,
-      "buzz": 115
+      "heat": 97,
+      "buzz": 133
     },
     "HPOI/141865": {
       "k": "HPOI/141865",
@@ -78573,8 +81221,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 1
+      "heat": 2,
+      "buzz": 2
     },
     "HPOI/141864": {
       "k": "HPOI/141864",
@@ -78589,8 +81237,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 5,
-      "buzz": 5
+      "heat": 11,
+      "buzz": 11
     },
     "HPOI/141859": {
       "k": "HPOI/141859",
@@ -78637,8 +81285,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 3,
-      "buzz": 3
+      "heat": 4,
+      "buzz": 4
     },
     "HLJ/WHI63078": {
       "k": "HLJ/WHI63078",
@@ -80123,8 +82771,8 @@
       "cov": 4,
       "sold": 0,
       "low": 0,
-      "heat": 51,
-      "buzz": 105
+      "heat": 60,
+      "buzz": 114
     },
     "HPOI/141828": {
       "k": "HPOI/141828",
@@ -80491,8 +83139,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 760,
-      "buzz": 760
+      "heat": 787,
+      "buzz": 787
     },
     "HPOI/141789": {
       "k": "HPOI/141789",
@@ -80968,18 +83616,19 @@
       "k": "HLJ/PRS12645",
       "keys": [
         "HLJ/PRS12645",
-        "NinNinGame/276001"
+        "NinNinGame/276001",
+        "Solaris/15730958729259"
       ],
       "day": "2026-12-19",
       "name": "Legacy Art Shin-ichi Sakamoto Innocent Rouge Marie-Joseph Sanson",
       "cny": 8936,
       "pe": "",
       "rel": "2028-07",
-      "cov": 2,
+      "cov": 3,
       "sold": 1,
       "low": 1,
       "heat": 0,
-      "buzz": 88
+      "buzz": 106
     },
     "HLJ/HSA33119": {
       "k": "HLJ/HSA33119",
@@ -87043,18 +89692,19 @@
       "keys": [
         "TokyoFigure/1793",
         "HLJ/PRS12558",
-        "NinNinGame/275512"
+        "NinNinGame/275512",
+        "Solaris/15731055820843"
       ],
       "day": "2026-12-10",
       "name": "コンセプトマスターライン サイバーパンク：エッジランナーズ デイビッド \"Concept by Studio TRIGGER\"",
       "cny": 6340,
       "pe": "2027-01-19",
       "rel": "2028-07",
-      "cov": 3,
+      "cov": 4,
       "sold": 1,
       "low": 1,
       "heat": 0,
-      "buzz": 106
+      "buzz": 124
     },
     "Sofmap/102473197": {
       "k": "Sofmap/102473197",
@@ -97540,249 +100190,43 @@
       "heat": 0,
       "buzz": 15
     },
-    "HPOI/140489": {
-      "k": "HPOI/140489",
-      "keys": [
-        "HPOI/140489"
-      ],
-      "day": "2026-11-29",
-      "name": "《大主宰2·武祖林动》1/6可动人偶",
-      "cny": 1588,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 12,
-      "buzz": 12
-    },
-    "HPOI/140476": {
-      "k": "HPOI/140476",
-      "keys": [
-        "HPOI/140476"
-      ],
-      "day": "2026-11-29",
-      "name": "赛尔号圆梦初心系列盲盒手办 第二弹",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 41,
-      "buzz": 41
-    },
-    "HPOI/140475": {
-      "k": "HPOI/140475",
-      "keys": [
-        "HPOI/140475"
-      ],
-      "day": "2026-11-29",
-      "name": "Portrelic 火影忍者 漩涡鸣人 自来也",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 15,
-      "buzz": 15
-    },
-    "HPOI/140474": {
-      "k": "HPOI/140474",
-      "keys": [
-        "HPOI/140474"
-      ],
-      "day": "2026-11-29",
-      "name": "Look Up 火影忍者 卡卡西ver.2",
-      "cny": 385,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 6,
-      "buzz": 6
-    },
-    "HPOI/140473": {
-      "k": "HPOI/140473",
-      "keys": [
-        "HPOI/140473"
-      ],
-      "day": "2026-11-29",
-      "name": "Look Up 火影忍者 伊鲁卡",
-      "cny": 385,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140472": {
-      "k": "HPOI/140472",
-      "keys": [
-        "HPOI/140472"
-      ],
-      "day": "2026-11-29",
-      "name": "Look Up 新网球王子 丸井文太",
-      "cny": 403,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140471": {
-      "k": "HPOI/140471",
-      "keys": [
-        "HPOI/140471"
-      ],
-      "day": "2026-11-29",
-      "name": "Look Up 新网球王子 仁王雅治",
-      "cny": 403,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 5,
-      "buzz": 5
-    },
-    "HPOI/140469": {
-      "k": "HPOI/140469",
-      "keys": [
-        "HPOI/140469"
-      ],
-      "day": "2026-11-29",
-      "name": "蓝宝石之谜 娜蒂娅 20周年",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140468": {
-      "k": "HPOI/140468",
-      "keys": [
-        "HPOI/140468"
-      ],
-      "day": "2026-11-29",
-      "name": "银魂 高杉晋助",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 1,
-      "buzz": 1
-    },
-    "HPOI/140467": {
-      "k": "HPOI/140467",
-      "keys": [
-        "HPOI/140467"
-      ],
-      "day": "2026-11-29",
-      "name": "银魂 冲田总悟",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 3,
-      "buzz": 3
-    },
-    "HPOI/140466": {
-      "k": "HPOI/140466",
-      "keys": [
-        "HPOI/140466"
-      ],
-      "day": "2026-11-29",
-      "name": "银魂 土方十四郎",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 1,
-      "buzz": 1
-    },
-    "HPOI/140465": {
-      "k": "HPOI/140465",
-      "keys": [
-        "HPOI/140465"
-      ],
-      "day": "2026-11-29",
-      "name": "艺术参考工具 脚部模型/左脚",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 29,
-      "buzz": 29
-    },
-    "HPOI/140464": {
-      "k": "HPOI/140464",
-      "keys": [
-        "HPOI/140464"
-      ],
-      "day": "2026-11-29",
-      "name": "银魂 坂田银时",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
     "TokyoFigure/1792": {
       "k": "TokyoFigure/1792",
       "keys": [
         "TokyoFigure/1792",
         "HLJ/PRS12633",
-        "HobbyGenki/106573"
+        "HobbyGenki/106573",
+        "Solaris/15731111231531"
       ],
       "day": "2026-11-27",
       "name": "コンセプトマスターライン STEINS;GATE 比翼恋理のだーりん 牧瀬紅莉栖 猫耳メイドedition DX 版",
       "cny": 5615,
       "pe": "2027-01-18",
       "rel": "2028-07",
-      "cov": 3,
+      "cov": 4,
       "sold": 1,
       "low": 0,
       "heat": 0,
-      "buzz": 81
+      "buzz": 99
     },
     "TokyoFigure/1776": {
       "k": "TokyoFigure/1776",
       "keys": [
         "TokyoFigure/1776",
         "HLJ/PRS12642",
-        "NinNinGame/275510"
+        "NinNinGame/275510",
+        "Solaris/15731030360107"
       ],
       "day": "2026-11-27",
       "name": "コンセプトマスターライン サイバーパンク：エッジランナーズ レベッカ \"Concept by Studio TRIGGER\"",
       "cny": 6340,
       "pe": "2027-01-12",
       "rel": "2028-07",
-      "cov": 3,
+      "cov": 4,
       "sold": 1,
       "low": 1,
       "heat": 0,
-      "buzz": 106
+      "buzz": 124
     },
     "TokyoFigure/1775": {
       "k": "TokyoFigure/1775",
@@ -97837,24 +100281,6 @@
       "low": 1,
       "heat": 0,
       "buzz": 124
-    },
-    "TokyoFigure/1767": {
-      "k": "TokyoFigure/1767",
-      "keys": [
-        "TokyoFigure/1767",
-        "HLJ/PRS12535",
-        "NinNinGame/275511"
-      ],
-      "day": "2026-11-27",
-      "name": "コンセプトマスターライン サイバーパンク：エッジランナーズ ルーシー \"Concept by Studio TRIGGER\"",
-      "cny": 6340,
-      "pe": "2026-12-28",
-      "rel": "2028-06",
-      "cov": 3,
-      "sold": 1,
-      "low": 1,
-      "heat": 0,
-      "buzz": 106
     },
     "Native/55130": {
       "k": "Native/55130",
@@ -98301,18 +100727,19 @@
       "keys": [
         "HPOI/140229",
         "TokyoFigure/1789",
-        "NinNinGame/276003"
+        "NinNinGame/276003",
+        "Solaris/15730876645419"
       ],
       "day": "2026-11-26",
       "name": "传世王座 哥普拉 哥普拉 & 玛杜小姐",
       "cny": 10555,
       "pe": "2027-01-25",
       "rel": "2028-07",
-      "cov": 3,
+      "cov": 4,
       "sold": 0,
       "low": 1,
       "heat": 23,
-      "buzz": 84
+      "buzz": 102
     },
     "HPOI/140149": {
       "k": "HPOI/140149",
@@ -99007,18 +101434,19 @@
         "TokyoFigure/1791",
         "HLJ/PRS12632",
         "HobbyGenki/106536",
-        "NinNinGame/275998"
+        "NinNinGame/275998",
+        "Solaris/15731075809323"
       ],
       "day": "2026-11-18",
       "name": "概念主线系列 命运石之门：比翼恋理的爱人 牧濑红莉栖 猫耳女仆",
       "cny": 4210,
       "pe": "2027-01-18",
       "rel": "2028-07",
-      "cov": 5,
+      "cov": 6,
       "sold": 1,
       "low": 1,
       "heat": 169,
-      "buzz": 311
+      "buzz": 329
     },
     "GoodSmile/1144545": {
       "k": "GoodSmile/1144545",
