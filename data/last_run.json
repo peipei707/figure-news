@@ -47,9 +47,9 @@
       "note": ""
     },
     "NinNinGame": {
-      "status": "blocked",
-      "new": 5,
-      "note": "robots.txt 不允许抓取 https://www.nin-nin-game.com/en/modeling-tools/277686-sgot-beginner-single-blade-nippers-doyusha-.html"
+      "status": "ok",
+      "new": 10,
+      "note": ""
     },
     "Solaris": {
       "status": "ok",

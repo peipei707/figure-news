@@ -204,7 +204,29 @@ def log(msg: str) -> None:
 
 
 class Blocked(Exception):
-    """The site said no: robots.txt disallows the page, or a bot challenge."""
+    """The site said no: robots.txt disallows the site, or a bot challenge."""
+
+
+class RobotsDisallowed(Blocked):
+    """A single URL path is disallowed by robots.txt; skip it without halting the host."""
+
+
+def _is_missing_cdn_robots(resp: requests.Response) -> bool:
+    """True when an image CDN/object-storage bucket returns HTTP 403 for a non-existent /robots.txt.
+
+    Per RFC 9309 §2.3.1.4, an unavailable /robots.txt on an object-storage CDN (e.g. HPOI's
+    rfx.hpoi.net returning JSON AccessDeniedBySourceUrl, or S3/OSS NoSuchKey/AccessDenied)
+    means no robots.txt object exists in the bucket rather than a site-wide crawler ban.
+    """
+    if resp.status_code != 403:
+        return False
+    ct = (resp.headers.get("Content-Type") or "").lower()
+    head = (resp.text or "")[:600]
+    if "AccessDeniedBySourceUrl" in head or "NoSuchKey" in head:
+        return True
+    if any(t in ct for t in ("application/json", "application/xml", "text/xml")) and "AccessDenied" in head:
+        return True
+    return False
 
 
 def looks_like_challenge(resp: requests.Response) -> bool:
@@ -256,7 +278,7 @@ class Fetcher:
             return resp
         raise AssertionError("unreachable")
 
-    def _allow(self, url: str, referer: str | None = None) -> None:
+    def _allow(self, url: str, referer: str | None = None, is_image: bool = False) -> None:
         parts = urlparse(url)
         rules = self.robots.get(parts.netloc)
         if rules is None:
@@ -265,7 +287,7 @@ class Fetcher:
             resp = self._get(f"{parts.scheme}://{parts.netloc}/robots.txt", headers=hdrs)
             if looks_like_challenge(resp):
                 raise Blocked(f"{parts.netloc} 返回人机验证")
-            if resp.status_code in (401, 403):
+            if resp.status_code in (401, 403) and not (is_image and _is_missing_cdn_robots(resp)):
                 rules.disallow_all = True
             elif resp.status_code >= 400:
                 rules.allow_all = True
@@ -273,7 +295,9 @@ class Fetcher:
                 rules.parse(resp.text.splitlines())
             self.robots[parts.netloc] = rules
         if not rules.can_fetch(USER_AGENT, url):
-            raise Blocked(f"robots.txt 不允许抓取 {url}")
+            if rules.disallow_all:
+                raise Blocked(f"robots.txt 不允许抓取 {url}")
+            raise RobotsDisallowed(f"robots.txt 不允许抓取 {url}")
 
     def text(self, url: str) -> str:
         self._allow(url)
@@ -292,7 +316,9 @@ class Fetcher:
         return resp.content.decode(encoding, errors="replace")
 
     def image(self, url: str, referer: str | None = None) -> bytes:
-        self._allow(url, referer=referer)
+        if referer is None and urlparse(url).netloc.lower().endswith("hpoi.net"):
+            referer = HPOI_BASE
+        self._allow(url, referer=referer, is_image=True)
         hdrs = {"Referer": referer} if referer else None
         with self._get(url, stream=True, headers=hdrs) as resp:
             if resp.status_code == 429:  # for a picture a 403 can just mean "no such file"; a 429 cannot
@@ -1583,6 +1609,8 @@ def ninningame_list(html: str) -> list[Item]:
         if not link:
             continue
         href = urljoin(NIN_BASE, link["href"])
+        if re.search(r"/(?:modeling-)?tools/", href, re.I):
+            continue
         m = re.search(r"/(\d+)-[^/]+\.html$", href)
         if not m or m.group(1) in seen:
             continue
@@ -1964,6 +1992,9 @@ def run_source(src: Source, fetcher: Fetcher, known: set[tuple[str, str]], today
         try:
             if src.details:
                 src.parse_detail(fetcher.text(it.url), it)
+        except RobotsDisallowed as exc:
+            log(f"   skip {src.key} {it.id}: {exc}")
+            continue
         except Blocked as exc:
             note, blocked = str(exc), True
             break
@@ -2035,6 +2066,9 @@ def refresh_rows(fetcher: Fetcher, rows: list[dict[str, str]], pick: Callable[[d
         it = Item(**{k: row.get(k, "") for k in CSV_FIELDS})
         try:
             SOURCE_BY_KEY[row["source"]].parse_detail(fetcher.text(it.url), it)
+        except RobotsDisallowed as exc:
+            log(f"   refresh skip {row['source']} {row['id']}: {exc}")
+            continue
         except Blocked as exc:
             log(f"   refresh of {row['source']} stopped: {exc}")
             refused.add(row["source"])
