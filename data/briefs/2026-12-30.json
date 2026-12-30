@@ -1,0 +1,440 @@
+{
+  "day": "2026-12-30",
+  "data_day": "2026-12-30",
+  "generated_at": "2026-12-30 08:01",
+  "mode": "rule",
+  "model": "",
+  "headline": "12-30 手办雷达：60 件新品 · 0 件临期截订",
+  "overview": "2026-12-30 共收录新品 60 件（可预订 8 件），活跃厂商以 万代(13)、Sega Fave(7) 为主。热门作品集中在 最后的起源(4)、胆大党(2)。需重点关注：14 件新品已现满订/紧俏，0 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 43 条手办与展会动态。",
+  "stats": {
+    "new_items": 60,
+    "preorder": 8,
+    "scarce": 14,
+    "closing_3d": 0,
+    "closing_7d": 80,
+    "alerts_today": 9,
+    "news_48h": 43
+  },
+  "highlights": [
+    {
+      "k": "Solaris/15736457494571",
+      "day": "2026-12-30",
+      "title": "Needy Girl Overdose - Gokubara Michica - XStellar",
+      "maker": "Sega Fave",
+      "scale": "",
+      "price": "28 美元（≈¥199）",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "Sega Fave · 28 美元（≈¥199）",
+      "reason": "1 站满订"
+    },
+    {
+      "k": "Solaris/15736553865259",
+      "day": "2026-12-30",
+      "title": "BanG Dream! It’s MyGO!!!!! - Kaname Raana - Bushiroad Prize - Premium Figure - Seifuku ver.",
+      "maker": "Bushiroad Creative",
+      "scale": "",
+      "price": "0 美元",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "Bushiroad Creative · 0 美元",
+      "reason": "1 站满订"
+    },
+    {
+      "k": "Solaris/15736446615595",
+      "day": "2026-12-30",
+      "title": "Sengoku Otogizoushi: InuYasha - Inuyasha - Luminasta",
+      "maker": "Sega Fave",
+      "scale": "",
+      "price": "0 美元",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "Sega Fave · 0 美元",
+      "reason": "1 站满订"
+    },
+    {
+      "k": "Solaris/15736440684587",
+      "day": "2026-12-30",
+      "title": "Dandadan - Ayase Momo - Luminasta - Season 2 Ver.",
+      "maker": "Sega Fave",
+      "scale": "",
+      "price": "0 美元",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "Sega Fave · 0 美元",
+      "reason": "1 站满订"
+    },
+    {
+      "k": "Solaris/15736433836075",
+      "day": "2026-12-30",
+      "title": "Dandadan - Enjouji Jin - Luminasta - Transformed",
+      "maker": "Sega Fave",
+      "scale": "",
+      "price": "0 美元",
+      "badge": "1站满订",
+      "tone": "due",
+      "meta": "Sega Fave · 0 美元",
+      "reason": "1 站满订"
+    }
+  ],
+  "alerts": [
+    {
+      "k": "HPOI/141994",
+      "type": "heat_surge",
+      "severity": "high",
+      "name": "喵琳 微醺巧克力",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+457)",
+      "detail": "关注 337→578 · 想买 88→181 · 预订 12→22",
+      "text": "【人气飙升】喵琳 微醺巧克力 — HPOI 人气飙升 (+457)"
+    },
+    {
+      "k": "HPOI/142246",
+      "type": "heat_surge",
+      "severity": "high",
+      "name": "棕色尘埃2 艾尼尔 夜色流影兔女郎",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+340)",
+      "detail": "关注 18→272 · 想买 2→42 · 预订 1→3",
+      "text": "【人气飙升】棕色尘埃2 艾尼尔 夜色流影兔女郎 — HPOI 人气飙升 (+340)"
+    },
+    {
+      "k": "HPOI/142300",
+      "type": "hot_new",
+      "severity": "med",
+      "name": "最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤",
+      "badge": "高热新品",
+      "title": "多站同步热门新品（1 站 · 热度 353）",
+      "detail": "DAIKI工业 · 价格未定",
+      "text": "【高热新品】最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤 — 多站同步热门新品（1 站 · 热度 353）"
+    },
+    {
+      "k": "HPOI/142309",
+      "type": "hot_new",
+      "severity": "med",
+      "name": "最后的起源 灭绝之塞赫迈特 新皮肤（暂称）",
+      "badge": "高热新品",
+      "title": "多站同步热门新品（1 站 · 热度 336）",
+      "detail": "BINDing · 价格未定",
+      "text": "【高热新品】最后的起源 灭绝之塞赫迈特 新皮肤（暂称） — 多站同步热门新品（1 站 · 热度 336）"
+    },
+    {
+      "k": "HPOI/142308",
+      "type": "hot_new",
+      "severity": "med",
+      "name": "最后的起源 女忍者 紫电 花魁皮肤 中破（暂称）",
+      "badge": "高热新品",
+      "title": "多站同步热门新品（1 站 · 热度 322）",
+      "detail": "BINDing · 价格未定",
+      "text": "【高热新品】最后的起源 女忍者 紫电 花魁皮肤 中破（暂称） — 多站同步热门新品（1 站 · 热度 322）"
+    }
+  ],
+  "news_picks": [
+    {
+      "id": "8c3f7696db26",
+      "src": "Insight 官网",
+      "cat": "official",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/8c3f7696db26.webp",
+      "img": "https://ape-insight.jp/wp-content/uploads/2025/03/ad633623600f01e8cb463535cc453f0b-300x300.png",
+      "title": "【2026年12月】予約情報まとめ",
+      "orig_title": "【2026年12月】予約情報まとめ",
+      "url": "https://ape-insight.jp/new-item-matome_2026-12/",
+      "note": "原型"
+    },
+    {
+      "id": "2709b92a33d3",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "原型",
+        "开订"
+      ],
+      "thumb": "thumbs/news/2709b92a33d3.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261229_1798537751182-200x150.jpg",
+      "title": "【ネコぱら】POP UP PARADE「フレーズ」フィギュア 商品化決定【原型画像追加】",
+      "orig_title": "【ネコぱら】POP UP PARADE「フレーズ」フィギュア 商品化決定【原型画像追加】",
+      "url": "https://figsoku.net/blog-entry-545623.html",
+      "note": "原型 · 开订"
+    },
+    {
+      "id": "03ce665270fb",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "展会",
+        "原型"
+      ],
+      "thumb": "thumbs/news/03ce665270fb.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261229_1798533197716-200x150.jpg",
+      "title": "【PUKEY GODDESS SHOT TRICK】ベルファイン「ファム・スール」フィギュア【原型開発中】",
+      "orig_title": "【PUKEY GODDESS SHOT TRICK】ベルファイン「ファム・スール」フィギュア【原型開発中】",
+      "url": "https://figsoku.net/blog-entry-545603.html",
+      "note": "展会 · 原型 · 可动"
+    },
+    {
+      "id": "1608084db26e",
+      "src": "Toyark 欧美可动",
+      "cat": "west",
+      "tags": [
+        "原型",
+        "开订"
+      ],
+      "thumb": "thumbs/news/1608084db26e.webp",
+      "img": "https://www.toyark.com/wp-content/uploads/2026/12/Manglors-Infinite-Legions-Preview.jpg",
+      "title": "Infinite Legions: Manglors Full Reveal and Pre-Orders Begin January 1st",
+      "orig_title": "Infinite Legions: Manglors Full Reveal and Pre-Orders Begin January 1st",
+      "url": "https://www.toyark.com/2026/12/28/infinite-legions-manglors-full-reveal-and-pre-orders-begin-january-1st-604187",
+      "note": "原型 · 开订 · 可动"
+    },
+    {
+      "id": "d49050bed78b",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/d49050bed78b.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798468468396-200x150.jpg",
+      "title": "【勝利の女神:NIKKE】ホビーサクラ「レッドフード＆ラピ イラストVer. “私の理想”」フィギュア【彩色原型公開】",
+      "orig_title": "【勝利の女神:NIKKE】ホビーサクラ「レッドフード＆ラピ イラストVer. “私の理想”」フィギュア【彩色原型公開】",
+      "url": "https://figsoku.net/blog-entry-545562.html",
+      "note": "原型"
+    },
+    {
+      "id": "3a91429f7e0a",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/3a91429f7e0a.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798452704888-200x150.jpg",
+      "title": "【東方Project】PalVerse「東方紅魔郷 ver.」トレフィグ【商品化決定】",
+      "orig_title": "【東方Project】PalVerse「東方紅魔郷 ver.」トレフィグ【商品化決定】",
+      "url": "https://figsoku.net/blog-entry-545552.html",
+      "note": "原型"
+    }
+  ],
+  "week": {
+    "range": "12-24 ~ 12-30",
+    "headline": "本周手办雷达（12-24 ~ 12-30）：280 件新品 · 80 件 7 日截订",
+    "overview": "近 7 天（12-24 ~ 12-30）共收录 280 件新品，活跃厂商：万代(35)、良笑(13)、TAITO(11)；热门作品：高达(14)、漫威(8)、宝可梦(7)。未来 7 天有 80 件商品截订，近 7 天同步捕获 152 条行业与展会动态。",
+    "stats": {
+      "new_items": 280,
+      "preorder": 137,
+      "scarce": 122,
+      "closing_7d": 80,
+      "alerts_7d": 144,
+      "news_7d": 152
+    },
+    "highlights": [
+      {
+        "k": "HPOI/142121",
+        "day": "2026-12-25",
+        "title": "伊芙 爱丽丝",
+        "maker": "Pink Charm",
+        "scale": "1/6",
+        "price": "29,800 日元（≈¥1,229）",
+        "badge": "关注 730",
+        "tone": "ok",
+        "meta": "Pink Charm · 1/6 · 29,800 日元（≈¥1,229）",
+        "reason": "HPOI 关注 730 / 想买 275"
+      },
+      {
+        "k": "HPOI/142237",
+        "day": "2026-12-28",
+        "title": "闪耀星骑士 莉贝尔·碧布里欧提克",
+        "maker": "OMAHA",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 409",
+        "tone": "ok",
+        "meta": "OMAHA · 价格未定",
+        "reason": "HPOI 关注 409 / 想买 104"
+      },
+      {
+        "k": "HPOI/142199",
+        "day": "2026-12-26",
+        "title": "想紧紧抱住的宠物 Azalea",
+        "maker": "Animeone",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 309",
+        "tone": "ok",
+        "meta": "Animeone · 价格未定",
+        "reason": "HPOI 关注 309 / 想买 53"
+      },
+      {
+        "k": "HPOI/142246",
+        "day": "2026-12-28",
+        "title": "棕色尘埃2 艾尼尔 夜色流影兔女郎",
+        "maker": "AMAKUNI",
+        "scale": "1/7",
+        "price": "价格未定",
+        "badge": "关注 272",
+        "tone": "ok",
+        "meta": "AMAKUNI · 1/7 · 价格未定",
+        "reason": "HPOI 关注 272 / 想买 42"
+      },
+      {
+        "k": "HPOI/142284",
+        "day": "2026-12-29",
+        "title": "POP UP PARADE 古立特宇宙 宝多六花 GUTS队员 L尺寸",
+        "maker": "良笑",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 189",
+        "tone": "ok",
+        "meta": "良笑 · 价格未定",
+        "reason": "HPOI 关注 189 / 想买 49"
+      }
+    ],
+    "alerts": [
+      {
+        "k": "HPOI/141994",
+        "type": "heat_surge",
+        "severity": "high",
+        "name": "喵琳 微醺巧克力",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+457)",
+        "detail": "关注 337→578 · 想买 88→181 · 预订 12→22",
+        "text": "【人气飙升】喵琳 微醺巧克力 — HPOI 人气飙升 (+457)"
+      },
+      {
+        "k": "HPOI/142246",
+        "type": "heat_surge",
+        "severity": "high",
+        "name": "棕色尘埃2 艾尼尔 夜色流影兔女郎",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+340)",
+        "detail": "关注 18→272 · 想买 2→42 · 预订 1→3",
+        "text": "【人气飙升】棕色尘埃2 艾尼尔 夜色流影兔女郎 — HPOI 人气飙升 (+340)"
+      },
+      {
+        "k": "HPOI/142300",
+        "type": "hot_new",
+        "severity": "med",
+        "name": "最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤",
+        "badge": "高热新品",
+        "title": "多站同步热门新品（1 站 · 热度 353）",
+        "detail": "DAIKI工业 · 价格未定",
+        "text": "【高热新品】最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤 — 多站同步热门新品（1 站 · 热度 353）"
+      },
+      {
+        "k": "HPOI/142309",
+        "type": "hot_new",
+        "severity": "med",
+        "name": "最后的起源 灭绝之塞赫迈特 新皮肤（暂称）",
+        "badge": "高热新品",
+        "title": "多站同步热门新品（1 站 · 热度 336）",
+        "detail": "BINDing · 价格未定",
+        "text": "【高热新品】最后的起源 灭绝之塞赫迈特 新皮肤（暂称） — 多站同步热门新品（1 站 · 热度 336）"
+      },
+      {
+        "k": "HPOI/142308",
+        "type": "hot_new",
+        "severity": "med",
+        "name": "最后的起源 女忍者 紫电 花魁皮肤 中破（暂称）",
+        "badge": "高热新品",
+        "title": "多站同步热门新品（1 站 · 热度 322）",
+        "detail": "BINDing · 价格未定",
+        "text": "【高热新品】最后的起源 女忍者 紫电 花魁皮肤 中破（暂称） — 多站同步热门新品（1 站 · 热度 322）"
+      }
+    ],
+    "news_picks": [
+      {
+        "id": "8c3f7696db26",
+        "src": "Insight 官网",
+        "cat": "official",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/8c3f7696db26.webp",
+        "img": "https://ape-insight.jp/wp-content/uploads/2025/03/ad633623600f01e8cb463535cc453f0b-300x300.png",
+        "title": "【2026年12月】予約情報まとめ",
+        "orig_title": "【2026年12月】予約情報まとめ",
+        "url": "https://ape-insight.jp/new-item-matome_2026-12/",
+        "note": "原型"
+      },
+      {
+        "id": "ba08eca04b07",
+        "src": "Insight 官网",
+        "cat": "official",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/ba08eca04b07.webp",
+        "img": "https://ape-insight.jp/wp-content/uploads/2026/12/gallery_2026_12-1024x576.jpg",
+        "title": "【2026年12月発売商品】量産品フォトギャラリー",
+        "orig_title": "【2026年12月発売商品】量産品フォトギャラリー",
+        "url": "https://ape-insight.jp/gallery_2026-12/",
+        "note": "原型"
+      },
+      {
+        "id": "2709b92a33d3",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型",
+          "开订"
+        ],
+        "thumb": "thumbs/news/2709b92a33d3.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261229_1798537751182-200x150.jpg",
+        "title": "【ネコぱら】POP UP PARADE「フレーズ」フィギュア 商品化決定【原型画像追加】",
+        "orig_title": "【ネコぱら】POP UP PARADE「フレーズ」フィギュア 商品化決定【原型画像追加】",
+        "url": "https://figsoku.net/blog-entry-545623.html",
+        "note": "原型 · 开订"
+      },
+      {
+        "id": "03ce665270fb",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "展会",
+          "原型"
+        ],
+        "thumb": "thumbs/news/03ce665270fb.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261229_1798533197716-200x150.jpg",
+        "title": "【PUKEY GODDESS SHOT TRICK】ベルファイン「ファム・スール」フィギュア【原型開発中】",
+        "orig_title": "【PUKEY GODDESS SHOT TRICK】ベルファイン「ファム・スール」フィギュア【原型開発中】",
+        "url": "https://figsoku.net/blog-entry-545603.html",
+        "note": "展会 · 原型 · 可动"
+      },
+      {
+        "id": "1608084db26e",
+        "src": "Toyark 欧美可动",
+        "cat": "west",
+        "tags": [
+          "原型",
+          "开订"
+        ],
+        "thumb": "thumbs/news/1608084db26e.webp",
+        "img": "https://www.toyark.com/wp-content/uploads/2026/12/Manglors-Infinite-Legions-Preview.jpg",
+        "title": "Infinite Legions: Manglors Full Reveal and Pre-Orders Begin January 1st",
+        "orig_title": "Infinite Legions: Manglors Full Reveal and Pre-Orders Begin January 1st",
+        "url": "https://www.toyark.com/2026/12/28/infinite-legions-manglors-full-reveal-and-pre-orders-begin-january-1st-604187",
+        "note": "原型 · 开订 · 可动"
+      },
+      {
+        "id": "d49050bed78b",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/d49050bed78b.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798468468396-200x150.jpg",
+        "title": "【勝利の女神:NIKKE】ホビーサクラ「レッドフード＆ラピ イラストVer. “私の理想”」フィギュア【彩色原型公開】",
+        "orig_title": "【勝利の女神:NIKKE】ホビーサクラ「レッドフード＆ラピ イラストVer. “私の理想”」フィギュア【彩色原型公開】",
+        "url": "https://figsoku.net/blog-entry-545562.html",
+        "note": "原型"
+      }
+    ]
+  },
+  "tips": [
+    "未来 7 天共 80 件商品截订，建议优先核对「预订」与「异动」视图。"
+  ]
+}
