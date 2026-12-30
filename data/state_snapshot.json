@@ -1,6 +1,6 @@
 {
   "day": "2026-12-30",
-  "updated": "2026-12-30 08:01",
+  "updated": "2026-12-30 11:36",
   "rows": {
     "HPOI/139055": {
       "source": "HPOI",
@@ -58611,7 +58611,7 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 540,
+      "follows": 541,
       "wants": 110,
       "preorders": 13,
       "owned": 1,
@@ -73469,7 +73469,7 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 409,
+      "follows": 410,
       "wants": 104,
       "preorders": 12,
       "owned": 0,
@@ -75635,8 +75635,8 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 237,
-      "wants": 45,
+      "follows": 272,
+      "wants": 56,
       "preorders": 3,
       "owned": 0,
       "stats_date": "2026-12-30"
@@ -75654,9 +75654,9 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 240,
-      "wants": 35,
-      "preorders": 4,
+      "follows": 278,
+      "wants": 42,
+      "preorders": 5,
       "owned": 0,
       "stats_date": "2026-12-30"
     },
@@ -76476,6 +76476,215 @@
       "preorders": 0,
       "owned": 0,
       "stats_date": ""
+    },
+    "NinNinGame/277920": {
+      "source": "NinNinGame",
+      "id": "277920",
+      "first_seen": "2026-12-30",
+      "name": "Kamen Rider My-Th: DX Dibone Driver & Bakiboki Dino Sword Set [Bandai]",
+      "maker": "Bandai",
+      "series": "Kamen Rider",
+      "price": "79",
+      "currency": "USD",
+      "status": "现货 · 官网限定",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277919": {
+      "source": "NinNinGame",
+      "id": "277919",
+      "first_seen": "2026-12-30",
+      "name": "Kamen Rider My-Th: DX Dibone Driver [Bandai]",
+      "maker": "Bandai",
+      "series": "Kamen Rider",
+      "price": "48",
+      "currency": "USD",
+      "status": "现货 · 官网限定",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277918": {
+      "source": "NinNinGame",
+      "id": "277918",
+      "first_seen": "2026-12-30",
+      "name": "Kamen Rider My-Th: DX Bakiboki Dino Sword [Bandai]",
+      "maker": "Bandai",
+      "series": "Kamen Rider",
+      "price": "30",
+      "currency": "USD",
+      "status": "现货 · 官网限定",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277661": {
+      "source": "NinNinGame",
+      "id": "277661",
+      "first_seen": "2026-12-30",
+      "name": "Ultra Monster: Kawaii Color Mini Soft Vinyl Chronicle Collection (10 Pack Box) [PLEX]",
+      "maker": "Plex",
+      "series": "Ultraman",
+      "price": "34",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-04",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277658": {
+      "source": "NinNinGame",
+      "id": "277658",
+      "first_seen": "2026-12-30",
+      "name": "Nijisanji: Hayato Kagami 1/7 - F:NEX (Limited Edition) [FuRyu]",
+      "maker": "FuRyu",
+      "series": "Nijisanji",
+      "price": "182",
+      "currency": "USD",
+      "status": "预订中 · 官网限定",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-10",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "HPOI/142348": {
+      "source": "HPOI",
+      "id": "142348",
+      "first_seen": "2026-12-30",
+      "name": "MMS546 《蝙蝠侠：黑暗骑士》双面人 2.0",
+      "maker": "",
+      "series": "",
+      "price": "30000",
+      "currency": "JPY",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2020-03",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-30"
+    },
+    "HPOI/142347": {
+      "source": "HPOI",
+      "id": "142347",
+      "first_seen": "2026-12-30",
+      "name": "最后的起源 暗黑精灵森林游侠 奶牛比基尼",
+      "maker": "Bfull FOTS JAPAN",
+      "series": "最后的起源",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "未知",
+      "follows": 7,
+      "wants": 1,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-30"
+    },
+    "HPOI/142346": {
+      "source": "HPOI",
+      "id": "142346",
+      "first_seen": "2026-12-30",
+      "name": "MMS565B 《猛禽小队和哈莉•奎茵》 小丑女 哈莉•奎茵 特别版",
+      "maker": "Hot Toys",
+      "series": "DC、猛禽小队和哈莉·奎茵",
+      "price": "35000",
+      "currency": "JPY",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2022-03",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-30"
+    },
+    "HPOI/142345": {
+      "source": "HPOI",
+      "id": "142345",
+      "first_seen": "2026-12-30",
+      "name": "MMS565 《猛禽小队和哈莉•奎茵》 小丑女 哈莉•奎茵 普通版",
+      "maker": "Hot Toys",
+      "series": "DC、猛禽小队和哈莉·奎茵",
+      "price": "1630",
+      "currency": "CNY",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2022-03",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-30"
+    },
+    "HPOI/142344": {
+      "source": "HPOI",
+      "id": "142344",
+      "first_seen": "2026-12-30",
+      "name": "LMS013 《曼达洛人》The Child",
+      "maker": "Hot Toys",
+      "series": "星球大战、曼达洛人",
+      "price": "2680",
+      "currency": "CNY",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2021-02",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-30"
+    },
+    "HLJ/FRUAMU-FNX1288": {
+      "source": "HLJ",
+      "id": "FRUAMU-FNX1288",
+      "first_seen": "2026-12-30",
+      "name": "1/7 Chiaki Nanami illustration by Metsubushianko (Danganronpa Series)",
+      "maker": "FuRyu",
+      "series": "Danganronpa",
+      "price": "25000",
+      "currency": "JPY",
+      "status": "预订中",
+      "stock_note": "预订已满",
+      "preorder_end": "",
+      "release": "2027-10",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
     }
   },
   "products": {
@@ -76943,6 +77152,54 @@
       "heat": 0,
       "buzz": 0
     },
+    "NinNinGame/277920": {
+      "k": "NinNinGame/277920",
+      "keys": [
+        "NinNinGame/277920"
+      ],
+      "day": "2026-12-30",
+      "name": "Kamen Rider My-Th: DX Dibone Driver & Bakiboki Dino Sword Set",
+      "cny": 561,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/277919": {
+      "k": "NinNinGame/277919",
+      "keys": [
+        "NinNinGame/277919"
+      ],
+      "day": "2026-12-30",
+      "name": "Kamen Rider My-Th: DX Dibone Driver",
+      "cny": 341,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/277918": {
+      "k": "NinNinGame/277918",
+      "keys": [
+        "NinNinGame/277918"
+      ],
+      "day": "2026-12-30",
+      "name": "Kamen Rider My-Th: DX Bakiboki Dino Sword",
+      "cny": 213,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
     "NinNinGame/277722": {
       "k": "NinNinGame/277722",
       "keys": [
@@ -77022,6 +77279,102 @@
       "low": 1,
       "heat": 0,
       "buzz": 25
+    },
+    "NinNinGame/277658": {
+      "k": "NinNinGame/277658",
+      "keys": [
+        "NinNinGame/277658"
+      ],
+      "day": "2026-12-30",
+      "name": "Nijisanji: Hayato Kagami 1/7 - F:NEX (Limited Edition)",
+      "cny": 1292,
+      "pe": "",
+      "rel": "2027-10",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "HPOI/142348": {
+      "k": "HPOI/142348",
+      "keys": [
+        "HPOI/142348"
+      ],
+      "day": "2026-12-30",
+      "name": "MMS546 《蝙蝠侠：黑暗骑士》双面人 2.0",
+      "cny": 1230,
+      "pe": "",
+      "rel": "2020-03",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142347": {
+      "k": "HPOI/142347",
+      "keys": [
+        "HPOI/142347"
+      ],
+      "day": "2026-12-30",
+      "name": "最后的起源 暗黑精灵森林游侠 奶牛比基尼",
+      "cny": null,
+      "pe": "",
+      "rel": "",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 9,
+      "buzz": 9
+    },
+    "HPOI/142346": {
+      "k": "HPOI/142346",
+      "keys": [
+        "HPOI/142346"
+      ],
+      "day": "2026-12-30",
+      "name": "MMS565B 《猛禽小队和哈莉•奎茵》 小丑女 哈莉•奎茵 特别版",
+      "cny": 1435,
+      "pe": "",
+      "rel": "2022-03",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142345": {
+      "k": "HPOI/142345",
+      "keys": [
+        "HPOI/142345"
+      ],
+      "day": "2026-12-30",
+      "name": "MMS565 《猛禽小队和哈莉•奎茵》 小丑女 哈莉•奎茵 普通版",
+      "cny": 1630,
+      "pe": "",
+      "rel": "2022-03",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142344": {
+      "k": "HPOI/142344",
+      "keys": [
+        "HPOI/142344"
+      ],
+      "day": "2026-12-30",
+      "name": "LMS013 《曼达洛人》The Child",
+      "cny": 2680,
+      "pe": "",
+      "rel": "2021-02",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
     },
     "HPOI/142343": {
       "k": "HPOI/142343",
@@ -77340,8 +77693,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 336,
-      "buzz": 336
+      "heat": 393,
+      "buzz": 393
     },
     "HPOI/142308": {
       "k": "HPOI/142308",
@@ -77356,8 +77709,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 322,
-      "buzz": 322
+      "heat": 377,
+      "buzz": 377
     },
     "HPOI/142306": {
       "k": "HPOI/142306",
@@ -77822,24 +78175,6 @@
       "low": 1,
       "heat": 0,
       "buzz": 25
-    },
-    "HobbyGenki/109546": {
-      "k": "HobbyGenki/109546",
-      "keys": [
-        "HobbyGenki/109546",
-        "NinNinGame/277589",
-        "Solaris/15738749911083"
-      ],
-      "day": "2026-12-29",
-      "name": "Chiaki Nanami illustration by Metsubushi Anko Danganronpa 1/7 Scale Figure",
-      "cny": 1088,
-      "pe": "",
-      "rel": "2027-10",
-      "cov": 3,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 61
     },
     "HobbyGenki/109522": {
       "k": "HobbyGenki/109522",
@@ -78385,6 +78720,25 @@
       "heat": 0,
       "buzz": 0
     },
+    "HLJ/FRUAMU-FNX1288": {
+      "k": "HLJ/FRUAMU-FNX1288",
+      "keys": [
+        "HLJ/FRUAMU-FNX1288",
+        "HobbyGenki/109546",
+        "NinNinGame/277589",
+        "Solaris/15738749911083"
+      ],
+      "day": "2026-12-29",
+      "name": "Chiaki Nanami illustration by Metsubushianko (Danganronpa Series)",
+      "cny": 1030,
+      "pe": "",
+      "rel": "2027-10",
+      "cov": 4,
+      "sold": 1,
+      "low": 1,
+      "heat": 0,
+      "buzz": 124
+    },
     "HPOI/142248": {
       "k": "HPOI/142248",
       "keys": [
@@ -78446,8 +78800,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 653,
-      "buzz": 653
+      "heat": 654,
+      "buzz": 654
     },
     "HPOI/142234": {
       "k": "HPOI/142234",
@@ -78725,18 +79079,19 @@
     "HobbyGenki/109463": {
       "k": "HobbyGenki/109463",
       "keys": [
-        "HobbyGenki/109463"
+        "HobbyGenki/109463",
+        "NinNinGame/277661"
       ],
       "day": "2026-12-26",
       "name": "Ultra Kaiju Mini Soft Vinyl Chronicle Cute Color Collection 10Pack BOX [Plex]",
       "cny": 212,
       "pe": "",
       "rel": "2027-04",
-      "cov": 1,
+      "cov": 2,
       "sold": 0,
-      "low": 0,
+      "low": 1,
       "heat": 0,
-      "buzz": 0
+      "buzz": 43
     },
     "HobbyGenki/109460": {
       "k": "HobbyGenki/109460",
@@ -85349,8 +85704,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 801,
-      "buzz": 801
+      "heat": 802,
+      "buzz": 802
     },
     "HPOI/141789": {
       "k": "HPOI/141789",

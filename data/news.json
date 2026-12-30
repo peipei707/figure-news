@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 08:01",
+  "updated": "2026-12-30 11:36",
   "cats": {
     "event": "展会公告",
     "official": "厂商官博",
@@ -66,12 +66,44 @@
     "Toyark": {
       "name": "Toyark 欧美可动",
       "cat": "west",
-      "status": "blocked",
-      "count": 0,
-      "note": "HTTP 403"
+      "status": "ok",
+      "count": 10,
+      "note": ""
     }
   },
   "items": [
+    {
+      "id": "30eea6524b0e",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【ガンダム00】メタルビルド「ガンダムキュリオス【2次:2027年2月発送分】」【抽選受付・1月3日終了】",
+      "summary": "■【2次:2027年2月発送分】抽選受付・1月3日終了 p-bandai.jp/item/item-1000261501/ ■2026年11月13日 18時予約開始 「プレミアムバンダイ」で見る 機動戦士ガンダム00 […]",
+      "url": "https://figsoku.net/blog-entry-536063.html",
+      "day": "2026-12-30",
+      "at": "2026-12-30 11:02",
+      "tags": [
+        "开订"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261113_1794524432507-200x150.jpg",
+      "thumb": "thumbs/news/30eea6524b0e.webp"
+    },
+    {
+      "id": "9e3cb3b8402f",
+      "src": "Figsoku",
+      "src_name": "Figsoku 速报",
+      "cat": "media",
+      "title": "【東方Project】「きゃらごん 東方紅魔郷 ver.」プライズフィギュア 彩色原型公開【2027年10月登場予定】",
+      "summary": "2027年10月登場予定 ■東方Project きゃらごん「東方紅魔郷 ver.」プライズフィギュア 彩色原型公開、2027年10月ゲームセンターに登場予定 メーカー ブシロード 全5種 博麗霊夢、霧雨魔理沙、チルノ、 […]",
+      "url": "https://figsoku.net/blog-entry-545600.html",
+      "day": "2026-12-30",
+      "at": "2026-12-30 09:02",
+      "tags": [
+        "原型"
+      ],
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261229_1798532856437-200x150.jpg",
+      "thumb": "thumbs/news/9e3cb3b8402f.webp"
+    },
     {
       "id": "a42ebd39a115",
       "src": "Figsoku",
@@ -142,7 +174,9 @@
       "at": "2026-12-29 23:00",
       "tags": [
         "测评"
-      ]
+      ],
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2162/303/main.jpg",
+      "thumb": "thumbs/news/4d5b068d4682.webp"
     },
     {
       "id": "770d4f1b8b46",
@@ -3393,36 +3427,6 @@
       ],
       "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20260630_1782790048849-200x150.jpg",
       "thumb": "thumbs/news/ab7699da8a3a.webp"
-    },
-    {
-      "id": "dd308565e197",
-      "src": "Figsoku",
-      "src_name": "Figsoku 速报",
-      "cat": "media",
-      "title": "【オリジナルロボ】SNAA「IRON SICKLE–KAY(鋼鎌–ケイ)」プラモデル【近日予約開始】",
-      "summary": "■オリジナルロボ 円卓の騎士シリーズ「SC-007 IRON SICKLE–KAY(鋼鎌–ケイ)」1/100スケールプラモデル 試作公開、近日予約開始 メーカー SNAA weibo.com/7688595696/R […]",
-      "url": "https://figsoku.net/blog-entry-544356.html",
-      "day": "2026-12-21",
-      "at": "2026-12-21 20:18",
-      "tags": [
-        "开订"
-      ],
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261221_1797855414315-200x150.jpg",
-      "thumb": "thumbs/news/dd308565e197.webp"
-    },
-    {
-      "id": "e9405a70ab46",
-      "src": "HobbyWatch",
-      "src_name": "Hobby Watch",
-      "cat": "media",
-      "title": "「HG 1/144 ガンダムヘリックス」は2027年1月16日発売！ BANDAI SPIRITS「2027年1月発売スケジュール」公開「FULL MECHANICS グレイズアイン」は2027年1月30日発売予定",
-      "summary": "BANDAI SPIRITSは、2027年1月に発売するプラモデル商品のスケジュールを公開した。",
-      "url": "https://hobby.watch.impress.co.jp/docs/news/2166693.html",
-      "day": "2026-12-21",
-      "at": "2026-12-21 20:05",
-      "tags": [],
-      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/693/011.jpg",
-      "thumb": "thumbs/news/e9405a70ab46.webp"
     }
   ]
 }

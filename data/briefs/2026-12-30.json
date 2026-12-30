@@ -1,80 +1,80 @@
 {
   "day": "2026-12-30",
   "data_day": "2026-12-30",
-  "generated_at": "2026-12-30 08:01",
+  "generated_at": "2026-12-30 11:36",
   "mode": "rule",
   "model": "",
-  "headline": "12-30 手办雷达：60 件新品 · 0 件临期截订",
-  "overview": "2026-12-30 共收录新品 60 件（可预订 8 件），活跃厂商以 万代(13)、Sega Fave(7) 为主。热门作品集中在 最后的起源(4)、胆大党(2)。需重点关注：14 件新品已现满订/紧俏，0 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 43 条手办与展会动态。",
+  "headline": "12-30 手办雷达：65 件新品 · 0 件临期截订",
+  "overview": "2026-12-30 共收录新品 65 件（可预订 9 件），活跃厂商以 万代(16)、Sega Fave(7) 为主。热门作品集中在 最后的起源(5)、Kamen Rider(3)。需重点关注：18 件新品已现满订/紧俏，0 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 45 条手办与展会动态。",
   "stats": {
-    "new_items": 60,
-    "preorder": 8,
-    "scarce": 14,
+    "new_items": 65,
+    "preorder": 9,
+    "scarce": 18,
     "closing_3d": 0,
     "closing_7d": 80,
-    "alerts_today": 9,
-    "news_48h": 43
+    "alerts_today": 13,
+    "news_48h": 45
   },
   "highlights": [
     {
-      "k": "Solaris/15736457494571",
+      "k": "HPOI/142309",
       "day": "2026-12-30",
-      "title": "Needy Girl Overdose - Gokubara Michica - XStellar",
-      "maker": "Sega Fave",
+      "title": "最后的起源 灭绝之塞赫迈特 新皮肤（暂称）",
+      "maker": "BINDing",
       "scale": "",
-      "price": "28 美元（≈¥199）",
-      "badge": "1站满订",
-      "tone": "due",
-      "meta": "Sega Fave · 28 美元（≈¥199）",
-      "reason": "1 站满订"
+      "price": "价格未定",
+      "badge": "关注 272",
+      "tone": "ok",
+      "meta": "BINDing · 价格未定",
+      "reason": "HPOI 关注 272 / 想买 56"
     },
     {
-      "k": "Solaris/15736553865259",
+      "k": "HPOI/142308",
       "day": "2026-12-30",
-      "title": "BanG Dream! It’s MyGO!!!!! - Kaname Raana - Bushiroad Prize - Premium Figure - Seifuku ver.",
-      "maker": "Bushiroad Creative",
+      "title": "最后的起源 女忍者 紫电 花魁皮肤 中破（暂称）",
+      "maker": "BINDing",
       "scale": "",
-      "price": "0 美元",
-      "badge": "1站满订",
-      "tone": "due",
-      "meta": "Bushiroad Creative · 0 美元",
-      "reason": "1 站满订"
+      "price": "价格未定",
+      "badge": "关注 278",
+      "tone": "ok",
+      "meta": "BINDing · 价格未定",
+      "reason": "HPOI 关注 278 / 想买 42"
     },
     {
-      "k": "Solaris/15736446615595",
+      "k": "HPOI/142300",
       "day": "2026-12-30",
-      "title": "Sengoku Otogizoushi: InuYasha - Inuyasha - Luminasta",
-      "maker": "Sega Fave",
+      "title": "最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤",
+      "maker": "DAIKI工业",
       "scale": "",
-      "price": "0 美元",
-      "badge": "1站满订",
-      "tone": "due",
-      "meta": "Sega Fave · 0 美元",
-      "reason": "1 站满订"
+      "price": "价格未定",
+      "badge": "关注 242",
+      "tone": "ok",
+      "meta": "DAIKI工业 · 价格未定",
+      "reason": "HPOI 关注 242 / 想买 51"
     },
     {
-      "k": "Solaris/15736440684587",
+      "k": "HPOI/142329",
       "day": "2026-12-30",
-      "title": "Dandadan - Ayase Momo - Luminasta - Season 2 Ver.",
-      "maker": "Sega Fave",
-      "scale": "",
-      "price": "0 美元",
-      "badge": "1站满订",
-      "tone": "due",
-      "meta": "Sega Fave · 0 美元",
-      "reason": "1 站满订"
+      "title": "明日方舟：终末地 祀",
+      "maker": "Myethos",
+      "scale": "1/7",
+      "price": "价格未定",
+      "badge": "关注 146",
+      "tone": "ok",
+      "meta": "Myethos · 1/7 · 价格未定",
+      "reason": "HPOI 关注 146 / 想买 62"
     },
     {
-      "k": "Solaris/15736433836075",
+      "k": "HPOI/142304",
       "day": "2026-12-30",
-      "title": "Dandadan - Enjouji Jin - Luminasta - Transformed",
-      "maker": "Sega Fave",
+      "title": "恋魔病栋 紫衣护士 光泽皮肤",
+      "maker": "DAIKI工业",
       "scale": "",
-      "price": "0 美元",
-      "badge": "1站满订",
-      "tone": "due",
-      "meta": "Sega Fave · 0 美元",
-      "reason": "1 站满订"
+      "price": "价格未定",
+      "badge": "关注 134",
+      "tone": "ok",
+      "meta": "DAIKI工业 · 价格未定",
+      "reason": "HPOI 关注 134 / 想买 21"
     }
   ],
   "alerts": [
@@ -99,14 +99,24 @@
       "text": "【人气飙升】棕色尘埃2 艾尼尔 夜色流影兔女郎 — HPOI 人气飙升 (+340)"
     },
     {
-      "k": "HPOI/142300",
-      "type": "hot_new",
+      "k": "HLJ/FRUAMU-FNX1288",
+      "type": "sold_out",
+      "severity": "high",
+      "name": "Chiaki Nanami illustration by Metsubushianko (Danganronpa Series)",
+      "badge": "新满订",
+      "title": "满订站数增至 1 站",
+      "detail": "全网 4 站收录，较前次新增满订渠道",
+      "text": "【新满订】Chiaki Nanami illustration by Metsubushianko (Danganronpa Series) — 满订站数增至 1 站"
+    },
+    {
+      "k": "HobbyGenki/109463",
+      "type": "low_stock",
       "severity": "med",
-      "name": "最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤",
-      "badge": "高热新品",
-      "title": "多站同步热门新品（1 站 · 热度 353）",
-      "detail": "DAIKI工业 · 价格未定",
-      "text": "【高热新品】最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤 — 多站同步热门新品（1 站 · 热度 353）"
+      "name": "Ultra Kaiju Mini Soft Vinyl Chronicle Cute Color Collection 10Pack BOX [Plex]",
+      "badge": "余量紧俏",
+      "title": "新出现余量紧俏信号",
+      "detail": "全网 2 站收录",
+      "text": "【余量紧俏】Ultra Kaiju Mini Soft Vinyl Chronicle Cute Color Collection 10Pack BOX [Plex] — 新出现余量紧俏信号"
     },
     {
       "k": "HPOI/142309",
@@ -114,19 +124,9 @@
       "severity": "med",
       "name": "最后的起源 灭绝之塞赫迈特 新皮肤（暂称）",
       "badge": "高热新品",
-      "title": "多站同步热门新品（1 站 · 热度 336）",
+      "title": "多站同步热门新品（1 站 · 热度 393）",
       "detail": "BINDing · 价格未定",
-      "text": "【高热新品】最后的起源 灭绝之塞赫迈特 新皮肤（暂称） — 多站同步热门新品（1 站 · 热度 336）"
-    },
-    {
-      "k": "HPOI/142308",
-      "type": "hot_new",
-      "severity": "med",
-      "name": "最后的起源 女忍者 紫电 花魁皮肤 中破（暂称）",
-      "badge": "高热新品",
-      "title": "多站同步热门新品（1 站 · 热度 322）",
-      "detail": "BINDing · 价格未定",
-      "text": "【高热新品】最后的起源 女忍者 紫电 花魁皮肤 中破（暂称） — 多站同步热门新品（1 站 · 热度 322）"
+      "text": "【高热新品】最后的起源 灭绝之塞赫迈特 新皮肤（暂称） — 多站同步热门新品（1 站 · 热度 393）"
     }
   ],
   "news_picks": [
@@ -142,6 +142,20 @@
       "title": "【2026年12月】予約情報まとめ",
       "orig_title": "【2026年12月】予約情報まとめ",
       "url": "https://ape-insight.jp/new-item-matome_2026-12/",
+      "note": "原型"
+    },
+    {
+      "id": "9e3cb3b8402f",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/9e3cb3b8402f.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261229_1798532856437-200x150.jpg",
+      "title": "【東方Project】「きゃらごん 東方紅魔郷 ver.」プライズフィギュア 彩色原型公開【2027年10月登場予定】",
+      "orig_title": "【東方Project】「きゃらごん 東方紅魔郷 ver.」プライズフィギュア 彩色原型公開【2027年10月登場予定】",
+      "url": "https://figsoku.net/blog-entry-545600.html",
       "note": "原型"
     },
     {
@@ -202,33 +216,19 @@
       "orig_title": "【勝利の女神:NIKKE】ホビーサクラ「レッドフード＆ラピ イラストVer. “私の理想”」フィギュア【彩色原型公開】",
       "url": "https://figsoku.net/blog-entry-545562.html",
       "note": "原型"
-    },
-    {
-      "id": "3a91429f7e0a",
-      "src": "Figsoku 速报",
-      "cat": "media",
-      "tags": [
-        "原型"
-      ],
-      "thumb": "thumbs/news/3a91429f7e0a.webp",
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798452704888-200x150.jpg",
-      "title": "【東方Project】PalVerse「東方紅魔郷 ver.」トレフィグ【商品化決定】",
-      "orig_title": "【東方Project】PalVerse「東方紅魔郷 ver.」トレフィグ【商品化決定】",
-      "url": "https://figsoku.net/blog-entry-545552.html",
-      "note": "原型"
     }
   ],
   "week": {
     "range": "12-24 ~ 12-30",
-    "headline": "本周手办雷达（12-24 ~ 12-30）：280 件新品 · 80 件 7 日截订",
-    "overview": "近 7 天（12-24 ~ 12-30）共收录 280 件新品，活跃厂商：万代(35)、良笑(13)、TAITO(11)；热门作品：高达(14)、漫威(8)、宝可梦(7)。未来 7 天有 80 件商品截订，近 7 天同步捕获 152 条行业与展会动态。",
+    "headline": "本周手办雷达（12-24 ~ 12-30）：285 件新品 · 80 件 7 日截订",
+    "overview": "近 7 天（12-24 ~ 12-30）共收录 285 件新品，活跃厂商：万代(38)、良笑(13)、TAITO(11)；热门作品：高达(14)、漫威(8)、宝可梦(7)。未来 7 天有 80 件商品截订，近 7 天同步捕获 154 条行业与展会动态。",
     "stats": {
-      "new_items": 280,
-      "preorder": 137,
-      "scarce": 122,
+      "new_items": 285,
+      "preorder": 138,
+      "scarce": 127,
       "closing_7d": 80,
-      "alerts_7d": 144,
-      "news_7d": 152
+      "alerts_7d": 148,
+      "news_7d": 154
     },
     "highlights": [
       {
@@ -250,10 +250,10 @@
         "maker": "OMAHA",
         "scale": "",
         "price": "价格未定",
-        "badge": "关注 409",
+        "badge": "关注 410",
         "tone": "ok",
         "meta": "OMAHA · 价格未定",
-        "reason": "HPOI 关注 409 / 想买 104"
+        "reason": "HPOI 关注 410 / 想买 104"
       },
       {
         "k": "HPOI/142199",
@@ -268,6 +268,18 @@
         "reason": "HPOI 关注 309 / 想买 53"
       },
       {
+        "k": "HPOI/142308",
+        "day": "2026-12-30",
+        "title": "最后的起源 女忍者 紫电 花魁皮肤 中破（暂称）",
+        "maker": "BINDing",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 278",
+        "tone": "ok",
+        "meta": "BINDing · 价格未定",
+        "reason": "HPOI 关注 278 / 想买 42"
+      },
+      {
         "k": "HPOI/142246",
         "day": "2026-12-28",
         "title": "棕色尘埃2 艾尼尔 夜色流影兔女郎",
@@ -278,18 +290,6 @@
         "tone": "ok",
         "meta": "AMAKUNI · 1/7 · 价格未定",
         "reason": "HPOI 关注 272 / 想买 42"
-      },
-      {
-        "k": "HPOI/142284",
-        "day": "2026-12-29",
-        "title": "POP UP PARADE 古立特宇宙 宝多六花 GUTS队员 L尺寸",
-        "maker": "良笑",
-        "scale": "",
-        "price": "价格未定",
-        "badge": "关注 189",
-        "tone": "ok",
-        "meta": "良笑 · 价格未定",
-        "reason": "HPOI 关注 189 / 想买 49"
       }
     ],
     "alerts": [
@@ -314,14 +314,24 @@
         "text": "【人气飙升】棕色尘埃2 艾尼尔 夜色流影兔女郎 — HPOI 人气飙升 (+340)"
       },
       {
-        "k": "HPOI/142300",
-        "type": "hot_new",
+        "k": "HLJ/FRUAMU-FNX1288",
+        "type": "sold_out",
+        "severity": "high",
+        "name": "Chiaki Nanami illustration by Metsubushianko (Danganronpa Series)",
+        "badge": "新满订",
+        "title": "满订站数增至 1 站",
+        "detail": "全网 4 站收录，较前次新增满订渠道",
+        "text": "【新满订】Chiaki Nanami illustration by Metsubushianko (Danganronpa Series) — 满订站数增至 1 站"
+      },
+      {
+        "k": "HobbyGenki/109463",
+        "type": "low_stock",
         "severity": "med",
-        "name": "最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤",
-        "badge": "高热新品",
-        "title": "多站同步热门新品（1 站 · 热度 353）",
-        "detail": "DAIKI工业 · 价格未定",
-        "text": "【高热新品】最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤 — 多站同步热门新品（1 站 · 热度 353）"
+        "name": "Ultra Kaiju Mini Soft Vinyl Chronicle Cute Color Collection 10Pack BOX [Plex]",
+        "badge": "余量紧俏",
+        "title": "新出现余量紧俏信号",
+        "detail": "全网 2 站收录",
+        "text": "【余量紧俏】Ultra Kaiju Mini Soft Vinyl Chronicle Cute Color Collection 10Pack BOX [Plex] — 新出现余量紧俏信号"
       },
       {
         "k": "HPOI/142309",
@@ -329,19 +339,9 @@
         "severity": "med",
         "name": "最后的起源 灭绝之塞赫迈特 新皮肤（暂称）",
         "badge": "高热新品",
-        "title": "多站同步热门新品（1 站 · 热度 336）",
+        "title": "多站同步热门新品（1 站 · 热度 393）",
         "detail": "BINDing · 价格未定",
-        "text": "【高热新品】最后的起源 灭绝之塞赫迈特 新皮肤（暂称） — 多站同步热门新品（1 站 · 热度 336）"
-      },
-      {
-        "k": "HPOI/142308",
-        "type": "hot_new",
-        "severity": "med",
-        "name": "最后的起源 女忍者 紫电 花魁皮肤 中破（暂称）",
-        "badge": "高热新品",
-        "title": "多站同步热门新品（1 站 · 热度 322）",
-        "detail": "BINDing · 价格未定",
-        "text": "【高热新品】最后的起源 女忍者 紫电 花魁皮肤 中破（暂称） — 多站同步热门新品（1 站 · 热度 322）"
+        "text": "【高热新品】最后的起源 灭绝之塞赫迈特 新皮肤（暂称） — 多站同步热门新品（1 站 · 热度 393）"
       }
     ],
     "news_picks": [
@@ -371,6 +371,20 @@
         "title": "【2026年12月発売商品】量産品フォトギャラリー",
         "orig_title": "【2026年12月発売商品】量産品フォトギャラリー",
         "url": "https://ape-insight.jp/gallery_2026-12/",
+        "note": "原型"
+      },
+      {
+        "id": "9e3cb3b8402f",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/9e3cb3b8402f.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261229_1798532856437-200x150.jpg",
+        "title": "【東方Project】「きゃらごん 東方紅魔郷 ver.」プライズフィギュア 彩色原型公開【2027年10月登場予定】",
+        "orig_title": "【東方Project】「きゃらごん 東方紅魔郷 ver.」プライズフィギュア 彩色原型公開【2027年10月登場予定】",
+        "url": "https://figsoku.net/blog-entry-545600.html",
         "note": "原型"
       },
       {
@@ -417,20 +431,6 @@
         "orig_title": "Infinite Legions: Manglors Full Reveal and Pre-Orders Begin January 1st",
         "url": "https://www.toyark.com/2026/12/28/infinite-legions-manglors-full-reveal-and-pre-orders-begin-january-1st-604187",
         "note": "原型 · 开订 · 可动"
-      },
-      {
-        "id": "d49050bed78b",
-        "src": "Figsoku 速报",
-        "cat": "media",
-        "tags": [
-          "原型"
-        ],
-        "thumb": "thumbs/news/d49050bed78b.webp",
-        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261228_1798468468396-200x150.jpg",
-        "title": "【勝利の女神:NIKKE】ホビーサクラ「レッドフード＆ラピ イラストVer. “私の理想”」フィギュア【彩色原型公開】",
-        "orig_title": "【勝利の女神:NIKKE】ホビーサクラ「レッドフード＆ラピ イラストVer. “私の理想”」フィギュア【彩色原型公開】",
-        "url": "https://figsoku.net/blog-entry-545562.html",
-        "note": "原型"
       }
     ]
   },
