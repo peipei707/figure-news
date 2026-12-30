@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-30",
-  "updated": "2026-12-30 11:36",
+  "day": "2026-12-31",
+  "updated": "2026-12-31 07:57",
   "rows": {
     "HPOI/139055": {
       "source": "HPOI",
@@ -58611,11 +58611,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 541,
-      "wants": 110,
-      "preorders": 13,
+      "follows": 548,
+      "wants": 115,
+      "preorders": 14,
       "owned": 1,
-      "stats_date": "2026-12-30"
+      "stats_date": "2026-12-31"
     },
     "HPOI/141789": {
       "source": "HPOI",
@@ -66804,7 +66804,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 1,
-      "stats_date": "2026-12-26"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142077": {
       "source": "HPOI",
@@ -66840,9 +66840,9 @@
       "release": "2026-12",
       "follows": 0,
       "wants": 0,
-      "preorders": 0,
+      "preorders": 1,
       "owned": 2,
-      "stats_date": "2026-12-26"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142071": {
       "source": "HPOI",
@@ -66858,10 +66858,10 @@
       "preorder_end": "",
       "release": "2027-05",
       "follows": 0,
-      "wants": 0,
+      "wants": 1,
       "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-26"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142069": {
       "source": "HPOI",
@@ -66876,11 +66876,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 6,
+      "follows": 7,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-26"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142068": {
       "source": "HPOI",
@@ -66896,10 +66896,10 @@
       "preorder_end": "",
       "release": "2027年第三季度",
       "follows": 0,
-      "wants": 1,
+      "wants": 2,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-26"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142038": {
       "source": "HPOI",
@@ -66914,11 +66914,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 14,
-      "wants": 3,
-      "preorders": 0,
+      "follows": 25,
+      "wants": 6,
+      "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-26"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142034": {
       "source": "HPOI",
@@ -66937,7 +66937,7 @@
       "wants": 3,
       "preorders": 2,
       "owned": 1,
-      "stats_date": "2026-12-26"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142032": {
       "source": "HPOI",
@@ -66952,11 +66952,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 65,
-      "wants": 12,
+      "follows": 76,
+      "wants": 15,
       "preorders": 1,
       "owned": 0,
-      "stats_date": "2026-12-26"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142026": {
       "source": "HPOI",
@@ -66971,11 +66971,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027年第二季度",
-      "follows": 6,
+      "follows": 7,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-26"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142023": {
       "source": "HPOI",
@@ -66990,11 +66990,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-06",
-      "follows": 56,
-      "wants": 15,
-      "preorders": 1,
+      "follows": 104,
+      "wants": 25,
+      "preorders": 3,
       "owned": 1,
-      "stats_date": "2026-12-26"
+      "stats_date": "2026-12-31"
     },
     "HLJ/XPS02757": {
       "source": "HLJ",
@@ -73469,11 +73469,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 410,
+      "follows": 429,
       "wants": 104,
-      "preorders": 12,
+      "preorders": 13,
       "owned": 0,
-      "stats_date": "2026-12-30"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142234": {
       "source": "HPOI",
@@ -73564,11 +73564,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 17,
-      "wants": 1,
+      "follows": 22,
+      "wants": 2,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142288": {
       "source": "HPOI",
@@ -73583,11 +73583,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-09",
-      "follows": 13,
-      "wants": 5,
+      "follows": 19,
+      "wants": 8,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142287": {
       "source": "HPOI",
@@ -73621,11 +73621,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 189,
-      "wants": 49,
-      "preorders": 5,
+      "follows": 260,
+      "wants": 68,
+      "preorders": 7,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142282": {
       "source": "HPOI",
@@ -73640,11 +73640,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-04",
-      "follows": 0,
+      "follows": 1,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142281": {
       "source": "HPOI",
@@ -73678,11 +73678,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2026-12",
-      "follows": 3,
-      "wants": 1,
+      "follows": 6,
+      "wants": 4,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142276": {
       "source": "HPOI",
@@ -73701,7 +73701,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142274": {
       "source": "HPOI",
@@ -73735,11 +73735,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-07",
-      "follows": 22,
-      "wants": 7,
-      "preorders": 2,
+      "follows": 31,
+      "wants": 10,
+      "preorders": 3,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142272": {
       "source": "HPOI",
@@ -73773,11 +73773,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2027-04",
-      "follows": 8,
+      "follows": 10,
       "wants": 3,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142270": {
       "source": "HPOI",
@@ -73793,10 +73793,10 @@
       "preorder_end": "",
       "release": "2027-05",
       "follows": 1,
-      "wants": 1,
-      "preorders": 1,
+      "wants": 3,
+      "preorders": 2,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142269": {
       "source": "HPOI",
@@ -73811,11 +73811,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 1,
+      "follows": 4,
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142268": {
       "source": "HPOI",
@@ -73830,11 +73830,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2026-12",
-      "follows": 2,
+      "follows": 3,
       "wants": 1,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142267": {
       "source": "HPOI",
@@ -73849,11 +73849,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "2026-12",
-      "follows": 0,
+      "follows": 1,
       "wants": 0,
       "preorders": 0,
       "owned": 1,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142266": {
       "source": "HPOI",
@@ -73872,7 +73872,7 @@
       "wants": 0,
       "preorders": 0,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142265": {
       "source": "HPOI",
@@ -73887,11 +73887,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 27,
-      "wants": 8,
-      "preorders": 2,
+      "follows": 31,
+      "wants": 11,
+      "preorders": 3,
       "owned": 0,
-      "stats_date": "2026-12-29"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142264": {
       "source": "HPOI",
@@ -75635,11 +75635,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 272,
-      "wants": 56,
-      "preorders": 3,
+      "follows": 340,
+      "wants": 72,
+      "preorders": 5,
       "owned": 0,
-      "stats_date": "2026-12-30"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142308": {
       "source": "HPOI",
@@ -75654,11 +75654,11 @@
       "stock_note": "",
       "preorder_end": "",
       "release": "未知",
-      "follows": 278,
-      "wants": 42,
-      "preorders": 5,
+      "follows": 350,
+      "wants": 60,
+      "preorders": 6,
       "owned": 0,
-      "stats_date": "2026-12-30"
+      "stats_date": "2026-12-31"
     },
     "HPOI/142306": {
       "source": "HPOI",
@@ -76685,9 +76685,903 @@
       "preorders": 0,
       "owned": 0,
       "stats_date": ""
+    },
+    "HPOI/142369": {
+      "source": "HPOI",
+      "id": "142369",
+      "first_seen": "2026-12-31",
+      "name": "MMS545 《银河护卫队2》斯坦•李",
+      "maker": "Hot Toys",
+      "series": "漫威、银河护卫队2",
+      "price": "",
+      "currency": "",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2019-10",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-31"
+    },
+    "HPOI/142368": {
+      "source": "HPOI",
+      "id": "142368",
+      "first_seen": "2026-12-31",
+      "name": "ACS010 《复仇者联盟4：终局之战》 1:4比例 纳米手套",
+      "maker": "Hot Toys",
+      "series": "漫威、复仇者联盟4：终局之战",
+      "price": "730",
+      "currency": "CNY",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2020-02",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-31"
+    },
+    "HPOI/142367": {
+      "source": "HPOI",
+      "id": "142367",
+      "first_seen": "2026-12-31",
+      "name": "MMS559 《星球大战: 天行者崛起》蕾伊及D-O",
+      "maker": "Hot Toys",
+      "series": "星球大战、星球大战：天行者崛起",
+      "price": "36000",
+      "currency": "JPY",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2021-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-31"
+    },
+    "HPOI/142362": {
+      "source": "HPOI",
+      "id": "142362",
+      "first_seen": "2026-12-31",
+      "name": "Cuties系列 明日方舟：终末地 艾尔黛拉",
+      "maker": "APEX-TOYS",
+      "series": "明日方舟：终末地",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "未知",
+      "follows": 8,
+      "wants": 1,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-31"
+    },
+    "HPOI/142360": {
+      "source": "HPOI",
+      "id": "142360",
+      "first_seen": "2026-12-31",
+      "name": "Cuties系列 明日方舟：终末地 管理员（男）",
+      "maker": "APEX-TOYS",
+      "series": "明日方舟：终末地",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "未知",
+      "follows": 7,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-31"
+    },
+    "HPOI/142359": {
+      "source": "HPOI",
+      "id": "142359",
+      "first_seen": "2026-12-31",
+      "name": "明日方舟：终末地 “聚能构件”系列 佩丽卡监督的笔尖",
+      "maker": "星环重工",
+      "series": "明日方舟：终末地",
+      "price": "",
+      "currency": "",
+      "status": "",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "未知",
+      "follows": 12,
+      "wants": 4,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-31"
+    },
+    "HPOI/142353": {
+      "source": "HPOI",
+      "id": "142353",
+      "first_seen": "2026-12-31",
+      "name": "TMS012 《曼达洛人》火焰暴风兵",
+      "maker": "Hot Toys",
+      "series": "星球大战、曼达洛人",
+      "price": "1430",
+      "currency": "CNY",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2020-08",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-31"
+    },
+    "HPOI/142352": {
+      "source": "HPOI",
+      "id": "142352",
+      "first_seen": "2026-12-31",
+      "name": "MMS564 《复仇者联盟4: 终局之战》灭霸 (战损版)",
+      "maker": "Hot Toys",
+      "series": "漫威、复仇者联盟4：终局之战",
+      "price": "2730",
+      "currency": "CNY",
+      "status": "旧品补录",
+      "stock_note": "",
+      "preorder_end": "",
+      "release": "2021-08",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": "2026-12-31"
+    },
+    "HobbyGenki/109580": {
+      "source": "HobbyGenki",
+      "id": "109580",
+      "first_seen": "2026-12-31",
+      "name": "Nekketsu Saikyo Go-Saurer POSE+ METAL Go-Saurer w/ Bonus Figure",
+      "maker": "Scale Figures / Statues",
+      "series": "",
+      "price": "59334",
+      "currency": "JPY",
+      "status": "预订中 · 附特典",
+      "stock_note": "店价 -7%",
+      "preorder_end": "",
+      "release": "2027-09",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/278072": {
+      "source": "NinNinGame",
+      "id": "278072",
+      "first_seen": "2026-12-31",
+      "name": "Genshin Impact: Nicole 1/8 - Clamor Within Ver. Gift+ [Myethos]",
+      "maker": "Myethos",
+      "series": "Genshin Impact",
+      "price": "50",
+      "currency": "USD",
+      "status": "预订中",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-10",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/278059": {
+      "source": "NinNinGame",
+      "id": "278059",
+      "first_seen": "2026-12-31",
+      "name": "Petit Licca-chan: Sanrio Characters Blind Box (6 Pack Box) [Takara Tomy]",
+      "maker": "Takara-Tomy",
+      "series": "Sanrio Characters",
+      "price": "63",
+      "currency": "USD",
+      "status": "现货",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2026-02",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/278058": {
+      "source": "NinNinGame",
+      "id": "278058",
+      "first_seen": "2026-12-31",
+      "name": "Petit Licca-chan: Sanrio Characters' Hapidanbui Blind Box (6 Pack Box) [Takara Tomy]",
+      "maker": "Takara-Tomy",
+      "series": "Sanrio Characters",
+      "price": "57",
+      "currency": "USD",
+      "status": "现货",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2026-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/278057": {
+      "source": "NinNinGame",
+      "id": "278057",
+      "first_seen": "2026-12-31",
+      "name": "Petit Licca-chan: Hatsune Miku Blind Box (6 Pack Box) [Takara Tomy]",
+      "maker": "Takara-Tomy",
+      "series": "Hatsune Miku",
+      "price": "42",
+      "currency": "USD",
+      "status": "现货",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2026-08",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/278056": {
+      "source": "NinNinGame",
+      "id": "278056",
+      "first_seen": "2026-12-31",
+      "name": "Petit Licca-chan: Care Bears Blind Box (6 Pack Box) [Takara Tomy]",
+      "maker": "Takara-Tomy",
+      "series": "Care Bears",
+      "price": "38",
+      "currency": "USD",
+      "status": "现货",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2026-10",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/278023": {
+      "source": "NinNinGame",
+      "id": "278023",
+      "first_seen": "2026-12-31",
+      "name": "Figma EX-041: Fate/Grand Order - Archer/Artoria Pendragon [Max Factory]",
+      "maker": "Good Smile Company",
+      "series": "Fate Series Fate/Grand Order",
+      "price": "83",
+      "currency": "USD",
+      "status": "现货 · 官网限定",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2017-07",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/278021": {
+      "source": "NinNinGame",
+      "id": "278021",
+      "first_seen": "2026-12-31",
+      "name": "Specialite: Azusa Honami 1/7 (Limited Edition) [Claynel]",
+      "maker": "Claynel",
+      "series": "VTubers",
+      "price": "215",
+      "currency": "USD",
+      "status": "预订中 · 官网限定",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-12",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277985": {
+      "source": "NinNinGame",
+      "id": "277985",
+      "first_seen": "2026-12-31",
+      "name": "Honda MC18 NSR250R SP Custom '88 1/12 - The Bike No.51 Plastic Model (Reissue) [Aoshima]",
+      "maker": "Aoshima",
+      "series": "",
+      "price": "19",
+      "currency": "USD",
+      "status": "预订中 · 再贩",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277984": {
+      "source": "NinNinGame",
+      "id": "277984",
+      "first_seen": "2026-12-31",
+      "name": "Honda CB400T HAWK-II '77 1/12 - The Bike No.15 Plastic Model (Reissue) [Aoshima]",
+      "maker": "Aoshima",
+      "series": "",
+      "price": "15",
+      "currency": "USD",
+      "status": "预订中 · 再贩",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277983": {
+      "source": "NinNinGame",
+      "id": "277983",
+      "first_seen": "2026-12-31",
+      "name": "Kawasaki KZT00D Z1-R '77 Custom 1/12 - The Bike No.44 Plastic Model (Reissue) [Aoshima]",
+      "maker": "Aoshima",
+      "series": "",
+      "price": "15",
+      "currency": "USD",
+      "status": "预订中 · 再贩",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277982": {
+      "source": "NinNinGame",
+      "id": "277982",
+      "first_seen": "2026-12-31",
+      "name": "Yamaha Vino '16 Dark Reddish Gray Metallic 2 (Dark Brown) 1/12 - The Bike No.61 Plastic Model (Reissue) [Aoshima]",
+      "maker": "Aoshima",
+      "series": "",
+      "price": "14",
+      "currency": "USD",
+      "status": "预订中 · 再贩",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277981": {
+      "source": "NinNinGame",
+      "id": "277981",
+      "first_seen": "2026-12-31",
+      "name": "Kawasaki KZ400E Z400FX '81 1/12 - The Bike No.5 Plastic Model (Reissue) [Aoshima]",
+      "maker": "Aoshima",
+      "series": "",
+      "price": "14",
+      "currency": "USD",
+      "status": "预订中 · 再贩",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277980": {
+      "source": "NinNinGame",
+      "id": "277980",
+      "first_seen": "2026-12-31",
+      "name": "Yamaha 1JR SR400 '98 1/12 - The Bike No.14 Plastic Model (Reissue) [Aoshima]",
+      "maker": "Aoshima",
+      "series": "",
+      "price": "14",
+      "currency": "USD",
+      "status": "预订中 · 再贩",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277979": {
+      "source": "NinNinGame",
+      "id": "277979",
+      "first_seen": "2026-12-31",
+      "name": "Kawasaki KZ400M Z400GP '82 with Custom Parts 1/12 - The Bike No.57 Plastic Model (Reissue) [Aoshima]",
+      "maker": "Aoshima",
+      "series": "",
+      "price": "14",
+      "currency": "USD",
+      "status": "预订中 · 再贩",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277978": {
+      "source": "NinNinGame",
+      "id": "277978",
+      "first_seen": "2026-12-31",
+      "name": "Kawasaki ZX900A GPZ900R Ninja '85 1/12 - The Bike No.29 Plastic Model (Reissue) [Aoshima]",
+      "maker": "Aoshima",
+      "series": "",
+      "price": "13",
+      "currency": "USD",
+      "status": "预订中 · 再贩",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277968": {
+      "source": "NinNinGame",
+      "id": "277968",
+      "first_seen": "2026-12-31",
+      "name": "KemoPla: Khao Manee - Plastic Model KP-01R (Reissue) [Aoshima]",
+      "maker": "Aoshima",
+      "series": "KemoPla",
+      "price": "27",
+      "currency": "USD",
+      "status": "预订中 · 再贩",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
+    },
+    "NinNinGame/277967": {
+      "source": "NinNinGame",
+      "id": "277967",
+      "first_seen": "2026-12-31",
+      "name": "KemoPla: Japanese Wolf - Plastic Model KP-02R (Reissue) [Aoshima]",
+      "maker": "Aoshima",
+      "series": "KemoPla",
+      "price": "29",
+      "currency": "USD",
+      "status": "预订中 · 再贩",
+      "stock_note": "余量紧俏",
+      "preorder_end": "",
+      "release": "2027-05",
+      "follows": 0,
+      "wants": 0,
+      "preorders": 0,
+      "owned": 0,
+      "stats_date": ""
     }
   },
   "products": {
+    "NinNinGame/278072": {
+      "k": "NinNinGame/278072",
+      "keys": [
+        "NinNinGame/278072"
+      ],
+      "day": "2026-12-31",
+      "name": "Genshin Impact: Nicole 1/8 - Clamor Within Ver. Gift+",
+      "cny": 355,
+      "pe": "",
+      "rel": "2027-10",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/278059": {
+      "k": "NinNinGame/278059",
+      "keys": [
+        "NinNinGame/278059"
+      ],
+      "day": "2026-12-31",
+      "name": "Petit Licca-chan: Sanrio Characters Blind Box (6 Pack Box)",
+      "cny": 447,
+      "pe": "",
+      "rel": "2026-02",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/278058": {
+      "k": "NinNinGame/278058",
+      "keys": [
+        "NinNinGame/278058"
+      ],
+      "day": "2026-12-31",
+      "name": "Petit Licca-chan: Sanrio Characters' Hapidanbui Blind Box (6 Pack Box)",
+      "cny": 405,
+      "pe": "",
+      "rel": "2026-12",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/278057": {
+      "k": "NinNinGame/278057",
+      "keys": [
+        "NinNinGame/278057"
+      ],
+      "day": "2026-12-31",
+      "name": "Petit Licca-chan: Hatsune Miku Blind Box (6 Pack Box)",
+      "cny": 298,
+      "pe": "",
+      "rel": "2026-08",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/278056": {
+      "k": "NinNinGame/278056",
+      "keys": [
+        "NinNinGame/278056"
+      ],
+      "day": "2026-12-31",
+      "name": "Petit Licca-chan: Care Bears Blind Box (6 Pack Box)",
+      "cny": 270,
+      "pe": "",
+      "rel": "2026-10",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/278023": {
+      "k": "NinNinGame/278023",
+      "keys": [
+        "NinNinGame/278023"
+      ],
+      "day": "2026-12-31",
+      "name": "Figma EX-041: Fate/Grand Order - Archer/Artoria Pendragon [Max Factory]",
+      "cny": 589,
+      "pe": "",
+      "rel": "2017-07",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 25
+    },
+    "NinNinGame/277985": {
+      "k": "NinNinGame/277985",
+      "keys": [
+        "NinNinGame/277985"
+      ],
+      "day": "2026-12-31",
+      "name": "Honda MC18 NSR250R SP Custom '88 1/12 - The Bike No.51 Plastic Model (Reissue)",
+      "cny": 135,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 40
+    },
+    "NinNinGame/277984": {
+      "k": "NinNinGame/277984",
+      "keys": [
+        "NinNinGame/277984"
+      ],
+      "day": "2026-12-31",
+      "name": "Honda CB400T HAWK-II '77 1/12 - The Bike No.15 Plastic Model (Reissue)",
+      "cny": 106,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 40
+    },
+    "NinNinGame/277983": {
+      "k": "NinNinGame/277983",
+      "keys": [
+        "NinNinGame/277983"
+      ],
+      "day": "2026-12-31",
+      "name": "Kawasaki KZT00D Z1-R '77 Custom 1/12 - The Bike No.44 Plastic Model (Reissue)",
+      "cny": 106,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 40
+    },
+    "NinNinGame/277982": {
+      "k": "NinNinGame/277982",
+      "keys": [
+        "NinNinGame/277982"
+      ],
+      "day": "2026-12-31",
+      "name": "Yamaha Vino '16 Dark Reddish Gray Metallic 2 (Dark Brown) 1/12 - The Bike No.61 Plastic Model (Reissue)",
+      "cny": 99,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 40
+    },
+    "NinNinGame/277981": {
+      "k": "NinNinGame/277981",
+      "keys": [
+        "NinNinGame/277981"
+      ],
+      "day": "2026-12-31",
+      "name": "Kawasaki KZ400E Z400FX '81 1/12 - The Bike No.5 Plastic Model (Reissue)",
+      "cny": 99,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 40
+    },
+    "NinNinGame/277980": {
+      "k": "NinNinGame/277980",
+      "keys": [
+        "NinNinGame/277980"
+      ],
+      "day": "2026-12-31",
+      "name": "Yamaha 1JR SR400 '98 1/12 - The Bike No.14 Plastic Model (Reissue)",
+      "cny": 99,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 40
+    },
+    "NinNinGame/277979": {
+      "k": "NinNinGame/277979",
+      "keys": [
+        "NinNinGame/277979"
+      ],
+      "day": "2026-12-31",
+      "name": "Kawasaki KZ400M Z400GP '82 with Custom Parts 1/12 - The Bike No.57 Plastic Model (Reissue)",
+      "cny": 99,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 40
+    },
+    "NinNinGame/277978": {
+      "k": "NinNinGame/277978",
+      "keys": [
+        "NinNinGame/277978"
+      ],
+      "day": "2026-12-31",
+      "name": "Kawasaki ZX900A GPZ900R Ninja '85 1/12 - The Bike No.29 Plastic Model (Reissue)",
+      "cny": 92,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 40
+    },
+    "NinNinGame/277968": {
+      "k": "NinNinGame/277968",
+      "keys": [
+        "NinNinGame/277968"
+      ],
+      "day": "2026-12-31",
+      "name": "KemoPla: Khao Manee - Plastic Model KP-01R (Reissue)",
+      "cny": 192,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 40
+    },
+    "NinNinGame/277967": {
+      "k": "NinNinGame/277967",
+      "keys": [
+        "NinNinGame/277967"
+      ],
+      "day": "2026-12-31",
+      "name": "KemoPla: Japanese Wolf - Plastic Model KP-02R (Reissue)",
+      "cny": 206,
+      "pe": "",
+      "rel": "2027-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 1,
+      "heat": 0,
+      "buzz": 40
+    },
+    "HobbyGenki/109580": {
+      "k": "HobbyGenki/109580",
+      "keys": [
+        "HobbyGenki/109580"
+      ],
+      "day": "2026-12-31",
+      "name": "Nekketsu Saikyo Go-Saurer POSE+ METAL Go-Saurer w/ Bonus Figure",
+      "cny": 2445,
+      "pe": "",
+      "rel": "2027-09",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142369": {
+      "k": "HPOI/142369",
+      "keys": [
+        "HPOI/142369"
+      ],
+      "day": "2026-12-31",
+      "name": "MMS545 《银河护卫队2》斯坦•李",
+      "cny": null,
+      "pe": "",
+      "rel": "2019-10",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142368": {
+      "k": "HPOI/142368",
+      "keys": [
+        "HPOI/142368"
+      ],
+      "day": "2026-12-31",
+      "name": "ACS010 《复仇者联盟4：终局之战》 1:4比例 纳米手套",
+      "cny": 730,
+      "pe": "",
+      "rel": "2020-02",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142367": {
+      "k": "HPOI/142367",
+      "keys": [
+        "HPOI/142367"
+      ],
+      "day": "2026-12-31",
+      "name": "MMS559 《星球大战: 天行者崛起》蕾伊及D-O",
+      "cny": 1477,
+      "pe": "",
+      "rel": "2021-05",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142362": {
+      "k": "HPOI/142362",
+      "keys": [
+        "HPOI/142362"
+      ],
+      "day": "2026-12-31",
+      "name": "Cuties系列 明日方舟：终末地 艾尔黛拉",
+      "cny": null,
+      "pe": "",
+      "rel": "",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 10,
+      "buzz": 10
+    },
+    "HPOI/142360": {
+      "k": "HPOI/142360",
+      "keys": [
+        "HPOI/142360"
+      ],
+      "day": "2026-12-31",
+      "name": "Cuties系列 明日方舟：终末地 管理员（男）",
+      "cny": null,
+      "pe": "",
+      "rel": "",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 7,
+      "buzz": 7
+    },
+    "HPOI/142359": {
+      "k": "HPOI/142359",
+      "keys": [
+        "HPOI/142359"
+      ],
+      "day": "2026-12-31",
+      "name": "明日方舟：终末地 “聚能构件”系列 佩丽卡监督的笔尖",
+      "cny": null,
+      "pe": "",
+      "rel": "",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 20,
+      "buzz": 20
+    },
+    "HPOI/142353": {
+      "k": "HPOI/142353",
+      "keys": [
+        "HPOI/142353"
+      ],
+      "day": "2026-12-31",
+      "name": "TMS012 《曼达洛人》火焰暴风兵",
+      "cny": 1430,
+      "pe": "",
+      "rel": "2020-08",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
+    "HPOI/142352": {
+      "k": "HPOI/142352",
+      "keys": [
+        "HPOI/142352"
+      ],
+      "day": "2026-12-31",
+      "name": "MMS564 《复仇者联盟4: 终局之战》灭霸 (战损版)",
+      "cny": 2730,
+      "pe": "",
+      "rel": "2021-08",
+      "cov": 1,
+      "sold": 0,
+      "low": 0,
+      "heat": 0,
+      "buzz": 0
+    },
     "Solaris/15736560484395": {
       "k": "Solaris/15736560484395",
       "keys": [
@@ -77693,8 +78587,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 393,
-      "buzz": 393
+      "heat": 499,
+      "buzz": 499
     },
     "HPOI/142308": {
       "k": "HPOI/142308",
@@ -77709,8 +78603,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 377,
-      "buzz": 377
+      "heat": 488,
+      "buzz": 488
     },
     "HPOI/142306": {
       "k": "HPOI/142306",
@@ -78221,8 +79115,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 19,
-      "buzz": 19
+      "heat": 26,
+      "buzz": 26
     },
     "HPOI/142288": {
       "k": "HPOI/142288",
@@ -78237,8 +79131,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 23,
-      "buzz": 23
+      "heat": 35,
+      "buzz": 35
     },
     "HPOI/142287": {
       "k": "HPOI/142287",
@@ -78269,8 +79163,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 302,
-      "buzz": 302
+      "heat": 417,
+      "buzz": 417
     },
     "HPOI/142282": {
       "k": "HPOI/142282",
@@ -78285,8 +79179,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 0,
-      "buzz": 0
+      "heat": 1,
+      "buzz": 1
     },
     "HPOI/142281": {
       "k": "HPOI/142281",
@@ -78317,8 +79211,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 5,
-      "buzz": 5
+      "heat": 14,
+      "buzz": 14
     },
     "HPOI/142276": {
       "k": "HPOI/142276",
@@ -78365,8 +79259,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 42,
-      "buzz": 42
+      "heat": 60,
+      "buzz": 60
     },
     "HPOI/142272": {
       "k": "HPOI/142272",
@@ -78397,8 +79291,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 14,
-      "buzz": 14
+      "heat": 16,
+      "buzz": 16
     },
     "HPOI/142270": {
       "k": "HPOI/142270",
@@ -78413,8 +79307,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 6,
-      "buzz": 6
+      "heat": 13,
+      "buzz": 13
     },
     "HPOI/142269": {
       "k": "HPOI/142269",
@@ -78429,8 +79323,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 1,
-      "buzz": 1
+      "heat": 4,
+      "buzz": 4
     },
     "HPOI/142268": {
       "k": "HPOI/142268",
@@ -78445,8 +79339,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 4,
-      "buzz": 4
+      "heat": 5,
+      "buzz": 5
     },
     "HPOI/142267": {
       "k": "HPOI/142267",
@@ -78461,8 +79355,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 2,
-      "buzz": 2
+      "heat": 3,
+      "buzz": 3
     },
     "HPOI/142266": {
       "k": "HPOI/142266",
@@ -78493,8 +79387,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 49,
-      "buzz": 49
+      "heat": 62,
+      "buzz": 62
     },
     "HPOI/142264": {
       "k": "HPOI/142264",
@@ -78800,8 +79694,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 654,
-      "buzz": 654
+      "heat": 676,
+      "buzz": 676
     },
     "HPOI/142234": {
       "k": "HPOI/142234",
@@ -80104,6 +80998,7 @@
       "k": "GoodSmile/1148404",
       "keys": [
         "GoodSmile/1148404",
+        "NinNinGame/278021",
         "Solaris/15732850425899"
       ],
       "day": "2026-12-26",
@@ -80111,11 +81006,11 @@
       "cny": 1224,
       "pe": "2027-02-17",
       "rel": "2027-12",
-      "cov": 2,
+      "cov": 3,
       "sold": 1,
-      "low": 0,
+      "low": 1,
       "heat": 0,
-      "buzz": 63
+      "buzz": 106
     },
     "GoodSmile/1148152": {
       "k": "GoodSmile/1148152",
@@ -81674,8 +82569,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 4,
-      "buzz": 4
+      "heat": 7,
+      "buzz": 7
     },
     "HPOI/142071": {
       "k": "HPOI/142071",
@@ -81690,8 +82585,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 3,
-      "buzz": 3
+      "heat": 5,
+      "buzz": 5
     },
     "HPOI/142069": {
       "k": "HPOI/142069",
@@ -81706,8 +82601,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 6,
-      "buzz": 6
+      "heat": 7,
+      "buzz": 7
     },
     "HPOI/142068": {
       "k": "HPOI/142068",
@@ -81722,8 +82617,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 2,
-      "buzz": 2
+      "heat": 4,
+      "buzz": 4
     },
     "HPOI/142038": {
       "k": "HPOI/142038",
@@ -81738,8 +82633,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 20,
-      "buzz": 20
+      "heat": 40,
+      "buzz": 40
     },
     "HPOI/142034": {
       "k": "HPOI/142034",
@@ -81770,8 +82665,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 92,
-      "buzz": 92
+      "heat": 109,
+      "buzz": 109
     },
     "HPOI/142026": {
       "k": "HPOI/142026",
@@ -81786,8 +82681,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 6,
-      "buzz": 6
+      "heat": 7,
+      "buzz": 7
     },
     "HLJ/XPS02757": {
       "k": "HLJ/XPS02757",
@@ -82679,14 +83574,14 @@
       ],
       "day": "2026-12-23",
       "name": "BlissAxis 最后的起源 埃拉托 奥尔卡兔女郎：onlyfanz 特别版",
-      "cny": 1270,
+      "cny": 1263,
       "pe": "",
       "rel": "2027-06",
       "cov": 3,
       "sold": 1,
       "low": 1,
-      "heat": 91,
-      "buzz": 197
+      "heat": 165,
+      "buzz": 271
     },
     "HPOI/142016": {
       "k": "HPOI/142016",
@@ -85704,8 +86599,8 @@
       "cov": 1,
       "sold": 0,
       "low": 0,
-      "heat": 802,
-      "buzz": 802
+      "heat": 822,
+      "buzz": 822
     },
     "HPOI/141789": {
       "k": "HPOI/141789",
@@ -100918,885 +101813,6 @@
       "heat": 0,
       "buzz": 45
     },
-    "Solaris/15571341574187": {
-      "k": "Solaris/15571341574187",
-      "keys": [
-        "Solaris/15571341574187"
-      ],
-      "day": "2026-12-01",
-      "name": "Batman: No Man's Land - Batgirl (Cassandra Cain) - Mafex (No.339)",
-      "cny": 525,
-      "pe": "",
-      "rel": "2027-10",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "Sofmap/23529620": {
-      "k": "Sofmap/23529620",
-      "keys": [
-        "Sofmap/23529620",
-        "HobbyGenki/106884",
-        "NinNinGame/272965"
-      ],
-      "day": "2026-12-01",
-      "name": "劇場版メイドインアビス-深き魂の黎明- 黎明卿ボンドルド",
-      "cny": 1347,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 3,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 76
-    },
-    "Sofmap/102462958": {
-      "k": "Sofmap/102462958",
-      "keys": [
-        "Sofmap/102462958",
-        "HobbyGenki/106851"
-      ],
-      "day": "2026-12-01",
-      "name": "Lil’Fairy（リルフェアリー）～手のひらのお手伝いさん～/リプー",
-      "cny": 906,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 2,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 63
-    },
-    "Sofmap/102456689": {
-      "k": "Sofmap/102456689",
-      "keys": [
-        "Sofmap/102456689",
-        "HLJ/BANC841608",
-        "Solaris/15574839787563"
-      ],
-      "day": "2026-12-01",
-      "name": "フィギュアーツZERO[STARTune] 鬼滅の刃 竈門炭治郎-透き通る世界への覚醒-",
-      "cny": 306,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 3,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 81
-    },
-    "Sofmap/102456687": {
-      "k": "Sofmap/102456687",
-      "keys": [
-        "Sofmap/102456687",
-        "HLJ/BANC841516"
-      ],
-      "day": "2026-12-01",
-      "name": "mofamofy サンリオキャラクターズ ポチャッコ",
-      "cny": 162,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 2,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 63
-    },
-    "NinNinGame/272330": {
-      "k": "NinNinGame/272330",
-      "keys": [
-        "NinNinGame/272330"
-      ],
-      "day": "2026-12-01",
-      "name": "Silent Hill: Pyramid Head - Action Figure",
-      "cny": 2087,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/272329": {
-      "k": "NinNinGame/272329",
-      "keys": [
-        "NinNinGame/272329"
-      ],
-      "day": "2026-12-01",
-      "name": "Silent Hill: Pyramid Head - DX Action Figure",
-      "cny": 2300,
-      "pe": "",
-      "rel": "2027-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/272323": {
-      "k": "NinNinGame/272323",
-      "keys": [
-        "NinNinGame/272323"
-      ],
-      "day": "2026-12-01",
-      "name": "Frankenstein's Monster 1/8 - Glow-in-the-Dark Plastic Model",
-      "cny": 334,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/272317": {
-      "k": "NinNinGame/272317",
-      "keys": [
-        "NinNinGame/272317"
-      ],
-      "day": "2026-12-01",
-      "name": "Herospire: Mythical Form Yang Jian - Champion Class (CC02)",
-      "cny": 135,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/272290": {
-      "k": "NinNinGame/272290",
-      "keys": [
-        "NinNinGame/272290"
-      ],
-      "day": "2026-12-01",
-      "name": "Figure Accessory: Square Motorcycle Bag 1/6 (GM-B-010-B)",
-      "cny": 85,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/272289": {
-      "k": "NinNinGame/272289",
-      "keys": [
-        "NinNinGame/272289"
-      ],
-      "day": "2026-12-01",
-      "name": "Figure Accessory: Long Type Motorcycle Bag 1/6 (GM-B-010-B)",
-      "cny": 85,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/272288": {
-      "k": "NinNinGame/272288",
-      "keys": [
-        "NinNinGame/272288"
-      ],
-      "day": "2026-12-01",
-      "name": "Figure Accessory: Crescent Moon-Shaped Motorcycle Bag 1/6 (GM-B-013-B)",
-      "cny": 71,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/272287": {
-      "k": "NinNinGame/272287",
-      "keys": [
-        "NinNinGame/272287"
-      ],
-      "day": "2026-12-01",
-      "name": "Figure Accessory: Square Motorcycle Bag 1/6 (GM-B-010-S)",
-      "cny": 85,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/272286": {
-      "k": "NinNinGame/272286",
-      "keys": [
-        "NinNinGame/272286"
-      ],
-      "day": "2026-12-01",
-      "name": "Figure Accessory: Long Type Motorcycle Bag 1/6 (GM-B-010-S)",
-      "cny": 85,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "NinNinGame/272285": {
-      "k": "NinNinGame/272285",
-      "keys": [
-        "NinNinGame/272285"
-      ],
-      "day": "2026-12-01",
-      "name": "Figure Accessory: Crescent Moon-Shaped Motorcycle Bag 1/6 (GM-B-013-S)",
-      "cny": 71,
-      "pe": "",
-      "rel": "2027-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 25
-    },
-    "HobbyGenki/86050": {
-      "k": "HobbyGenki/86050",
-      "keys": [
-        "HobbyGenki/86050"
-      ],
-      "day": "2026-12-01",
-      "name": "S.H.Figuarts Denji & Pochita Chainsaw Man Action Figure Reissue",
-      "cny": 363,
-      "pe": "",
-      "rel": "2026-10",
-      "cov": 1,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 60
-    },
-    "HobbyGenki/106861": {
-      "k": "HobbyGenki/106861",
-      "keys": [
-        "HobbyGenki/106861"
-      ],
-      "day": "2026-12-01",
-      "name": "Comic Masterpiece Bane - Absolute Batman 1/6 Scale Action Figure [Hot Toys]",
-      "cny": 2605,
-      "pe": "",
-      "rel": "2028-01",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HobbyGenki/106848": {
-      "k": "HobbyGenki/106848",
-      "keys": [
-        "HobbyGenki/106848",
-        "Solaris/15574631284779"
-      ],
-      "day": "2026-12-01",
-      "name": "Dive Loss Core Lynx - Nuclear Gold Reconstruction 1/12 Plastic Model Kit with Bonus [Doyusha]",
-      "cny": 550,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 2,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 18
-    },
-    "HobbyGenki/106841": {
-      "k": "HobbyGenki/106841",
-      "keys": [
-        "HobbyGenki/106841",
-        "NinNinGame/272337"
-      ],
-      "day": "2026-12-01",
-      "name": "AMK PRO Series Sentinel Prime - Transformers: Dark of the Moon Pre-Painted Model Kit [Doyusha]",
-      "cny": 967,
-      "pe": "",
-      "rel": "2027-02",
-      "cov": 2,
-      "sold": 0,
-      "low": 1,
-      "heat": 0,
-      "buzz": 43
-    },
-    "HPOI/140616": {
-      "k": "HPOI/140616",
-      "keys": [
-        "HPOI/140616"
-      ],
-      "day": "2026-12-01",
-      "name": "小小锦鲤 汐儿",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 98,
-      "buzz": 98
-    },
-    "HPOI/140606": {
-      "k": "HPOI/140606",
-      "keys": [
-        "HPOI/140606"
-      ],
-      "day": "2026-12-01",
-      "name": "蕾特琳 std版",
-      "cny": 750,
-      "pe": "",
-      "rel": "2027-09",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 102,
-      "buzz": 102
-    },
-    "HPOI/140589": {
-      "k": "HPOI/140589",
-      "keys": [
-        "HPOI/140589"
-      ],
-      "day": "2026-12-01",
-      "name": "圣诞精灵",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 100,
-      "buzz": 100
-    },
-    "HPOI/140585": {
-      "k": "HPOI/140585",
-      "keys": [
-        "HPOI/140585"
-      ],
-      "day": "2026-12-01",
-      "name": "melffy 摇曳露营△ 第四季 志摩凛",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 23,
-      "buzz": 23
-    },
-    "HPOI/140584": {
-      "k": "HPOI/140584",
-      "keys": [
-        "HPOI/140584"
-      ],
-      "day": "2026-12-01",
-      "name": "melffy 摇曳露营△ 第四季 各务原抚子",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 32,
-      "buzz": 32
-    },
-    "HPOI/140579": {
-      "k": "HPOI/140579",
-      "keys": [
-        "HPOI/140579",
-        "Sofmap/102456680",
-        "Solaris/15574832480299"
-      ],
-      "day": "2026-12-01",
-      "name": "Figuarts mini 女爵",
-      "cny": 169,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 3,
-      "sold": 0,
-      "low": 0,
-      "heat": 27,
-      "buzz": 63
-    },
-    "HPOI/140578": {
-      "k": "HPOI/140578",
-      "keys": [
-        "HPOI/140578",
-        "Sofmap/102456679",
-        "Solaris/15574833266731"
-      ],
-      "day": "2026-12-01",
-      "name": "Figuarts mini 追踪者",
-      "cny": 169,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 3,
-      "sold": 0,
-      "low": 0,
-      "heat": 22,
-      "buzz": 58
-    },
-    "HPOI/140577": {
-      "k": "HPOI/140577",
-      "keys": [
-        "HPOI/140577"
-      ],
-      "day": "2026-12-01",
-      "name": "肩靠肩扭蛋 家庭教师HITMAN REBORN! Vol.2",
-      "cny": 16,
-      "pe": "",
-      "rel": "2025-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140576": {
-      "k": "HPOI/140576",
-      "keys": [
-        "HPOI/140576"
-      ],
-      "day": "2026-12-01",
-      "name": "肩靠肩扭蛋 请问您今天要来点兔子吗？",
-      "cny": 16,
-      "pe": "",
-      "rel": "2025-12",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140575": {
-      "k": "HPOI/140575",
-      "keys": [
-        "HPOI/140575"
-      ],
-      "day": "2026-12-01",
-      "name": "大家的帕恰狗 收藏扭蛋",
-      "cny": 12,
-      "pe": "",
-      "rel": "2026-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140573": {
-      "k": "HPOI/140573",
-      "keys": [
-        "HPOI/140573"
-      ],
-      "day": "2026-12-01",
-      "name": "防风铃 摔倒啦 扭蛋",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140572": {
-      "k": "HPOI/140572",
-      "keys": [
-        "HPOI/140572"
-      ],
-      "day": "2026-12-01",
-      "name": "超能陆战队 大白扭蛋收藏2",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140571": {
-      "k": "HPOI/140571",
-      "keys": [
-        "HPOI/140571"
-      ],
-      "day": "2026-12-01",
-      "name": "肩靠肩扭蛋 疯狂动物城2",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-02",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140570": {
-      "k": "HPOI/140570",
-      "keys": [
-        "HPOI/140570"
-      ],
-      "day": "2026-12-01",
-      "name": "肩靠肩扭蛋 排球少年!! 制服 乌野 音驹",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140569": {
-      "k": "HPOI/140569",
-      "keys": [
-        "HPOI/140569"
-      ],
-      "day": "2026-12-01",
-      "name": "更衣人偶坠入爱河 喜多川海梦 回头看扭蛋",
-      "cny": 20,
-      "pe": "",
-      "rel": "2026-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140568": {
-      "k": "HPOI/140568",
-      "keys": [
-        "HPOI/140568"
-      ],
-      "day": "2026-12-01",
-      "name": "应援寿司",
-      "cny": 12,
-      "pe": "",
-      "rel": "2026-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140567": {
-      "k": "HPOI/140567",
-      "keys": [
-        "HPOI/140567"
-      ],
-      "day": "2026-12-01",
-      "name": "初音未来 摔倒啦 扭蛋 第二弹",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-03",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140565": {
-      "k": "HPOI/140565",
-      "keys": [
-        "HPOI/140565"
-      ],
-      "day": "2026-12-01",
-      "name": "肩靠肩扭蛋 怪兽大学",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140564": {
-      "k": "HPOI/140564",
-      "keys": [
-        "HPOI/140564"
-      ],
-      "day": "2026-12-01",
-      "name": "肩靠肩Fig 夏目友人帐 Part3",
-      "cny": 16,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140560": {
-      "k": "HPOI/140560",
-      "keys": [
-        "HPOI/140560"
-      ],
-      "day": "2026-12-01",
-      "name": "Q版可立玩偶系列 剧场版 链锯人 蕾塞篇",
-      "cny": 39,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140559": {
-      "k": "HPOI/140559",
-      "keys": [
-        "HPOI/140559"
-      ],
-      "day": "2026-12-01",
-      "name": "GEM系列 鬼灭之刃 掌中玄弥",
-      "cny": 356,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140558": {
-      "k": "HPOI/140558",
-      "keys": [
-        "HPOI/140558"
-      ],
-      "day": "2026-12-01",
-      "name": "肩靠肩扭蛋 咒术回战",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140557": {
-      "k": "HPOI/140557",
-      "keys": [
-        "HPOI/140557",
-        "HLJ/MEG85450"
-      ],
-      "day": "2026-12-01",
-      "name": "超级喵喵计划 鬼灭之刃 巨大化的鬼灭之刃喵 鬼灭之刃招财猫 灶门炭治郎",
-      "cny": 205,
-      "pe": "",
-      "rel": "2027-07",
-      "cov": 2,
-      "sold": 1,
-      "low": 0,
-      "heat": 8,
-      "buzz": 71
-    },
-    "HPOI/140556": {
-      "k": "HPOI/140556",
-      "keys": [
-        "HPOI/140556"
-      ],
-      "day": "2026-12-01",
-      "name": "PITA CUTE 鬼灭之刃",
-      "cny": 61,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 7,
-      "buzz": 7
-    },
-    "HPOI/140554": {
-      "k": "HPOI/140554",
-      "keys": [
-        "HPOI/140554"
-      ],
-      "day": "2026-12-01",
-      "name": "凯瑟琳 女武神",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 489,
-      "buzz": 489
-    },
-    "HPOI/140553": {
-      "k": "HPOI/140553",
-      "keys": [
-        "HPOI/140553",
-        "NinNinGame/272114",
-        "Solaris/15571363069995"
-      ],
-      "day": "2026-12-01",
-      "name": "修女 全裸",
-      "cny": 448,
-      "pe": "",
-      "rel": "2027-05",
-      "cov": 3,
-      "sold": 0,
-      "low": 1,
-      "heat": 101,
-      "buzz": 162
-    },
-    "HPOI/140549": {
-      "k": "HPOI/140549",
-      "keys": [
-        "HPOI/140549"
-      ],
-      "day": "2026-12-01",
-      "name": "迪士尼公主 Have a Dream",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-04",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140548": {
-      "k": "HPOI/140548",
-      "keys": [
-        "HPOI/140548"
-      ],
-      "day": "2026-12-01",
-      "name": "S.H.Figuarts 卡兹",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 133,
-      "buzz": 133
-    },
-    "HPOI/140546": {
-      "k": "HPOI/140546",
-      "keys": [
-        "HPOI/140546"
-      ],
-      "day": "2026-12-01",
-      "name": "S.H.Figuarts 迪奥・布兰多",
-      "cny": null,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 129,
-      "buzz": 129
-    },
-    "HPOI/140545": {
-      "k": "HPOI/140545",
-      "keys": [
-        "HPOI/140545"
-      ],
-      "day": "2026-12-01",
-      "name": "排球少年!! 青叶城西 枭谷学园 捉迷藏 扭蛋",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140543": {
-      "k": "HPOI/140543",
-      "keys": [
-        "HPOI/140543"
-      ],
-      "day": "2026-12-01",
-      "name": "迪士尼角色混合 捉迷藏 扭蛋",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140540": {
-      "k": "HPOI/140540",
-      "keys": [
-        "HPOI/140540"
-      ],
-      "day": "2026-12-01",
-      "name": "当哒当 高速婆婆 软胶玩具收藏",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140539": {
-      "k": "HPOI/140539",
-      "keys": [
-        "HPOI/140539"
-      ],
-      "day": "2026-12-01",
-      "name": "浅野天琪等身雕塑",
-      "cny": 39800,
-      "pe": "",
-      "rel": "2026-08",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 3,
-      "buzz": 3
-    },
-    "HPOI/140538": {
-      "k": "HPOI/140538",
-      "keys": [
-        "HPOI/140538"
-      ],
-      "day": "2026-12-01",
-      "name": "肩靠肩扭蛋 葬送的芙莉莲",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 1,
-      "buzz": 1
-    },
-    "HPOI/140537": {
-      "k": "HPOI/140537",
-      "keys": [
-        "HPOI/140537"
-      ],
-      "day": "2026-12-01",
-      "name": "肩靠肩扭蛋 玩具总动员的玩具大集合",
-      "cny": 16,
-      "pe": "",
-      "rel": "2026-05",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
     "HPOI/140536": {
       "k": "HPOI/140536",
       "keys": [
@@ -101815,227 +101831,6 @@
       "low": 0,
       "heat": 31,
       "buzz": 85
-    },
-    "HPOI/140534": {
-      "k": "HPOI/140534",
-      "keys": [
-        "HPOI/140534"
-      ],
-      "day": "2026-12-01",
-      "name": "JOYTOY暗源战锤 火蜥蜴 MKII老兵&军士3款",
-      "cny": 158,
-      "pe": "",
-      "rel": "2026-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 10,
-      "buzz": 10
-    },
-    "HPOI/140533": {
-      "k": "HPOI/140533",
-      "keys": [
-        "HPOI/140533"
-      ],
-      "day": "2026-12-01",
-      "name": "犹他盗龙",
-      "cny": 596,
-      "pe": "",
-      "rel": "2026-10",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 2,
-      "buzz": 2
-    },
-    "HPOI/140532": {
-      "k": "HPOI/140532",
-      "keys": [
-        "HPOI/140532"
-      ],
-      "day": "2026-12-01",
-      "name": "赛博野兽 魏氏双脊龙 1/18",
-      "cny": 454,
-      "pe": "",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
-    "HPOI/140531": {
-      "k": "HPOI/140531",
-      "keys": [
-        "HPOI/140531"
-      ],
-      "day": "2026-12-01",
-      "name": "BiCute Dark Figure 艾露莎・史卡雷特",
-      "cny": null,
-      "pe": "",
-      "rel": "2027-06",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 80,
-      "buzz": 80
-    },
-    "HLJ/SIA63027": {
-      "k": "HLJ/SIA63027",
-      "keys": [
-        "HLJ/SIA63027",
-        "NinNinGame/272182",
-        "Solaris/15666767495211"
-      ],
-      "day": "2026-12-01",
-      "name": "Pink Devil Lico Deluxe Edition",
-      "cny": 556,
-      "pe": "",
-      "rel": "2027-10",
-      "cov": 3,
-      "sold": 1,
-      "low": 1,
-      "heat": 0,
-      "buzz": 106
-    },
-    "HLJ/SIA63026": {
-      "k": "HLJ/SIA63026",
-      "keys": [
-        "HLJ/SIA63026",
-        "NinNinGame/272178",
-        "Solaris/15666755600427"
-      ],
-      "day": "2026-12-01",
-      "name": "Pink Devil Lico",
-      "cny": 494,
-      "pe": "",
-      "rel": "2027-10",
-      "cov": 3,
-      "sold": 1,
-      "low": 1,
-      "heat": 0,
-      "buzz": 106
-    },
-    "HLJ/PUA15476": {
-      "k": "HLJ/PUA15476",
-      "keys": [
-        "HLJ/PUA15476"
-      ],
-      "day": "2026-12-01",
-      "name": "The Dark Knight/ Batman Cowl Life-size Replica",
-      "cny": 8240,
-      "pe": "",
-      "rel": "2028-01",
-      "cov": 1,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 45
-    },
-    "HLJ/NMN15478": {
-      "k": "HLJ/NMN15478",
-      "keys": [
-        "HLJ/NMN15478"
-      ],
-      "day": "2026-12-01",
-      "name": "Elden Ring/ Radagon and Queen Marika Bookends",
-      "cny": 1310,
-      "pe": "",
-      "rel": "2027-01",
-      "cov": 1,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 45
-    },
-    "HLJ/NMN15477": {
-      "k": "HLJ/NMN15477",
-      "keys": [
-        "HLJ/NMN15477"
-      ],
-      "day": "2026-12-01",
-      "name": "Elden Ring/ Academy of Raya Lucaria Collector's Edition Box",
-      "cny": 1092,
-      "pe": "",
-      "rel": "2027-01",
-      "cov": 1,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 45
-    },
-    "HLJ/HBE32441": {
-      "k": "HLJ/HBE32441",
-      "keys": [
-        "HLJ/HBE32441",
-        "HobbyGenki/106842",
-        "Solaris/15630111375403"
-      ],
-      "day": "2026-12-01",
-      "name": "9-nine- Ruler's Crown: Noa Yuuki Deluxe Edition",
-      "cny": 1051,
-      "pe": "",
-      "rel": "2027-10",
-      "cov": 3,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 81
-    },
-    "HLJ/HBE32044": {
-      "k": "HLJ/HBE32044",
-      "keys": [
-        "HLJ/HBE32044",
-        "HobbyGenki/106840",
-        "Solaris/15630092795947"
-      ],
-      "day": "2026-12-01",
-      "name": "9-nine- Ruler's Crown: Noa Yuuki",
-      "cny": 906,
-      "pe": "",
-      "rel": "2027-10",
-      "cov": 3,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 81
-    },
-    "HLJ/DSC12178": {
-      "k": "HLJ/DSC12178",
-      "keys": [
-        "HLJ/DSC12178",
-        "HobbyGenki/106858",
-        "NinNinGame/272301",
-        "Solaris/15574830284843"
-      ],
-      "day": "2026-12-01",
-      "name": "Azur Lane: Raffaello Protector of Love and Beauty Ver.",
-      "cny": 1310,
-      "pe": "",
-      "rel": "2027-08",
-      "cov": 4,
-      "sold": 1,
-      "low": 1,
-      "heat": 0,
-      "buzz": 124
-    },
-    "HLJ/AEX42359": {
-      "k": "HLJ/AEX42359",
-      "keys": [
-        "HLJ/AEX42359",
-        "HobbyGenki/106838",
-        "Solaris/15584189939755"
-      ],
-      "day": "2026-12-01",
-      "name": "Azur Promilia: Symphoria",
-      "cny": 1071,
-      "pe": "",
-      "rel": "2027-10",
-      "cov": 3,
-      "sold": 1,
-      "low": 0,
-      "heat": 0,
-      "buzz": 81
     },
     "GoodSmile/6450": {
       "k": "GoodSmile/6450",
@@ -102077,39 +101872,6 @@
       "low": 1,
       "heat": 0,
       "buzz": 112
-    },
-    "GoodSmile/12889": {
-      "k": "GoodSmile/12889",
-      "keys": [
-        "GoodSmile/12889"
-      ],
-      "day": "2026-12-01",
-      "name": "モノノ怪 ぬいぐるみ 薬売り/薬売り（ハイパーVer.）",
-      "cny": 227,
-      "pe": "2026-12-16",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 15
-    },
-    "GoodSmile/1148078": {
-      "k": "GoodSmile/1148078",
-      "keys": [
-        "GoodSmile/1148078",
-        "Solaris/15571347505195"
-      ],
-      "day": "2026-12-01",
-      "name": "【BOX】ブラインドボックスシリーズ 喜多川海夢がいっぱい！（6個入）",
-      "cny": 445,
-      "pe": "2026-12-16",
-      "rel": "2027-04",
-      "cov": 2,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 18
     },
     "GoodSmile/1147683": {
       "k": "GoodSmile/1147683",
@@ -102321,22 +102083,6 @@
       "heat": 0,
       "buzz": 36
     },
-    "GoodSmile/1142468": {
-      "k": "GoodSmile/1142468",
-      "keys": [
-        "GoodSmile/1142468"
-      ],
-      "day": "2026-12-01",
-      "name": "ブラインドボックスシリーズ 喜多川海夢がいっぱい！",
-      "cny": 74,
-      "pe": "2026-12-16",
-      "rel": "",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
-    },
     "GoodSmile/1142457": {
       "k": "GoodSmile/1142457",
       "keys": [
@@ -102399,22 +102145,6 @@
       "low": 1,
       "heat": 0,
       "buzz": 223
-    },
-    "Figuya/maomao-the-apothecary-diaries-break-time-collection-vol-1-banpresto": {
-      "k": "Figuya/maomao-the-apothecary-diaries-break-time-collection-vol-1-banpresto",
-      "keys": [
-        "Figuya/maomao-the-apothecary-diaries-break-time-collection-vol-1-banpresto"
-      ],
-      "day": "2026-12-01",
-      "name": "Maomao - The Apothecary Diaries - Break Time Collection Vol. 1",
-      "cny": 312,
-      "pe": "",
-      "rel": "2025-11",
-      "cov": 1,
-      "sold": 0,
-      "low": 0,
-      "heat": 0,
-      "buzz": 0
     },
     "GoodSmile/1146636": {
       "k": "GoodSmile/1146636",
