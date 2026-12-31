@@ -1,9 +1,9 @@
 {
-  "time": "2026-12-31 07:49",
+  "time": "2027-01-01 07:45",
   "sources": {
     "HPOI": {
       "status": "ok",
-      "new": 8,
+      "new": 9,
       "note": ""
     },
     "GoodSmile": {
@@ -43,12 +43,12 @@
     },
     "HobbyGenki": {
       "status": "ok",
-      "new": 1,
+      "new": 0,
       "note": ""
     },
     "NinNinGame": {
       "status": "ok",
-      "new": 17,
+      "new": 0,
       "note": ""
     },
     "Solaris": {
@@ -58,7 +58,7 @@
     },
     "Figuya": {
       "status": "ok",
-      "new": 0,
+      "new": 2,
       "note": ""
     }
   }

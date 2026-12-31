@@ -1,92 +1,122 @@
 {
-  "day": "2026-12-31",
-  "data_day": "2026-12-31",
-  "generated_at": "2026-12-31 07:58",
+  "day": "2027-01-01",
+  "data_day": "2027-01-01",
+  "generated_at": "2027-01-01 07:57",
   "mode": "rule",
   "model": "",
-  "headline": "12-31 手办雷达：20 件新品 · 0 件临期截订",
-  "overview": "2026-12-31 共收录新品 20 件（可预订 12 件），活跃厂商以 Aoshima(10)、Takara-Tomy(4) 为主。热门作品集中在 明日方舟(3)、三丽鸥(2)。需重点关注：16 件新品已现满订/紧俏，0 件预订商品将在 3 天内截订。行业雷达同步捕获近 48 小时 40 条手办与展会动态。",
+  "headline": "01-01 手办雷达：9 件新品 · 0 件临期截订",
+  "overview": "2027-01-01 共收录新品 9 件（可预订 4 件），活跃厂商以 SirensInpart(2)、万代(2) 为主。热门作品集中在 女神异闻录(1)、魔卡少女樱(1)。行业雷达同步捕获近 48 小时 29 条手办与展会动态。",
   "stats": {
-    "new_items": 20,
-    "preorder": 12,
-    "scarce": 16,
+    "new_items": 9,
+    "preorder": 4,
+    "scarce": 0,
     "closing_3d": 0,
-    "closing_7d": 80,
-    "alerts_today": 6,
-    "news_48h": 40
+    "closing_7d": 83,
+    "alerts_today": 15,
+    "news_48h": 29
   },
   "highlights": [
     {
-      "k": "NinNinGame/277967",
-      "day": "2026-12-31",
-      "title": "KemoPla: Japanese Wolf - Plastic Model KP-02R (Reissue)",
-      "maker": "Aoshima",
+      "k": "HPOI/142391",
+      "day": "2027-01-01",
+      "title": "穿旗袍奖励学生的美术教师",
+      "maker": "SirensInpart",
+      "scale": "1/4",
+      "price": "价格未定",
+      "badge": "关注 151",
+      "tone": "ok",
+      "meta": "SirensInpart · 1/4 · 价格未定",
+      "reason": "HPOI 关注 151 / 想买 38"
+    },
+    {
+      "k": "HPOI/142390",
+      "day": "2027-01-01",
+      "title": "巫女辣妹酱",
+      "maker": "SirensInpart",
+      "scale": "1/4",
+      "price": "价格未定",
+      "badge": "关注 148",
+      "tone": "ok",
+      "meta": "SirensInpart · 1/4 · 价格未定",
+      "reason": "HPOI 关注 148 / 想买 19"
+    },
+    {
+      "k": "HPOI/142389",
+      "day": "2027-01-01",
+      "title": "孕育之岛:达奈",
+      "maker": "静心堂制作所",
+      "scale": "1/4",
+      "price": "价格未定",
+      "badge": "关注 12",
+      "tone": "ok",
+      "meta": "静心堂制作所 · 1/4 · 价格未定",
+      "reason": "HPOI 关注 12"
+    },
+    {
+      "k": "HPOI/142376",
+      "day": "2027-01-01",
+      "title": "蜡笔小新等待造型摆件9",
+      "maker": "万代",
       "scale": "",
-      "price": "29 美元（≈¥206）",
-      "badge": "余量紧俏",
-      "tone": "soon",
-      "meta": "Aoshima · 29 美元（≈¥206）",
-      "reason": "余量紧俏"
+      "price": "400 日元（≈¥16）",
+      "badge": "关注 2",
+      "tone": "ok",
+      "meta": "万代 · 400 日元（≈¥16）",
+      "reason": "HPOI 关注 2"
     },
     {
-      "k": "NinNinGame/277968",
-      "day": "2026-12-31",
-      "title": "KemoPla: Khao Manee - Plastic Model KP-01R (Reissue)",
-      "maker": "Aoshima",
+      "k": "HPOI/142375",
+      "day": "2027-01-01",
+      "title": "圣斗士星矢系列 天马座·星矢",
+      "maker": "集美殿堂",
       "scale": "",
-      "price": "27 美元（≈¥192）",
-      "badge": "余量紧俏",
-      "tone": "soon",
-      "meta": "Aoshima · 27 美元（≈¥192）",
-      "reason": "余量紧俏"
-    },
-    {
-      "k": "NinNinGame/277985",
-      "day": "2026-12-31",
-      "title": "Honda MC18 NSR250R SP Custom '88 1/12 - The Bike No.51 Plastic Model (Reissue)",
-      "maker": "Aoshima",
-      "scale": "1/12",
-      "price": "19 美元（≈¥135）",
-      "badge": "余量紧俏",
-      "tone": "soon",
-      "meta": "Aoshima · 1/12 · 19 美元（≈¥135）",
-      "reason": "余量紧俏"
-    },
-    {
-      "k": "NinNinGame/277984",
-      "day": "2026-12-31",
-      "title": "Honda CB400T HAWK-II '77 1/12 - The Bike No.15 Plastic Model (Reissue)",
-      "maker": "Aoshima",
-      "scale": "1/12",
-      "price": "15 美元（≈¥106）",
-      "badge": "余量紧俏",
-      "tone": "soon",
-      "meta": "Aoshima · 1/12 · 15 美元（≈¥106）",
-      "reason": "余量紧俏"
-    },
-    {
-      "k": "NinNinGame/277983",
-      "day": "2026-12-31",
-      "title": "Kawasaki KZT00D Z1-R '77 Custom 1/12 - The Bike No.44 Plastic Model (Reissue)",
-      "maker": "Aoshima",
-      "scale": "1/12",
-      "price": "15 美元（≈¥106）",
-      "badge": "余量紧俏",
-      "tone": "soon",
-      "meta": "Aoshima · 1/12 · 15 美元（≈¥106）",
-      "reason": "余量紧俏"
+      "price": "¥4,988",
+      "badge": "关注 1",
+      "tone": "ok",
+      "meta": "集美殿堂 · ¥4,988",
+      "reason": "HPOI 关注 1"
     }
   ],
   "alerts": [
+    {
+      "k": "HPOI/142121",
+      "type": "heat_surge",
+      "severity": "high",
+      "name": "伊芙 爱丽丝",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+612)",
+      "detail": "关注 730→917 · 想买 275→340 · 预订 98→195",
+      "text": "【人气飙升】伊芙 爱丽丝 — HPOI 人气飙升 (+612)"
+    },
+    {
+      "k": "HPOI/142329",
+      "type": "heat_surge",
+      "severity": "high",
+      "name": "明日方舟：终末地 祀",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+577)",
+      "detail": "关注 146→497 · 想买 62→160 · 预订 3→13",
+      "text": "【人气飙升】明日方舟：终末地 祀 — HPOI 人气飙升 (+577)"
+    },
+    {
+      "k": "HPOI/142300",
+      "type": "heat_surge",
+      "severity": "high",
+      "name": "最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+195)",
+      "detail": "关注 242→373 · 想买 51→80 · 预订 3→5",
+      "text": "【人气飙升】最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤 — HPOI 人气飙升 (+195)"
+    },
     {
       "k": "HPOI/142309",
       "type": "heat_surge",
       "severity": "med",
       "name": "最后的起源 灭绝之塞赫迈特 新皮肤（暂称）",
       "badge": "人气飙升",
-      "title": "HPOI 人气飙升 (+106)",
-      "detail": "关注 272→340 · 想买 56→72 · 预订 3→5",
-      "text": "【人气飙升】最后的起源 灭绝之塞赫迈特 新皮肤（暂称） — HPOI 人气飙升 (+106)"
+      "title": "HPOI 人气飙升 (+77)",
+      "detail": "关注 340→395 · 想买 72→83",
+      "text": "【人气飙升】最后的起源 灭绝之塞赫迈特 新皮肤（暂称） — HPOI 人气飙升 (+77)"
     },
     {
       "k": "HPOI/142308",
@@ -94,56 +124,12 @@
       "severity": "med",
       "name": "最后的起源 女忍者 紫电 花魁皮肤 中破（暂称）",
       "badge": "人气飙升",
-      "title": "HPOI 人气飙升 (+111)",
-      "detail": "关注 278→350 · 想买 42→60 · 预订 5→6",
-      "text": "【人气飙升】最后的起源 女忍者 紫电 花魁皮肤 中破（暂称） — HPOI 人气飙升 (+111)"
-    },
-    {
-      "k": "GoodSmile/1148404",
-      "type": "low_stock",
-      "severity": "med",
-      "name": "本阿弥あずさ 1/7スケールフィギュア",
-      "badge": "余量紧俏",
-      "title": "新出现余量紧俏信号",
-      "detail": "全网 3 站收录",
-      "text": "【余量紧俏】本阿弥あずさ 1/7スケールフィギュア — 新出现余量紧俏信号"
-    },
-    {
-      "k": "HPOI/142284",
-      "type": "heat_surge",
-      "severity": "med",
-      "name": "POP UP PARADE 古立特宇宙 宝多六花 GUTS队员 L尺寸",
-      "badge": "人气飙升",
-      "title": "HPOI 人气飙升 (+115)",
-      "detail": "关注 189→260 · 想买 49→68 · 预订 5→7",
-      "text": "【人气飙升】POP UP PARADE 古立特宇宙 宝多六花 GUTS队员 L尺寸 — HPOI 人气飙升 (+115)"
-    },
-    {
-      "k": "HPOI/142023",
-      "type": "heat_surge",
-      "severity": "med",
-      "name": "BlissAxis 最后的起源 埃拉托 奥尔卡兔女郎：onlyfanz 特别版",
-      "badge": "人气飙升",
-      "title": "HPOI 人气飙升 (+74)",
-      "detail": "关注 56→104 · 想买 15→25 · 预订 1→3",
-      "text": "【人气飙升】BlissAxis 最后的起源 埃拉托 奥尔卡兔女郎：onlyfanz 特别版 — HPOI 人气飙升 (+74)"
+      "title": "HPOI 人气飙升 (+53)",
+      "detail": "关注 350→389 · 想买 60→67",
+      "text": "【人气飙升】最后的起源 女忍者 紫电 花魁皮肤 中破（暂称） — HPOI 人气飙升 (+53)"
     }
   ],
   "news_picks": [
-    {
-      "id": "8c3f7696db26",
-      "src": "Insight 官网",
-      "cat": "official",
-      "tags": [
-        "原型"
-      ],
-      "thumb": "thumbs/news/8c3f7696db26.webp",
-      "img": "https://ape-insight.jp/wp-content/uploads/2025/03/ad633623600f01e8cb463535cc453f0b-300x300.png",
-      "title": "【2026年12月】予約情報まとめ",
-      "orig_title": "【2026年12月】予約情報まとめ",
-      "url": "https://ape-insight.jp/new-item-matome_2026-12/",
-      "note": "原型"
-    },
     {
       "id": "5656e8b9528b",
       "src": "Figsoku 速报",
@@ -202,45 +188,54 @@
       "note": "原型"
     },
     {
-      "id": "2709b92a33d3",
+      "id": "b8ce91ec9ea5",
       "src": "Figsoku 速报",
       "cat": "media",
-      "tags": [
-        "原型",
-        "开订"
-      ],
-      "thumb": "thumbs/news/2709b92a33d3.webp",
-      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261229_1798537751182-200x150.jpg",
-      "title": "【ネコぱら】POP UP PARADE「フレーズ」フィギュア 商品化決定【原型画像追加】",
-      "orig_title": "【ネコぱら】POP UP PARADE「フレーズ」フィギュア 商品化決定【原型画像追加】",
-      "url": "https://figsoku.net/blog-entry-545623.html",
-      "note": "原型 · 开订"
+      "tags": [],
+      "thumb": "thumbs/news/b8ce91ec9ea5.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261225_1798185779693-200x150.jpg",
+      "title": "【ホビー福袋】海洋堂「2027年 新春福箱」【販売開始】",
+      "orig_title": "【ホビー福袋】海洋堂「2027年 新春福箱」【販売開始】",
+      "url": "https://figsoku.net/blog-entry-545301.html",
+      "note": "2026-12-31"
+    },
+    {
+      "id": "674ac0ec2c7e",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [],
+      "thumb": "thumbs/news/674ac0ec2c7e.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261226_1798290167413-200x150.jpg",
+      "title": "【フィギュア福袋】キューズQ「福Q袋2027 フィギュア福袋」【販売開始】",
+      "orig_title": "【フィギュア福袋】キューズQ「福Q袋2027 フィギュア福袋」【販売開始】",
+      "url": "https://figsoku.net/blog-entry-545447.html",
+      "note": "2026-12-31"
     }
   ],
   "week": {
-    "range": "12-25 ~ 12-31",
-    "headline": "本周手办雷达（12-25 ~ 12-31）：275 件新品 · 80 件 7 日截订",
-    "overview": "近 7 天（12-25 ~ 12-31）共收录 275 件新品，活跃厂商：万代(36)、良笑(13)、TAITO(11)；热门作品：高达(14)、明日方舟(7)、宝可梦(7)。未来 7 天有 80 件商品截订，近 7 天同步捕获 133 条行业与展会动态。",
+    "range": "12-26 ~ 01-01",
+    "headline": "本周手办雷达（12-26 ~ 01-01）：213 件新品 · 83 件 7 日截订",
+    "overview": "近 7 天（12-26 ~ 01-01）共收录 213 件新品，活跃厂商：万代(36)、良笑(12)、Aoshima(10)；热门作品：高达(14)、明日方舟(7)、宝可梦(7)。未来 7 天有 83 件商品截订，近 7 天同步捕获 107 条行业与展会动态。",
     "stats": {
-      "new_items": 275,
-      "preorder": 127,
-      "scarce": 127,
-      "closing_7d": 80,
-      "alerts_7d": 132,
-      "news_7d": 133
+      "new_items": 213,
+      "preorder": 94,
+      "scarce": 98,
+      "closing_7d": 83,
+      "alerts_7d": 107,
+      "news_7d": 107
     },
     "highlights": [
       {
-        "k": "HPOI/142121",
-        "day": "2026-12-25",
-        "title": "伊芙 爱丽丝",
-        "maker": "Pink Charm",
-        "scale": "1/6",
-        "price": "29,800 日元（≈¥1,229）",
-        "badge": "关注 730",
+        "k": "HPOI/142329",
+        "day": "2026-12-30",
+        "title": "明日方舟：终末地 祀",
+        "maker": "Myethos",
+        "scale": "1/7",
+        "price": "价格未定",
+        "badge": "关注 497",
         "tone": "ok",
-        "meta": "Pink Charm · 1/6 · 29,800 日元（≈¥1,229）",
-        "reason": "HPOI 关注 730 / 想买 275"
+        "meta": "Myethos · 1/7 · 价格未定",
+        "reason": "HPOI 关注 497 / 想买 160"
       },
       {
         "k": "HPOI/142237",
@@ -249,10 +244,10 @@
         "maker": "OMAHA",
         "scale": "",
         "price": "价格未定",
-        "badge": "关注 429",
+        "badge": "关注 438",
         "tone": "ok",
         "meta": "OMAHA · 价格未定",
-        "reason": "HPOI 关注 429 / 想买 104"
+        "reason": "HPOI 关注 438 / 想买 108"
       },
       {
         "k": "HPOI/142309",
@@ -261,10 +256,22 @@
         "maker": "BINDing",
         "scale": "",
         "price": "价格未定",
-        "badge": "关注 340",
+        "badge": "关注 395",
         "tone": "ok",
         "meta": "BINDing · 价格未定",
-        "reason": "HPOI 关注 340 / 想买 72"
+        "reason": "HPOI 关注 395 / 想买 83"
+      },
+      {
+        "k": "HPOI/142300",
+        "day": "2026-12-30",
+        "title": "最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤",
+        "maker": "DAIKI工业",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 373",
+        "tone": "ok",
+        "meta": "DAIKI工业 · 价格未定",
+        "reason": "HPOI 关注 373 / 想买 80"
       },
       {
         "k": "HPOI/142308",
@@ -273,34 +280,52 @@
         "maker": "BINDing",
         "scale": "",
         "price": "价格未定",
-        "badge": "关注 350",
+        "badge": "关注 389",
         "tone": "ok",
         "meta": "BINDing · 价格未定",
-        "reason": "HPOI 关注 350 / 想买 60"
-      },
-      {
-        "k": "HPOI/142199",
-        "day": "2026-12-26",
-        "title": "想紧紧抱住的宠物 Azalea",
-        "maker": "Animeone",
-        "scale": "",
-        "price": "价格未定",
-        "badge": "关注 309",
-        "tone": "ok",
-        "meta": "Animeone · 价格未定",
-        "reason": "HPOI 关注 309 / 想买 53"
+        "reason": "HPOI 关注 389 / 想买 67"
       }
     ],
     "alerts": [
+      {
+        "k": "HPOI/142121",
+        "type": "heat_surge",
+        "severity": "high",
+        "name": "伊芙 爱丽丝",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+612)",
+        "detail": "关注 730→917 · 想买 275→340 · 预订 98→195",
+        "text": "【人气飙升】伊芙 爱丽丝 — HPOI 人气飙升 (+612)"
+      },
+      {
+        "k": "HPOI/142329",
+        "type": "heat_surge",
+        "severity": "high",
+        "name": "明日方舟：终末地 祀",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+577)",
+        "detail": "关注 146→497 · 想买 62→160 · 预订 3→13",
+        "text": "【人气飙升】明日方舟：终末地 祀 — HPOI 人气飙升 (+577)"
+      },
+      {
+        "k": "HPOI/142300",
+        "type": "heat_surge",
+        "severity": "high",
+        "name": "最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+195)",
+        "detail": "关注 242→373 · 想买 51→80 · 预订 3→5",
+        "text": "【人气飙升】最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤 — HPOI 人气飙升 (+195)"
+      },
       {
         "k": "HPOI/142309",
         "type": "heat_surge",
         "severity": "med",
         "name": "最后的起源 灭绝之塞赫迈特 新皮肤（暂称）",
         "badge": "人气飙升",
-        "title": "HPOI 人气飙升 (+106)",
-        "detail": "关注 272→340 · 想买 56→72 · 预订 3→5",
-        "text": "【人气飙升】最后的起源 灭绝之塞赫迈特 新皮肤（暂称） — HPOI 人气飙升 (+106)"
+        "title": "HPOI 人气飙升 (+77)",
+        "detail": "关注 340→395 · 想买 72→83",
+        "text": "【人气飙升】最后的起源 灭绝之塞赫迈特 新皮肤（暂称） — HPOI 人气飙升 (+77)"
       },
       {
         "k": "HPOI/142308",
@@ -308,39 +333,9 @@
         "severity": "med",
         "name": "最后的起源 女忍者 紫电 花魁皮肤 中破（暂称）",
         "badge": "人气飙升",
-        "title": "HPOI 人气飙升 (+111)",
-        "detail": "关注 278→350 · 想买 42→60 · 预订 5→6",
-        "text": "【人气飙升】最后的起源 女忍者 紫电 花魁皮肤 中破（暂称） — HPOI 人气飙升 (+111)"
-      },
-      {
-        "k": "GoodSmile/1148404",
-        "type": "low_stock",
-        "severity": "med",
-        "name": "本阿弥あずさ 1/7スケールフィギュア",
-        "badge": "余量紧俏",
-        "title": "新出现余量紧俏信号",
-        "detail": "全网 3 站收录",
-        "text": "【余量紧俏】本阿弥あずさ 1/7スケールフィギュア — 新出现余量紧俏信号"
-      },
-      {
-        "k": "HPOI/142284",
-        "type": "heat_surge",
-        "severity": "med",
-        "name": "POP UP PARADE 古立特宇宙 宝多六花 GUTS队员 L尺寸",
-        "badge": "人气飙升",
-        "title": "HPOI 人气飙升 (+115)",
-        "detail": "关注 189→260 · 想买 49→68 · 预订 5→7",
-        "text": "【人气飙升】POP UP PARADE 古立特宇宙 宝多六花 GUTS队员 L尺寸 — HPOI 人气飙升 (+115)"
-      },
-      {
-        "k": "HPOI/142023",
-        "type": "heat_surge",
-        "severity": "med",
-        "name": "BlissAxis 最后的起源 埃拉托 奥尔卡兔女郎：onlyfanz 特别版",
-        "badge": "人气飙升",
-        "title": "HPOI 人气飙升 (+74)",
-        "detail": "关注 56→104 · 想买 15→25 · 预订 1→3",
-        "text": "【人气飙升】BlissAxis 最后的起源 埃拉托 奥尔卡兔女郎：onlyfanz 特别版 — HPOI 人气飙升 (+74)"
+        "title": "HPOI 人气飙升 (+53)",
+        "detail": "关注 350→389 · 想买 60→67",
+        "text": "【人气飙升】最后的起源 女忍者 紫电 花魁皮肤 中破（暂称） — HPOI 人气飙升 (+53)"
       }
     ],
     "news_picks": [
@@ -356,20 +351,6 @@
         "title": "【2026年12月】予約情報まとめ",
         "orig_title": "【2026年12月】予約情報まとめ",
         "url": "https://ape-insight.jp/new-item-matome_2026-12/",
-        "note": "原型"
-      },
-      {
-        "id": "ba08eca04b07",
-        "src": "Insight 官网",
-        "cat": "official",
-        "tags": [
-          "原型"
-        ],
-        "thumb": "thumbs/news/ba08eca04b07.webp",
-        "img": "https://ape-insight.jp/wp-content/uploads/2026/12/gallery_2026_12-1024x576.jpg",
-        "title": "【2026年12月発売商品】量産品フォトギャラリー",
-        "orig_title": "【2026年12月発売商品】量産品フォトギャラリー",
-        "url": "https://ape-insight.jp/gallery_2026-12/",
         "note": "原型"
       },
       {
@@ -428,10 +409,25 @@
         "orig_title": "【東方Project】「きゃらごん 東方紅魔郷 ver.」プライズフィギュア 彩色原型公開【2027年10月登場予定】",
         "url": "https://figsoku.net/blog-entry-545600.html",
         "note": "原型"
+      },
+      {
+        "id": "2709b92a33d3",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型",
+          "开订"
+        ],
+        "thumb": "thumbs/news/2709b92a33d3.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261229_1798537751182-200x150.jpg",
+        "title": "【ネコぱら】POP UP PARADE「フレーズ」フィギュア 商品化決定【原型画像追加】",
+        "orig_title": "【ネコぱら】POP UP PARADE「フレーズ」フィギュア 商品化決定【原型画像追加】",
+        "url": "https://figsoku.net/blog-entry-545623.html",
+        "note": "原型 · 开订"
       }
     ]
   },
   "tips": [
-    "未来 7 天共 80 件商品截订，建议优先核对「预订」与「异动」视图。"
+    "未来 7 天共 83 件商品截订，建议优先核对「预订」与「异动」视图。"
   ]
 }
