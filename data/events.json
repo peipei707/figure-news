@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 07:57",
+  "updated": "2027-01-02 08:02",
   "types": {
     "closing_soon": "临期截订",
     "sold_out": "新满订",
@@ -13,6 +13,66 @@
     "price_gap": "渠道价差"
   },
   "items": [
+    {
+      "id": "ac8943af50a4",
+      "day": "2027-01-02",
+      "type": "heat_surge",
+      "severity": "med",
+      "k": "HPOI/142199",
+      "name": "想紧紧抱住的宠物 Azalea",
+      "maker": "Animeone",
+      "ip": "",
+      "img": "thumbs/HPOI/142199.webp",
+      "adult": 1,
+      "buzz": 561,
+      "title": "HPOI 人气飙升 (+131)",
+      "detail": "关注 309→408 · 想买 53→69"
+    },
+    {
+      "id": "5e142e46614e",
+      "day": "2027-01-02",
+      "type": "hot_new",
+      "severity": "med",
+      "k": "HPOI/142404",
+      "name": "缇尔・澄心无邪兔女郎",
+      "maker": "Cherrylight",
+      "ip": "棕色尘埃2",
+      "img": "thumbs/HPOI/142404.webp",
+      "adult": 1,
+      "buzz": 252,
+      "title": "多站同步热门新品（1 站 · 热度 252）",
+      "detail": "Cherrylight · 价格未定"
+    },
+    {
+      "id": "ad1c3bdc3a11",
+      "day": "2027-01-02",
+      "type": "hot_new",
+      "severity": "med",
+      "k": "HPOI/142405",
+      "name": "药指 1/12比例PVC成品可动布衣手办",
+      "maker": "越魂ANIMA CROSS",
+      "ip": "",
+      "img": "thumbs/HPOI/142405.webp",
+      "adult": 0,
+      "buzz": 188,
+      "title": "多站同步热门新品（1 站 · 热度 188）",
+      "detail": "越魂ANIMA CROSS · 价格未定"
+    },
+    {
+      "id": "cea7379a07f5",
+      "day": "2027-01-02",
+      "type": "heat_surge",
+      "severity": "med",
+      "k": "HPOI/142179",
+      "name": "TENITOLpetit Nachoneko 甘城猫猫 天使",
+      "maker": "FuRyu",
+      "ip": "",
+      "img": "thumbs/HPOI/142179.webp",
+      "adult": 0,
+      "buzz": 174,
+      "title": "HPOI 人气飙升 (+58)",
+      "detail": "关注 58→87 · 想买 17→28 · 预订 8→9"
+    },
     {
       "id": "05a5de6aec3e",
       "day": "2027-01-01",
@@ -3552,66 +3612,6 @@
       "buzz": 79,
       "title": "HPOI 人气飙升 (+50)",
       "detail": "关注 23→59 · 想买 3→10"
-    },
-    {
-      "id": "eb469c41abf4",
-      "day": "2026-12-21",
-      "type": "low_stock",
-      "severity": "med",
-      "k": "HobbyGenki/108703",
-      "name": "The Tyrant Swimsuit Ver. Stella Sora 1/7 Scale Figure [Design COCO]",
-      "maker": "Scale Figures / Statues",
-      "ip": "星塔旅人",
-      "img": "thumbs/HobbyGenki/108703.webp",
-      "adult": 0,
-      "buzz": 43,
-      "title": "新品余量紧俏（2 站收录）",
-      "detail": "Scale Figures / Statues · 21,815 日元"
-    },
-    {
-      "id": "ba3c04db767b",
-      "day": "2026-12-21",
-      "type": "price_gap",
-      "severity": "low",
-      "k": "HobbyGenki/108703",
-      "name": "The Tyrant Swimsuit Ver. Stella Sora 1/7 Scale Figure [Design COCO]",
-      "maker": "Scale Figures / Statues",
-      "ip": "星塔旅人",
-      "img": "thumbs/HobbyGenki/108703.webp",
-      "adult": 0,
-      "buzz": 43,
-      "title": "显著价差：店价 -12%",
-      "detail": "全网 2 站比价 · 主参考价 21,815 日元"
-    },
-    {
-      "id": "5d04f5762a2b",
-      "day": "2026-12-21",
-      "type": "price_gap",
-      "severity": "low",
-      "k": "HobbyGenki/108692",
-      "name": "SV-001/I Metal Slug 1/12 Big Size Soft Vinyl Figure",
-      "maker": "Scale Figures / Statues",
-      "ip": "",
-      "img": "thumbs/HobbyGenki/108692.webp",
-      "adult": 0,
-      "buzz": 0,
-      "title": "显著价差：店价 -12%",
-      "detail": "全网 1 站比价 · 主参考价 24,200 日元"
-    },
-    {
-      "id": "05c0df2facc6",
-      "day": "2026-12-20",
-      "type": "heat_surge",
-      "severity": "med",
-      "k": "HPOI/141707",
-      "name": "figma#717 新世纪福音战士新剧场版 绫波零 长发版",
-      "maker": "良笑",
-      "ip": "新世纪福音战士",
-      "img": "thumbs/GoodSmile/1138763.webp",
-      "adult": 0,
-      "buzz": 334,
-      "title": "HPOI 人气飙升 (+57)",
-      "detail": "关注 85→98 · 想买 39→46 · 预订 11→21"
     }
   ]
 }

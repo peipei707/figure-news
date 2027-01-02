@@ -1,0 +1,411 @@
+{
+  "day": "2027-01-02",
+  "data_day": "2027-01-02",
+  "generated_at": "2027-01-02 08:02",
+  "mode": "rule",
+  "model": "",
+  "headline": "01-02 手办雷达：5 件新品 · 0 件临期截订",
+  "overview": "2027-01-02 共收录新品 5 件（可预订 1 件），活跃厂商以 十月梧桐工作室(1)、越魂ANIMA CROSS(1) 为主。热门作品集中在 少年歌行(1)、棕色尘埃2(1)。行业雷达同步捕获近 48 小时 27 条手办与展会动态。",
+  "stats": {
+    "new_items": 5,
+    "preorder": 1,
+    "scarce": 0,
+    "closing_3d": 0,
+    "closing_7d": 83,
+    "alerts_today": 4,
+    "news_48h": 27
+  },
+  "highlights": [
+    {
+      "k": "HPOI/142404",
+      "day": "2027-01-02",
+      "title": "缇尔・澄心无邪兔女郎",
+      "maker": "Cherrylight",
+      "scale": "1/6",
+      "price": "价格未定",
+      "badge": "关注 188",
+      "tone": "ok",
+      "meta": "Cherrylight · 1/6 · 价格未定",
+      "reason": "HPOI 关注 188 / 想买 26"
+    },
+    {
+      "k": "HPOI/142405",
+      "day": "2027-01-02",
+      "title": "药指 1/12比例PVC成品可动布衣手办",
+      "maker": "越魂ANIMA CROSS",
+      "scale": "1/12",
+      "price": "价格未定",
+      "badge": "关注 138",
+      "tone": "ok",
+      "meta": "越魂ANIMA CROSS · 1/12 · 价格未定",
+      "reason": "HPOI 关注 138 / 想买 22"
+    },
+    {
+      "k": "HPOI/142403",
+      "day": "2027-01-02",
+      "title": "仙剑奇侠传 赵灵儿",
+      "maker": "Skin Studio",
+      "scale": "1/4",
+      "price": "价格未定",
+      "badge": "关注 47",
+      "tone": "ok",
+      "meta": "Skin Studio · 1/4 · 价格未定",
+      "reason": "HPOI 关注 47 / 想买 5"
+    },
+    {
+      "k": "HPOI/142366",
+      "day": "2027-01-02",
+      "title": "Pocket Art 战马",
+      "maker": "神猫跳动",
+      "scale": "1/12",
+      "price": "¥179",
+      "badge": "关注 13",
+      "tone": "ok",
+      "meta": "神猫跳动 · 1/12 · ¥179",
+      "reason": "HPOI 关注 13 / 想买 4"
+    },
+    {
+      "k": "HPOI/142407",
+      "day": "2027-01-02",
+      "title": "少年歌行1/6雕像（暂称）",
+      "maker": "十月梧桐工作室",
+      "scale": "1/6",
+      "price": "价格未定",
+      "badge": "高热新品",
+      "tone": "",
+      "meta": "十月梧桐工作室 · 1/6 · 价格未定",
+      "reason": "高关注新品"
+    }
+  ],
+  "alerts": [
+    {
+      "k": "HPOI/142199",
+      "type": "heat_surge",
+      "severity": "med",
+      "name": "想紧紧抱住的宠物 Azalea",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+131)",
+      "detail": "关注 309→408 · 想买 53→69",
+      "text": "【人气飙升】想紧紧抱住的宠物 Azalea — HPOI 人气飙升 (+131)"
+    },
+    {
+      "k": "HPOI/142179",
+      "type": "heat_surge",
+      "severity": "med",
+      "name": "TENITOLpetit Nachoneko 甘城猫猫 天使",
+      "badge": "人气飙升",
+      "title": "HPOI 人气飙升 (+58)",
+      "detail": "关注 58→87 · 想买 17→28 · 预订 8→9",
+      "text": "【人气飙升】TENITOLpetit Nachoneko 甘城猫猫 天使 — HPOI 人气飙升 (+58)"
+    },
+    {
+      "k": "HPOI/142404",
+      "type": "hot_new",
+      "severity": "med",
+      "name": "缇尔・澄心无邪兔女郎",
+      "badge": "高热新品",
+      "title": "多站同步热门新品（1 站 · 热度 252）",
+      "detail": "Cherrylight · 价格未定",
+      "text": "【高热新品】缇尔・澄心无邪兔女郎 — 多站同步热门新品（1 站 · 热度 252）"
+    },
+    {
+      "k": "HPOI/142405",
+      "type": "hot_new",
+      "severity": "med",
+      "name": "药指 1/12比例PVC成品可动布衣手办",
+      "badge": "高热新品",
+      "title": "多站同步热门新品（1 站 · 热度 188）",
+      "detail": "越魂ANIMA CROSS · 价格未定",
+      "text": "【高热新品】药指 1/12比例PVC成品可动布衣手办 — 多站同步热门新品（1 站 · 热度 188）"
+    }
+  ],
+  "news_picks": [
+    {
+      "id": "d2f7bf0dacf4",
+      "src": "Toyark 欧美可动",
+      "cat": "west",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/d2f7bf0dacf4.webp",
+      "img": "https://www.toyark.com/wp-content/uploads/2027/01/DC-Legacy-Launch-2027-002.jpg",
+      "title": "Mattel DC Legacy Officially Revealed, Livestream Recap",
+      "orig_title": "Mattel DC Legacy Officially Revealed, Livestream Recap",
+      "url": "https://www.toyark.com/2027/01/01/mattel-dc-legacy-officially-revealed-livestream-recap-604232",
+      "note": "原型"
+    },
+    {
+      "id": "ed0bb3997a47",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [
+        "展会"
+      ],
+      "thumb": "thumbs/news/ed0bb3997a47.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/631/1.jpg",
+      "title": "【特集】【年始特集】担当ライターイチオシのスケールフィギュアを厳選！2027年発売予定のグッときた「美少女フィギュア」5選",
+      "orig_title": "【特集】【年始特集】担当ライターイチオシのスケールフィギュアを厳選！2027年発売予定のグッときた「美少女フィギュア」5選",
+      "url": "https://hobby.watch.impress.co.jp/docs/feature/2166631.html",
+      "note": "展会"
+    },
+    {
+      "id": "aaf7c6740405",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [
+        "原型"
+      ],
+      "thumb": "thumbs/news/aaf7c6740405.webp",
+      "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20270101_1798786991205-200x150.jpg",
+      "title": "【素晴らしき日々】MAGI ARTS「高島ざくろ」フィギュア【彩色原型チラ見せ】",
+      "orig_title": "【素晴らしき日々】MAGI ARTS「高島ざくろ」フィギュア【彩色原型チラ見せ】",
+      "url": "https://figsoku.net/blog-entry-545705.html",
+      "note": "原型"
+    },
+    {
+      "id": "4ec2d4455b8b",
+      "src": "Toyark 欧美可动",
+      "cat": "west",
+      "tags": [
+        "开订"
+      ],
+      "thumb": "thumbs/news/4ec2d4455b8b.webp",
+      "img": "https://www.toyark.com/wp-content/uploads/2027/01/DC-Legacy-In-Hand-Shots-.jpg",
+      "title": "DC Legacy In Hand Shots – Our Pics from NYCC 2026 Finally",
+      "orig_title": "DC Legacy In Hand Shots – Our Pics from NYCC 2026 Finally",
+      "url": "https://www.toyark.com/2027/01/01/dc-legacy-in-hand-shots-our-pics-from-nycc-2026-finally-604549",
+      "note": "开订"
+    },
+    {
+      "id": "9a8efb8939c4",
+      "src": "Hobby Watch",
+      "cat": "media",
+      "tags": [],
+      "thumb": "thumbs/news/9a8efb8939c4.webp",
+      "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/158/001.jpg",
+      "title": "ガチャ「MOOMIN こけももジャムジェリーフィギュア」2027年1月上旬発売透明感がかわいいジャムパーツが付いた「ムーミン」など4種が登場",
+      "orig_title": "ガチャ「MOOMIN こけももジャムジェリーフィギュア」2027年1月上旬発売透明感がかわいいジャムパーツが付いた「ムーミン」など4種が登場",
+      "url": "https://hobby.watch.impress.co.jp/docs/news/2166158.html",
+      "note": "2027-01-01"
+    },
+    {
+      "id": "ca34274c165d",
+      "src": "Figsoku 速报",
+      "cat": "media",
+      "tags": [],
+      "thumb": "thumbs/news/ca34274c165d.webp",
+      "img": "https://figsoku.net/wp-content/uploads/2026/12/202612291029391-200x150.jpg",
+      "title": "【バンダイ】「食玩」2027年1月発売商品【発売スケジュール】",
+      "orig_title": "【バンダイ】「食玩」2027年1月発売商品【発売スケジュール】",
+      "url": "https://figsoku.net/blog-entry-545636.html",
+      "note": "2027-01-01"
+    }
+  ],
+  "week": {
+    "range": "12-27 ~ 01-02",
+    "headline": "本周手办雷达（12-27 ~ 01-02）：144 件新品 · 83 件 7 日截订",
+    "overview": "近 7 天（12-27 ~ 01-02）共收录 144 件新品，活跃厂商：万代(35)、Aoshima(10)、Sega Fave(7)；热门作品：高达(14)、明日方舟(7)、宝可梦(5)。未来 7 天有 83 件商品截订，近 7 天同步捕获 96 条行业与展会动态。",
+    "stats": {
+      "new_items": 144,
+      "preorder": 42,
+      "scarce": 55,
+      "closing_7d": 83,
+      "alerts_7d": 57,
+      "news_7d": 96
+    },
+    "highlights": [
+      {
+        "k": "HPOI/142329",
+        "day": "2026-12-30",
+        "title": "明日方舟：终末地 祀",
+        "maker": "Myethos",
+        "scale": "1/7",
+        "price": "价格未定",
+        "badge": "关注 497",
+        "tone": "ok",
+        "meta": "Myethos · 1/7 · 价格未定",
+        "reason": "HPOI 关注 497 / 想买 160"
+      },
+      {
+        "k": "HPOI/142237",
+        "day": "2026-12-28",
+        "title": "闪耀星骑士 莉贝尔·碧布里欧提克",
+        "maker": "OMAHA",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 444",
+        "tone": "ok",
+        "meta": "OMAHA · 价格未定",
+        "reason": "HPOI 关注 444 / 想买 112"
+      },
+      {
+        "k": "HPOI/142309",
+        "day": "2026-12-30",
+        "title": "最后的起源 灭绝之塞赫迈特 新皮肤（暂称）",
+        "maker": "BINDing",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 415",
+        "tone": "ok",
+        "meta": "BINDing · 价格未定",
+        "reason": "HPOI 关注 415 / 想买 87"
+      },
+      {
+        "k": "HPOI/142308",
+        "day": "2026-12-30",
+        "title": "最后的起源 女忍者 紫电 花魁皮肤 中破（暂称）",
+        "maker": "BINDing",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 405",
+        "tone": "ok",
+        "meta": "BINDing · 价格未定",
+        "reason": "HPOI 关注 405 / 想买 69"
+      },
+      {
+        "k": "HPOI/142300",
+        "day": "2026-12-30",
+        "title": "最后的起源 埃凯德娜 织梦者婚礼精选 光泽皮肤",
+        "maker": "DAIKI工业",
+        "scale": "",
+        "price": "价格未定",
+        "badge": "关注 373",
+        "tone": "ok",
+        "meta": "DAIKI工业 · 价格未定",
+        "reason": "HPOI 关注 373 / 想买 80"
+      }
+    ],
+    "alerts": [
+      {
+        "k": "HPOI/142199",
+        "type": "heat_surge",
+        "severity": "med",
+        "name": "想紧紧抱住的宠物 Azalea",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+131)",
+        "detail": "关注 309→408 · 想买 53→69",
+        "text": "【人气飙升】想紧紧抱住的宠物 Azalea — HPOI 人气飙升 (+131)"
+      },
+      {
+        "k": "HPOI/142179",
+        "type": "heat_surge",
+        "severity": "med",
+        "name": "TENITOLpetit Nachoneko 甘城猫猫 天使",
+        "badge": "人气飙升",
+        "title": "HPOI 人气飙升 (+58)",
+        "detail": "关注 58→87 · 想买 17→28 · 预订 8→9",
+        "text": "【人气飙升】TENITOLpetit Nachoneko 甘城猫猫 天使 — HPOI 人气飙升 (+58)"
+      },
+      {
+        "k": "HPOI/142404",
+        "type": "hot_new",
+        "severity": "med",
+        "name": "缇尔・澄心无邪兔女郎",
+        "badge": "高热新品",
+        "title": "多站同步热门新品（1 站 · 热度 252）",
+        "detail": "Cherrylight · 价格未定",
+        "text": "【高热新品】缇尔・澄心无邪兔女郎 — 多站同步热门新品（1 站 · 热度 252）"
+      },
+      {
+        "k": "HPOI/142405",
+        "type": "hot_new",
+        "severity": "med",
+        "name": "药指 1/12比例PVC成品可动布衣手办",
+        "badge": "高热新品",
+        "title": "多站同步热门新品（1 站 · 热度 188）",
+        "detail": "越魂ANIMA CROSS · 价格未定",
+        "text": "【高热新品】药指 1/12比例PVC成品可动布衣手办 — 多站同步热门新品（1 站 · 热度 188）"
+      }
+    ],
+    "news_picks": [
+      {
+        "id": "8c3f7696db26",
+        "src": "Insight 官网",
+        "cat": "official",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/8c3f7696db26.webp",
+        "img": "https://ape-insight.jp/wp-content/uploads/2025/03/ad633623600f01e8cb463535cc453f0b-300x300.png",
+        "title": "【2026年12月】予約情報まとめ",
+        "orig_title": "【2026年12月】予約情報まとめ",
+        "url": "https://ape-insight.jp/new-item-matome_2026-12/",
+        "note": "原型"
+      },
+      {
+        "id": "d2f7bf0dacf4",
+        "src": "Toyark 欧美可动",
+        "cat": "west",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/d2f7bf0dacf4.webp",
+        "img": "https://www.toyark.com/wp-content/uploads/2027/01/DC-Legacy-Launch-2027-002.jpg",
+        "title": "Mattel DC Legacy Officially Revealed, Livestream Recap",
+        "orig_title": "Mattel DC Legacy Officially Revealed, Livestream Recap",
+        "url": "https://www.toyark.com/2027/01/01/mattel-dc-legacy-officially-revealed-livestream-recap-604232",
+        "note": "原型"
+      },
+      {
+        "id": "ed0bb3997a47",
+        "src": "Hobby Watch",
+        "cat": "media",
+        "tags": [
+          "展会"
+        ],
+        "thumb": "thumbs/news/ed0bb3997a47.webp",
+        "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2166/631/1.jpg",
+        "title": "【特集】【年始特集】担当ライターイチオシのスケールフィギュアを厳選！2027年発売予定のグッときた「美少女フィギュア」5選",
+        "orig_title": "【特集】【年始特集】担当ライターイチオシのスケールフィギュアを厳選！2027年発売予定のグッときた「美少女フィギュア」5選",
+        "url": "https://hobby.watch.impress.co.jp/docs/feature/2166631.html",
+        "note": "展会"
+      },
+      {
+        "id": "aaf7c6740405",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/aaf7c6740405.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20270101_1798786991205-200x150.jpg",
+        "title": "【素晴らしき日々】MAGI ARTS「高島ざくろ」フィギュア【彩色原型チラ見せ】",
+        "orig_title": "【素晴らしき日々】MAGI ARTS「高島ざくろ」フィギュア【彩色原型チラ見せ】",
+        "url": "https://figsoku.net/blog-entry-545705.html",
+        "note": "原型"
+      },
+      {
+        "id": "5656e8b9528b",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型",
+          "可动"
+        ],
+        "thumb": "thumbs/news/5656e8b9528b.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261230_1798625991886-200x150.jpg",
+        "title": "【ブラウンダスト2】マックスファクトリー「真夏の夢 ユースティア」1フィギュア【原型公開】",
+        "orig_title": "【ブラウンダスト2】マックスファクトリー「真夏の夢 ユースティア」1フィギュア【原型公開】",
+        "url": "https://figsoku.net/blog-entry-545669.html",
+        "note": "原型 · 可动"
+      },
+      {
+        "id": "a39ecf35abde",
+        "src": "Figsoku 速报",
+        "cat": "media",
+        "tags": [
+          "原型"
+        ],
+        "thumb": "thumbs/news/a39ecf35abde.webp",
+        "img": "https://figsoku.net/wp-content/wonfes/reserve/fig_20261230_1798625904685-200x150.jpg",
+        "title": "【アークナイツ:エンドフィールド】ミートス「スー」フィギュア化決定【原型公開】",
+        "orig_title": "【アークナイツ:エンドフィールド】ミートス「スー」フィギュア化決定【原型公開】",
+        "url": "https://figsoku.net/blog-entry-545667.html",
+        "note": "原型"
+      }
+    ]
+  },
+  "tips": [
+    "未来 7 天共 83 件商品截订，建议优先核对「预订」与「异动」视图。"
+  ]
+}

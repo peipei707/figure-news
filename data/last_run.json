@@ -1,9 +1,9 @@
 {
-  "time": "2027-01-01 07:45",
+  "time": "2027-01-02 07:53",
   "sources": {
     "HPOI": {
       "status": "ok",
-      "new": 9,
+      "new": 5,
       "note": ""
     },
     "GoodSmile": {
@@ -58,7 +58,7 @@
     },
     "Figuya": {
       "status": "ok",
-      "new": 2,
+      "new": 0,
       "note": ""
     }
   }
